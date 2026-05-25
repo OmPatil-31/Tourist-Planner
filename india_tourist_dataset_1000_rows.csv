@@ -1,0 +1,1001 @@
+City,Places,Category,Best_Time,Rating,Reviews,Avg_Budget_Per_Day_INR,Significance,Airport,Airport_Distance
+Mumbai,Sanjay Gandhi National Park,Nature,Sep–Feb,4.9,73096,3500,Popular nature destination in Mumbai,Mumbai Airport,8 km
+Aurangabad,Daulatabad Fort,Historical,Oct–Feb,4.8,82894,3500,Popular historical destination in Aurangabad,Aurangabad Airport,40 km
+Srinagar,Gulmarg,Hill Station,Oct–Mar,4.4,79777,2000,Popular hill station destination in Srinagar,Srinagar Airport,31 km
+Jaipur,Amer Fort,Historical,Sep–Feb,4.2,61163,4000,Popular historical destination in Jaipur,Jaipur Airport,8 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Mar,4.7,69274,4000,Popular lake destination in Udaipur,Udaipur Airport,30 km
+Amritsar,Durgiana Temple,Temple,Sep–Feb,4.5,43709,2500,Popular temple destination in Amritsar,Amritsar Airport,26 km
+Delhi,Lotus Temple,Religious,Sep–Feb,4.7,38134,4000,Popular religious destination in Delhi,Delhi Airport,26 km
+Manali,Rohtang Pass,Mountain,Nov–Feb,4.3,26924,3000,Popular mountain destination in Manali,Manali Airport,35 km
+Goa,Anjuna Beach,Beach,Oct–Feb,4.7,17523,2000,Popular beach destination in Goa,Goa Airport,20 km
+Jaipur,Nahargarh Fort,Historical,Sep–Feb,4.9,40107,4000,Popular historical destination in Jaipur,Jaipur Airport,25 km
+Chennai,Guindy National Park,Nature,Nov–Feb,4.2,29539,2500,Popular nature destination in Chennai,Chennai Airport,29 km
+Bengaluru,Cubbon Park,Nature,Sep–Feb,4.8,92682,2500,Popular nature destination in Bengaluru,Bengaluru Airport,35 km
+Bengaluru,Bangalore Palace,Palace,Oct–Mar,4.5,88488,3500,Popular palace destination in Bengaluru,Bengaluru Airport,21 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.5,58094,2000,Popular historical destination in Hyderabad,Hyderabad Airport,30 km
+Srinagar,Shankaracharya Temple,Temple,Sep–Feb,4.5,16925,3500,Popular temple destination in Srinagar,Srinagar Airport,9 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.8,25154,3500,Popular monument destination in Jaipur,Jaipur Airport,27 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.3,86671,3500,Popular spiritual destination in Varanasi,Varanasi Airport,15 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.7,95115,4000,Popular beach destination in Goa,Goa Airport,10 km
+Manali,Mall Road,Landmark,Oct–Feb,4.9,34290,4000,Popular landmark destination in Manali,Manali Airport,36 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Feb,4.5,83536,4000,Popular hill station destination in Bengaluru,Bengaluru Airport,31 km
+Agra,Agra Fort,Historical,Nov–Feb,4.4,83007,3500,Popular historical destination in Agra,Agra Airport,26 km
+Chennai,Fort St George,Historical,Nov–Feb,4.4,32228,3000,Popular historical destination in Chennai,Chennai Airport,14 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.6,43757,3500,Popular beach destination in Goa,Goa Airport,26 km
+Mysuru,Mysore Palace,Palace,Oct–Mar,4.5,65362,4000,Popular palace destination in Mysuru,Mysuru Airport,17 km
+Hyderabad,Golconda Fort,Historical,Oct–Mar,4.8,29234,3000,Popular historical destination in Hyderabad,Hyderabad Airport,26 km
+Mysuru,Brindavan Gardens,Garden,Nov–Feb,4.9,18404,4000,Popular garden destination in Mysuru,Mysuru Airport,6 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.6,61906,3500,Popular heritage destination in Chennai,Chennai Airport,35 km
+Chennai,Mahabalipuram,Heritage,Nov–Feb,4.5,68754,4000,Popular heritage destination in Chennai,Chennai Airport,27 km
+Delhi,India Gate,Landmark,Nov–Feb,4.3,98021,4000,Popular landmark destination in Delhi,Delhi Airport,17 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.5,22020,4000,Popular historical destination in Hyderabad,Hyderabad Airport,29 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.4,10214,3000,Popular monument destination in Agra,Agra Airport,12 km
+Manali,Rohtang Pass,Mountain,Nov–Feb,4.6,11106,2000,Popular mountain destination in Manali,Manali Airport,34 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Sep–Feb,4.5,29726,2000,Popular nature destination in Bengaluru,Bengaluru Airport,31 km
+Kochi,Marine Drive,Coastal,Oct–Feb,4.4,44485,3500,Popular coastal destination in Kochi,Kochi Airport,30 km
+Kochi,Mattancherry Palace,Palace,Oct–Feb,4.5,10994,3000,Popular palace destination in Kochi,Kochi Airport,19 km
+Shimla,The Ridge,Landmark,Sep–Feb,4.9,45373,2500,Popular landmark destination in Shimla,Shimla Airport,5 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.7,32802,2000,Popular heritage destination in Aurangabad,Aurangabad Airport,40 km
+Chennai,Mahabalipuram,Heritage,Oct–Mar,4.3,99754,2000,Popular heritage destination in Chennai,Chennai Airport,38 km
+Amritsar,Wagah Border,Landmark,Nov–Feb,4.5,95383,4000,Popular landmark destination in Amritsar,Amritsar Airport,39 km
+Kochi,Cherai Beach,Beach,Sep–Feb,4.3,42283,3000,Popular beach destination in Kochi,Kochi Airport,26 km
+Shimla,The Ridge,Landmark,Oct–Mar,4.3,13271,2000,Popular landmark destination in Shimla,Shimla Airport,17 km
+Agra,Agra Fort,Historical,Oct–Mar,4.6,42969,4000,Popular historical destination in Agra,Agra Airport,31 km
+Mumbai,Gateway of India,Landmark,Oct–Feb,4.6,19831,4000,Popular landmark destination in Mumbai,Mumbai Airport,18 km
+Varanasi,Sarnath,Historical,Nov–Feb,4.4,13763,3000,Popular historical destination in Varanasi,Varanasi Airport,37 km
+Pune,Aga Khan Palace,Historical,Oct–Mar,4.4,83993,3000,Popular historical destination in Pune,Pune Airport,30 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.3,67081,2500,Popular historical destination in Hyderabad,Hyderabad Airport,38 km
+Srinagar,Mughal Gardens,Garden,Oct–Mar,4.4,41808,2000,Popular garden destination in Srinagar,Srinagar Airport,28 km
+Amritsar,Golden Temple,Temple,Oct–Feb,4.7,15365,2000,Popular temple destination in Amritsar,Amritsar Airport,39 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.3,58298,3000,Popular monument destination in Jaipur,Jaipur Airport,38 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.4,52178,4000,Popular historical destination in Pune,Pune Airport,21 km
+Jaipur,City Palace,Palace,Oct–Feb,4.6,97405,3500,Popular palace destination in Jaipur,Jaipur Airport,11 km
+Mysuru,Brindavan Gardens,Garden,Sep–Feb,4.3,13941,2000,Popular garden destination in Mysuru,Mysuru Airport,15 km
+Agra,Agra Fort,Historical,Sep–Feb,4.5,27617,4000,Popular historical destination in Agra,Agra Airport,13 km
+Kolkata,Howrah Bridge,Landmark,Oct–Feb,4.5,26355,2500,Popular landmark destination in Kolkata,Kolkata Airport,24 km
+Pune,Aga Khan Palace,Historical,Oct–Mar,4.8,98521,2000,Popular historical destination in Pune,Pune Airport,39 km
+Manali,Mall Road,Landmark,Nov–Feb,4.4,42666,4000,Popular landmark destination in Manali,Manali Airport,38 km
+Mysuru,Mysore Zoo,Zoo,Sep–Feb,4.5,63967,2000,Popular zoo destination in Mysuru,Mysuru Airport,14 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.7,51055,3500,Popular heritage destination in Chennai,Chennai Airport,6 km
+Jaipur,Nahargarh Fort,Historical,Sep–Feb,4.3,84851,2500,Popular historical destination in Jaipur,Jaipur Airport,19 km
+Bengaluru,Cubbon Park,Nature,Nov–Feb,4.4,12244,3000,Popular nature destination in Bengaluru,Bengaluru Airport,27 km
+Agra,Agra Fort,Historical,Sep–Feb,4.4,26759,3000,Popular historical destination in Agra,Agra Airport,16 km
+Aurangabad,Daulatabad Fort,Historical,Sep–Feb,4.8,18589,3000,Popular historical destination in Aurangabad,Aurangabad Airport,12 km
+Shimla,Mall Road,Landmark,Nov–Feb,4.7,88225,4000,Popular landmark destination in Shimla,Shimla Airport,6 km
+Kolkata,Dakshineswar Temple,Temple,Sep–Feb,4.6,60650,3000,Popular temple destination in Kolkata,Kolkata Airport,24 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.9,66128,3000,Popular historical destination in Pune,Pune Airport,39 km
+Srinagar,Dal Lake,Lake,Oct–Feb,4.5,69400,3000,Popular lake destination in Srinagar,Srinagar Airport,40 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.3,41267,3000,Popular garden destination in Agra,Agra Airport,13 km
+Goa,Calangute Beach,Beach,Nov–Feb,4.3,66830,2500,Popular beach destination in Goa,Goa Airport,23 km
+Shimla,Kufri,Hill Station,Oct–Feb,4.3,50467,4000,Popular hill station destination in Shimla,Shimla Airport,40 km
+Mumbai,Marine Drive,Coastal,Oct–Feb,4.6,52632,2000,Popular coastal destination in Mumbai,Mumbai Airport,5 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Sep–Feb,4.6,84040,3500,Popular spiritual destination in Varanasi,Varanasi Airport,18 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.6,48527,2500,Popular historical destination in Pune,Pune Airport,36 km
+Varanasi,Sarnath,Historical,Oct–Feb,4.5,96969,2500,Popular historical destination in Varanasi,Varanasi Airport,29 km
+Shimla,Christ Church,Church,Nov–Feb,4.2,17936,2000,Popular church destination in Shimla,Shimla Airport,22 km
+Agra,Agra Fort,Historical,Nov–Feb,4.7,24651,4000,Popular historical destination in Agra,Agra Airport,24 km
+Agra,Agra Fort,Historical,Sep–Feb,4.7,15007,4000,Popular historical destination in Agra,Agra Airport,30 km
+Hyderabad,Charminar,Monument,Oct–Feb,4.4,57272,3500,Popular monument destination in Hyderabad,Hyderabad Airport,10 km
+Amritsar,Partition Museum,Museum,Oct–Feb,4.2,36994,2000,Popular museum destination in Amritsar,Amritsar Airport,26 km
+Chennai,Marina Beach,Beach,Nov–Feb,4.6,71293,4000,Popular beach destination in Chennai,Chennai Airport,26 km
+Pune,Aga Khan Palace,Historical,Oct–Feb,4.2,29289,2500,Popular historical destination in Pune,Pune Airport,6 km
+Mysuru,Chamundi Hills,Hill,Sep–Feb,4.8,23270,2500,Popular hill destination in Mysuru,Mysuru Airport,5 km
+Srinagar,Dal Lake,Lake,Oct–Feb,4.4,26121,3500,Popular lake destination in Srinagar,Srinagar Airport,34 km
+Aurangabad,Ellora Caves,Heritage,Oct–Feb,4.8,62392,3000,Popular heritage destination in Aurangabad,Aurangabad Airport,31 km
+Mumbai,Juhu Beach,Beach,Oct–Feb,4.4,14939,3500,Popular beach destination in Mumbai,Mumbai Airport,9 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.5,65153,3500,Popular palace destination in Mysuru,Mysuru Airport,38 km
+Pune,Sinhagad Fort,Historical,Oct–Mar,4.4,48716,2500,Popular historical destination in Pune,Pune Airport,23 km
+Kolkata,Dakshineswar Temple,Temple,Sep–Feb,4.2,41657,2000,Popular temple destination in Kolkata,Kolkata Airport,24 km
+Pune,Shaniwar Wada,Historical,Oct–Mar,4.6,79777,2000,Popular historical destination in Pune,Pune Airport,17 km
+Agra,Taj Mahal,Monument,Nov–Feb,4.5,77943,3000,Popular monument destination in Agra,Agra Airport,34 km
+Munnar,Echo Point,Viewpoint,Sep–Feb,4.6,24354,2000,Popular viewpoint destination in Munnar,Munnar Airport,10 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.3,79058,3500,Popular historical destination in Hyderabad,Hyderabad Airport,28 km
+Mysuru,Brindavan Gardens,Garden,Oct–Mar,4.4,39185,3000,Popular garden destination in Mysuru,Mysuru Airport,15 km
+Manali,Mall Road,Landmark,Oct–Mar,4.4,33941,3000,Popular landmark destination in Manali,Manali Airport,15 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.6,65182,4000,Popular museum destination in Kolkata,Kolkata Airport,40 km
+Goa,Baga Beach,Beach,Oct–Mar,4.5,86247,3000,Popular beach destination in Goa,Goa Airport,14 km
+Delhi,Humayun's Tomb,Historical,Oct–Feb,4.8,56060,3000,Popular historical destination in Delhi,Delhi Airport,22 km
+Manali,Mall Road,Landmark,Oct–Mar,4.7,87487,2500,Popular landmark destination in Manali,Manali Airport,7 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.7,83561,4000,Popular palace destination in Mysuru,Mysuru Airport,33 km
+Kolkata,Indian Museum,Museum,Nov–Feb,4.5,86894,2500,Popular museum destination in Kolkata,Kolkata Airport,26 km
+Goa,Calangute Beach,Beach,Oct–Feb,4.5,76943,2500,Popular beach destination in Goa,Goa Airport,34 km
+Pune,Aga Khan Palace,Historical,Oct–Feb,4.8,19822,3000,Popular historical destination in Pune,Pune Airport,38 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Sep–Feb,4.8,81145,3000,Popular spiritual destination in Varanasi,Varanasi Airport,29 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Mar,4.7,63419,2000,Popular nature destination in Mumbai,Mumbai Airport,17 km
+Kochi,Mattancherry Palace,Palace,Nov–Feb,4.8,79773,4000,Popular palace destination in Kochi,Kochi Airport,17 km
+Manali,Solang Valley,Valley,Oct–Mar,4.8,70373,4000,Popular valley destination in Manali,Manali Airport,7 km
+Udaipur,Sajjangarh Palace,Palace,Sep–Feb,4.4,88399,2500,Popular palace destination in Udaipur,Udaipur Airport,40 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.8,40443,3500,Popular palace destination in Mysuru,Mysuru Airport,32 km
+Chennai,Kapaleeshwarar Temple,Temple,Sep–Feb,4.7,61158,2500,Popular temple destination in Chennai,Chennai Airport,14 km
+Pune,Sinhagad Fort,Historical,Nov–Feb,4.7,52525,2000,Popular historical destination in Pune,Pune Airport,27 km
+Mumbai,Elephanta Caves,Heritage,Oct–Mar,4.7,97713,3000,Popular heritage destination in Mumbai,Mumbai Airport,17 km
+Delhi,Red Fort,Historical,Sep–Feb,4.6,79789,3000,Popular historical destination in Delhi,Delhi Airport,13 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.6,50514,3500,Popular beach destination in Goa,Goa Airport,20 km
+Shimla,Jakhoo Temple,Temple,Nov–Feb,4.5,69162,2500,Popular temple destination in Shimla,Shimla Airport,19 km
+Bengaluru,Bangalore Palace,Palace,Oct–Mar,4.9,82277,3000,Popular palace destination in Bengaluru,Bengaluru Airport,35 km
+Aurangabad,Daulatabad Fort,Historical,Sep–Feb,4.4,15869,3500,Popular historical destination in Aurangabad,Aurangabad Airport,32 km
+Delhi,Humayun's Tomb,Historical,Nov–Feb,4.4,66977,4000,Popular historical destination in Delhi,Delhi Airport,16 km
+Hyderabad,Hussain Sagar,Lake,Sep–Feb,4.7,40034,4000,Popular lake destination in Hyderabad,Hyderabad Airport,18 km
+Kochi,Cherai Beach,Beach,Oct–Feb,4.5,22978,2000,Popular beach destination in Kochi,Kochi Airport,17 km
+Delhi,India Gate,Landmark,Oct–Mar,4.5,56986,3000,Popular landmark destination in Delhi,Delhi Airport,26 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.4,32277,3500,Popular monument destination in Jaipur,Jaipur Airport,17 km
+Bengaluru,Cubbon Park,Nature,Oct–Feb,4.6,68498,3000,Popular nature destination in Bengaluru,Bengaluru Airport,37 km
+Agra,Agra Fort,Historical,Nov–Feb,4.6,37233,4000,Popular historical destination in Agra,Agra Airport,26 km
+Mumbai,Gateway of India,Landmark,Oct–Mar,4.3,18449,3500,Popular landmark destination in Mumbai,Mumbai Airport,40 km
+Mumbai,Marine Drive,Coastal,Nov–Feb,4.9,6105,2500,Popular coastal destination in Mumbai,Mumbai Airport,34 km
+Varanasi,Ramnagar Fort,Historical,Oct–Mar,4.6,67557,4000,Popular historical destination in Varanasi,Varanasi Airport,19 km
+Munnar,Mattupetty Dam,Nature,Sep–Feb,4.6,83081,2500,Popular nature destination in Munnar,Munnar Airport,33 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.8,21672,3500,Popular museum destination in Kolkata,Kolkata Airport,21 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Mar,4.4,32290,2000,Popular entertainment destination in Hyderabad,Hyderabad Airport,31 km
+Shimla,Kufri,Hill Station,Oct–Feb,4.4,45217,3500,Popular hill station destination in Shimla,Shimla Airport,25 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Feb,4.3,54846,2000,Popular nature destination in Bengaluru,Bengaluru Airport,14 km
+Pune,Dagdusheth Temple,Temple,Oct–Feb,4.8,90308,4000,Popular temple destination in Pune,Pune Airport,24 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.5,76759,4000,Popular historical destination in Kochi,Kochi Airport,29 km
+Mysuru,Brindavan Gardens,Garden,Oct–Feb,4.6,21809,4000,Popular garden destination in Mysuru,Mysuru Airport,10 km
+Udaipur,Jag Mandir,Island,Sep–Feb,4.6,65941,2000,Popular island destination in Udaipur,Udaipur Airport,30 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.4,86756,4000,Popular memorial destination in Amritsar,Amritsar Airport,7 km
+Varanasi,Ramnagar Fort,Historical,Oct–Mar,4.2,27516,2500,Popular historical destination in Varanasi,Varanasi Airport,12 km
+Varanasi,Sarnath,Historical,Sep–Feb,4.5,20911,2500,Popular historical destination in Varanasi,Varanasi Airport,34 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.8,24812,2500,Popular nature destination in Kolkata,Kolkata Airport,6 km
+Hyderabad,Charminar,Monument,Nov–Feb,4.7,14677,2000,Popular monument destination in Hyderabad,Hyderabad Airport,30 km
+Kolkata,Victoria Memorial,Museum,Nov–Feb,4.2,58701,2000,Popular museum destination in Kolkata,Kolkata Airport,36 km
+Kolkata,Indian Museum,Museum,Oct–Feb,4.6,48226,4000,Popular museum destination in Kolkata,Kolkata Airport,29 km
+Udaipur,City Palace,Palace,Oct–Mar,4.3,94461,3500,Popular palace destination in Udaipur,Udaipur Airport,20 km
+Delhi,India Gate,Landmark,Oct–Feb,4.5,19987,2500,Popular landmark destination in Delhi,Delhi Airport,22 km
+Pune,Dagdusheth Temple,Temple,Oct–Feb,4.3,22025,2000,Popular temple destination in Pune,Pune Airport,23 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.7,38095,2000,Popular temple destination in Amritsar,Amritsar Airport,29 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.5,85246,3500,Popular historical destination in Goa,Goa Airport,39 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.8,45970,2000,Popular coastal destination in Kochi,Kochi Airport,8 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.8,46853,4000,Popular monument destination in Agra,Agra Airport,28 km
+Delhi,Humayun's Tomb,Historical,Nov–Feb,4.4,5590,3500,Popular historical destination in Delhi,Delhi Airport,28 km
+Munnar,Eravikulam National Park,Nature,Sep–Feb,4.5,5338,3000,Popular nature destination in Munnar,Munnar Airport,23 km
+Manali,Old Manali,Town,Nov–Feb,4.4,15212,3500,Popular town destination in Manali,Manali Airport,27 km
+Chennai,Marina Beach,Beach,Nov–Feb,4.2,48010,3000,Popular beach destination in Chennai,Chennai Airport,24 km
+Chennai,Mahabalipuram,Heritage,Oct–Mar,4.7,51114,4000,Popular heritage destination in Chennai,Chennai Airport,8 km
+Udaipur,Lake Pichola,Lake,Nov–Feb,4.2,89143,3000,Popular lake destination in Udaipur,Udaipur Airport,33 km
+Amritsar,Durgiana Temple,Temple,Sep–Feb,4.7,72024,2000,Popular temple destination in Amritsar,Amritsar Airport,40 km
+Munnar,Mattupetty Dam,Nature,Oct–Mar,4.6,23611,2500,Popular nature destination in Munnar,Munnar Airport,30 km
+Delhi,Humayun's Tomb,Historical,Oct–Feb,4.5,56921,2500,Popular historical destination in Delhi,Delhi Airport,29 km
+Manali,Old Manali,Town,Oct–Mar,4.7,10402,3500,Popular town destination in Manali,Manali Airport,19 km
+Amritsar,Partition Museum,Museum,Nov–Feb,4.5,71256,2000,Popular museum destination in Amritsar,Amritsar Airport,35 km
+Pune,Aga Khan Palace,Historical,Oct–Mar,4.8,75624,2500,Popular historical destination in Pune,Pune Airport,39 km
+Munnar,Echo Point,Viewpoint,Oct–Feb,4.6,6276,4000,Popular viewpoint destination in Munnar,Munnar Airport,11 km
+Bengaluru,ISKCON Temple,Temple,Oct–Mar,4.5,85414,2000,Popular temple destination in Bengaluru,Bengaluru Airport,13 km
+Varanasi,Sarnath,Historical,Oct–Feb,4.5,94704,2000,Popular historical destination in Varanasi,Varanasi Airport,30 km
+Agra,Agra Fort,Historical,Oct–Feb,4.4,84078,3000,Popular historical destination in Agra,Agra Airport,33 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Sep–Feb,4.8,21940,3000,Popular spiritual destination in Varanasi,Varanasi Airport,18 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.6,34161,2000,Popular spiritual destination in Varanasi,Varanasi Airport,17 km
+Chennai,Fort St George,Historical,Oct–Feb,4.6,7546,4000,Popular historical destination in Chennai,Chennai Airport,35 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.7,47982,4000,Popular monument destination in Agra,Agra Airport,7 km
+Goa,Baga Beach,Beach,Oct–Mar,4.4,17542,3500,Popular beach destination in Goa,Goa Airport,14 km
+Mysuru,Brindavan Gardens,Garden,Oct–Mar,4.2,79072,3000,Popular garden destination in Mysuru,Mysuru Airport,17 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.5,66294,2000,Popular beach destination in Goa,Goa Airport,25 km
+Udaipur,Lake Pichola,Lake,Nov–Feb,4.9,59052,3000,Popular lake destination in Udaipur,Udaipur Airport,24 km
+Manali,Solang Valley,Valley,Oct–Feb,4.7,10736,2500,Popular valley destination in Manali,Manali Airport,12 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Oct–Feb,4.5,11076,4000,Popular spiritual destination in Varanasi,Varanasi Airport,34 km
+Goa,Calangute Beach,Beach,Sep–Feb,4.9,50980,2500,Popular beach destination in Goa,Goa Airport,18 km
+Srinagar,Dal Lake,Lake,Nov–Feb,4.4,23866,3000,Popular lake destination in Srinagar,Srinagar Airport,7 km
+Mumbai,Juhu Beach,Beach,Nov–Feb,4.3,96750,2500,Popular beach destination in Mumbai,Mumbai Airport,19 km
+Pune,Sinhagad Fort,Historical,Sep–Feb,4.7,47840,2500,Popular historical destination in Pune,Pune Airport,36 km
+Aurangabad,Bibi Ka Maqbara,Monument,Sep–Feb,4.6,45905,3500,Popular monument destination in Aurangabad,Aurangabad Airport,39 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.6,27350,4000,Popular garden destination in Agra,Agra Airport,29 km
+Amritsar,Jallianwala Bagh,Memorial,Oct–Feb,4.4,44325,4000,Popular memorial destination in Amritsar,Amritsar Airport,7 km
+Jaipur,City Palace,Palace,Sep–Feb,4.2,37764,4000,Popular palace destination in Jaipur,Jaipur Airport,24 km
+Shimla,Kufri,Hill Station,Nov–Feb,4.7,56048,3500,Popular hill station destination in Shimla,Shimla Airport,25 km
+Varanasi,Ramnagar Fort,Historical,Nov–Feb,4.6,55910,2000,Popular historical destination in Varanasi,Varanasi Airport,6 km
+Pune,Aga Khan Palace,Historical,Sep–Feb,4.3,6277,2000,Popular historical destination in Pune,Pune Airport,7 km
+Manali,Old Manali,Town,Oct–Mar,4.5,96394,4000,Popular town destination in Manali,Manali Airport,24 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.6,96722,3000,Popular palace destination in Mysuru,Mysuru Airport,32 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.3,70486,4000,Popular garden destination in Agra,Agra Airport,30 km
+Kochi,Mattancherry Palace,Palace,Sep–Feb,4.2,36924,3000,Popular palace destination in Kochi,Kochi Airport,38 km
+Udaipur,Lake Pichola,Lake,Oct–Mar,4.8,37325,2500,Popular lake destination in Udaipur,Udaipur Airport,15 km
+Agra,Itmad-ud-Daulah,Monument,Nov–Feb,4.7,26487,4000,Popular monument destination in Agra,Agra Airport,12 km
+Bengaluru,Nandi Hills,Hill Station,Nov–Feb,4.8,91913,2500,Popular hill station destination in Bengaluru,Bengaluru Airport,32 km
+Manali,Old Manali,Town,Sep–Feb,4.7,30471,3500,Popular town destination in Manali,Manali Airport,28 km
+Goa,Dudhsagar Falls,Nature,Oct–Mar,4.9,21720,2000,Popular nature destination in Goa,Goa Airport,6 km
+Delhi,India Gate,Landmark,Oct–Mar,4.2,93974,3500,Popular landmark destination in Delhi,Delhi Airport,38 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.7,51335,4000,Popular temple destination in Amritsar,Amritsar Airport,18 km
+Bengaluru,Nandi Hills,Hill Station,Sep–Feb,4.3,40315,3000,Popular hill station destination in Bengaluru,Bengaluru Airport,18 km
+Agra,Fatehpur Sikri,Historical,Sep–Feb,4.6,29368,3500,Popular historical destination in Agra,Agra Airport,15 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.7,70897,4000,Popular nature destination in Kolkata,Kolkata Airport,26 km
+Srinagar,Gulmarg,Hill Station,Nov–Feb,4.8,79688,2000,Popular hill station destination in Srinagar,Srinagar Airport,17 km
+Munnar,Top Station,Hill,Nov–Feb,4.6,98914,2500,Popular hill destination in Munnar,Munnar Airport,7 km
+Bengaluru,ISKCON Temple,Temple,Sep–Feb,4.7,80731,3500,Popular temple destination in Bengaluru,Bengaluru Airport,34 km
+Bengaluru,Cubbon Park,Nature,Oct–Feb,4.4,93463,3500,Popular nature destination in Bengaluru,Bengaluru Airport,39 km
+Udaipur,Fateh Sagar Lake,Lake,Sep–Feb,4.5,81033,3000,Popular lake destination in Udaipur,Udaipur Airport,20 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Mar,4.3,55612,3000,Popular nature destination in Bengaluru,Bengaluru Airport,13 km
+Kochi,Chinese Fishing Nets,Landmark,Nov–Feb,4.6,59555,2000,Popular landmark destination in Kochi,Kochi Airport,36 km
+Chennai,Marina Beach,Beach,Sep–Feb,4.7,40924,2000,Popular beach destination in Chennai,Chennai Airport,30 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.4,82913,3000,Popular memorial destination in Amritsar,Amritsar Airport,17 km
+Agra,Fatehpur Sikri,Historical,Oct–Mar,4.4,36893,2000,Popular historical destination in Agra,Agra Airport,36 km
+Munnar,Tea Gardens,Nature,Oct–Feb,4.3,59069,3000,Popular nature destination in Munnar,Munnar Airport,23 km
+Udaipur,Jag Mandir,Island,Nov–Feb,4.8,66236,3000,Popular island destination in Udaipur,Udaipur Airport,6 km
+Manali,Rohtang Pass,Mountain,Sep–Feb,4.7,11495,3500,Popular mountain destination in Manali,Manali Airport,24 km
+Udaipur,Sajjangarh Palace,Palace,Oct–Mar,4.5,43856,2500,Popular palace destination in Udaipur,Udaipur Airport,38 km
+Varanasi,Ramnagar Fort,Historical,Nov–Feb,4.2,93242,2000,Popular historical destination in Varanasi,Varanasi Airport,25 km
+Srinagar,Mughal Gardens,Garden,Sep–Feb,4.5,95941,4000,Popular garden destination in Srinagar,Srinagar Airport,23 km
+Goa,Calangute Beach,Beach,Nov–Feb,4.6,41325,2500,Popular beach destination in Goa,Goa Airport,18 km
+Mumbai,Sanjay Gandhi National Park,Nature,Nov–Feb,4.4,64161,2500,Popular nature destination in Mumbai,Mumbai Airport,34 km
+Udaipur,Lake Pichola,Lake,Oct–Feb,4.4,60567,4000,Popular lake destination in Udaipur,Udaipur Airport,10 km
+Munnar,Echo Point,Viewpoint,Nov–Feb,4.8,80453,4000,Popular viewpoint destination in Munnar,Munnar Airport,31 km
+Chennai,Guindy National Park,Nature,Sep–Feb,4.8,71312,2000,Popular nature destination in Chennai,Chennai Airport,39 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.9,75872,4000,Popular historical destination in Pune,Pune Airport,23 km
+Delhi,Lotus Temple,Religious,Sep–Feb,4.8,62554,3000,Popular religious destination in Delhi,Delhi Airport,8 km
+Goa,Fort Aguada,Historical,Sep–Feb,4.8,66307,3000,Popular historical destination in Goa,Goa Airport,8 km
+Udaipur,Jag Mandir,Island,Nov–Feb,4.5,43915,3500,Popular island destination in Udaipur,Udaipur Airport,37 km
+Manali,Hadimba Temple,Temple,Oct–Mar,4.6,21824,2500,Popular temple destination in Manali,Manali Airport,11 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Feb,4.5,24052,2500,Popular lake destination in Udaipur,Udaipur Airport,15 km
+Kochi,Chinese Fishing Nets,Landmark,Oct–Feb,4.5,60499,3000,Popular landmark destination in Kochi,Kochi Airport,22 km
+Manali,Old Manali,Town,Oct–Mar,4.9,28747,2000,Popular town destination in Manali,Manali Airport,23 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Feb,4.2,45356,4000,Popular nature destination in Bengaluru,Bengaluru Airport,23 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Feb,4.5,51173,4000,Popular temple destination in Kolkata,Kolkata Airport,20 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Sep–Feb,4.9,15006,3500,Popular spiritual destination in Varanasi,Varanasi Airport,25 km
+Manali,Rohtang Pass,Mountain,Oct–Feb,4.9,23434,2500,Popular mountain destination in Manali,Manali Airport,16 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Sep–Feb,4.7,29236,3000,Popular nature destination in Bengaluru,Bengaluru Airport,22 km
+Shimla,The Ridge,Landmark,Sep–Feb,4.4,53037,2500,Popular landmark destination in Shimla,Shimla Airport,32 km
+Chennai,Mahabalipuram,Heritage,Nov–Feb,4.5,41821,2000,Popular heritage destination in Chennai,Chennai Airport,30 km
+Mysuru,Chamundi Hills,Hill,Sep–Feb,4.7,46479,2000,Popular hill destination in Mysuru,Mysuru Airport,35 km
+Chennai,Marina Beach,Beach,Sep–Feb,4.3,40521,2500,Popular beach destination in Chennai,Chennai Airport,31 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.7,47225,3500,Popular museum destination in Kolkata,Kolkata Airport,8 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.3,39196,2500,Popular coastal destination in Kochi,Kochi Airport,24 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Mar,4.9,27756,2500,Popular nature destination in Bengaluru,Bengaluru Airport,12 km
+Pune,Shaniwar Wada,Historical,Oct–Mar,4.6,41648,4000,Popular historical destination in Pune,Pune Airport,34 km
+Goa,Anjuna Beach,Beach,Oct–Feb,4.8,97131,3000,Popular beach destination in Goa,Goa Airport,39 km
+Mysuru,Brindavan Gardens,Garden,Nov–Feb,4.7,14497,3000,Popular garden destination in Mysuru,Mysuru Airport,18 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.2,35856,2500,Popular nature destination in Kolkata,Kolkata Airport,26 km
+Jaipur,Hawa Mahal,Monument,Nov–Feb,4.5,87522,3000,Popular monument destination in Jaipur,Jaipur Airport,23 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.9,22986,4000,Popular temple destination in Amritsar,Amritsar Airport,28 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Mar,4.6,29507,2000,Popular entertainment destination in Hyderabad,Hyderabad Airport,15 km
+Kolkata,Indian Museum,Museum,Oct–Mar,4.2,88322,2000,Popular museum destination in Kolkata,Kolkata Airport,28 km
+Agra,Fatehpur Sikri,Historical,Oct–Mar,4.3,17499,2500,Popular historical destination in Agra,Agra Airport,33 km
+Kochi,Cherai Beach,Beach,Oct–Feb,4.8,38576,2500,Popular beach destination in Kochi,Kochi Airport,39 km
+Srinagar,Shankaracharya Temple,Temple,Oct–Feb,4.4,45610,2000,Popular temple destination in Srinagar,Srinagar Airport,24 km
+Shimla,Christ Church,Church,Oct–Mar,4.4,68519,2000,Popular church destination in Shimla,Shimla Airport,25 km
+Aurangabad,Daulatabad Fort,Historical,Oct–Feb,4.4,47434,3000,Popular historical destination in Aurangabad,Aurangabad Airport,9 km
+Shimla,Jakhoo Temple,Temple,Sep–Feb,4.8,22676,3000,Popular temple destination in Shimla,Shimla Airport,26 km
+Kolkata,Victoria Memorial,Museum,Oct–Feb,4.8,77165,3500,Popular museum destination in Kolkata,Kolkata Airport,11 km
+Manali,Old Manali,Town,Sep–Feb,4.5,94860,2000,Popular town destination in Manali,Manali Airport,25 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Feb,4.2,14160,2000,Popular nature destination in Mumbai,Mumbai Airport,30 km
+Chennai,Fort St George,Historical,Nov–Feb,4.4,47530,3500,Popular historical destination in Chennai,Chennai Airport,9 km
+Delhi,Qutub Minar,Monument,Oct–Feb,4.3,77737,2500,Popular monument destination in Delhi,Delhi Airport,34 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.6,19070,3500,Popular church destination in Mysuru,Mysuru Airport,31 km
+Jaipur,Amer Fort,Historical,Nov–Feb,4.4,94277,4000,Popular historical destination in Jaipur,Jaipur Airport,32 km
+Delhi,Qutub Minar,Monument,Sep–Feb,4.3,83697,3500,Popular monument destination in Delhi,Delhi Airport,16 km
+Shimla,The Ridge,Landmark,Oct–Feb,4.7,97470,2500,Popular landmark destination in Shimla,Shimla Airport,12 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.8,36611,2000,Popular nature destination in Kolkata,Kolkata Airport,16 km
+Delhi,Qutub Minar,Monument,Oct–Feb,4.8,93793,2500,Popular monument destination in Delhi,Delhi Airport,34 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.2,77298,3000,Popular nature destination in Kolkata,Kolkata Airport,17 km
+Hyderabad,Charminar,Monument,Nov–Feb,4.7,98595,2000,Popular monument destination in Hyderabad,Hyderabad Airport,38 km
+Srinagar,Shankaracharya Temple,Temple,Nov–Feb,4.8,77373,3000,Popular temple destination in Srinagar,Srinagar Airport,28 km
+Mumbai,Elephanta Caves,Heritage,Oct–Mar,4.4,91688,2000,Popular heritage destination in Mumbai,Mumbai Airport,18 km
+Goa,Baga Beach,Beach,Sep–Feb,4.6,82728,3000,Popular beach destination in Goa,Goa Airport,31 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Feb,4.3,18640,3000,Popular hill station destination in Bengaluru,Bengaluru Airport,29 km
+Chennai,Kapaleeshwarar Temple,Temple,Oct–Feb,4.2,68303,3500,Popular temple destination in Chennai,Chennai Airport,39 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Mar,4.5,9550,2000,Popular hill station destination in Bengaluru,Bengaluru Airport,23 km
+Delhi,Red Fort,Historical,Oct–Mar,4.3,33976,2500,Popular historical destination in Delhi,Delhi Airport,6 km
+Aurangabad,Bibi Ka Maqbara,Monument,Oct–Mar,4.5,73994,3500,Popular monument destination in Aurangabad,Aurangabad Airport,17 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.8,19386,2500,Popular hill destination in Mysuru,Mysuru Airport,38 km
+Aurangabad,Panchakki,Historical,Oct–Feb,4.2,18853,2000,Popular historical destination in Aurangabad,Aurangabad Airport,27 km
+Pune,Dagdusheth Temple,Temple,Nov–Feb,4.5,89106,2000,Popular temple destination in Pune,Pune Airport,24 km
+Amritsar,Jallianwala Bagh,Memorial,Oct–Mar,4.2,44666,3000,Popular memorial destination in Amritsar,Amritsar Airport,16 km
+Hyderabad,Charminar,Monument,Oct–Mar,4.5,73261,2000,Popular monument destination in Hyderabad,Hyderabad Airport,25 km
+Aurangabad,Panchakki,Historical,Oct–Feb,4.4,24452,3000,Popular historical destination in Aurangabad,Aurangabad Airport,19 km
+Udaipur,Sajjangarh Palace,Palace,Oct–Mar,4.4,88906,3000,Popular palace destination in Udaipur,Udaipur Airport,38 km
+Goa,Calangute Beach,Beach,Sep–Feb,4.8,30067,3500,Popular beach destination in Goa,Goa Airport,16 km
+Aurangabad,Ajanta Caves,Heritage,Oct–Feb,4.9,45733,2000,Popular heritage destination in Aurangabad,Aurangabad Airport,30 km
+Kolkata,Howrah Bridge,Landmark,Sep–Feb,4.3,93210,2500,Popular landmark destination in Kolkata,Kolkata Airport,29 km
+Jaipur,Hawa Mahal,Monument,Nov–Feb,4.5,73714,2500,Popular monument destination in Jaipur,Jaipur Airport,20 km
+Agra,Itmad-ud-Daulah,Monument,Nov–Feb,4.4,33215,3500,Popular monument destination in Agra,Agra Airport,9 km
+Mumbai,Marine Drive,Coastal,Sep–Feb,4.3,65081,2500,Popular coastal destination in Mumbai,Mumbai Airport,32 km
+Mysuru,Chamundi Hills,Hill,Oct–Mar,4.8,38177,2000,Popular hill destination in Mysuru,Mysuru Airport,19 km
+Kolkata,Howrah Bridge,Landmark,Sep–Feb,4.4,79744,3000,Popular landmark destination in Kolkata,Kolkata Airport,28 km
+Manali,Mall Road,Landmark,Sep–Feb,4.5,38895,4000,Popular landmark destination in Manali,Manali Airport,32 km
+Udaipur,City Palace,Palace,Nov–Feb,4.4,98326,4000,Popular palace destination in Udaipur,Udaipur Airport,7 km
+Jaipur,Jal Mahal,Lake,Sep–Feb,4.3,44759,2000,Popular lake destination in Jaipur,Jaipur Airport,29 km
+Jaipur,City Palace,Palace,Oct–Mar,4.7,67239,3000,Popular palace destination in Jaipur,Jaipur Airport,13 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.4,88738,3000,Popular monument destination in Jaipur,Jaipur Airport,34 km
+Hyderabad,Hussain Sagar,Lake,Sep–Feb,4.5,51161,2000,Popular lake destination in Hyderabad,Hyderabad Airport,26 km
+Shimla,Kufri,Hill Station,Nov–Feb,4.4,55218,3000,Popular hill station destination in Shimla,Shimla Airport,25 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Mar,4.6,51478,3000,Popular museum destination in Hyderabad,Hyderabad Airport,27 km
+Udaipur,Fateh Sagar Lake,Lake,Nov–Feb,4.8,56203,2500,Popular lake destination in Udaipur,Udaipur Airport,21 km
+Srinagar,Gulmarg,Hill Station,Oct–Mar,4.6,10334,3000,Popular hill station destination in Srinagar,Srinagar Airport,19 km
+Manali,Mall Road,Landmark,Nov–Feb,4.3,11650,2000,Popular landmark destination in Manali,Manali Airport,17 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.5,75781,4000,Popular nature destination in Kolkata,Kolkata Airport,15 km
+Agra,Fatehpur Sikri,Historical,Sep–Feb,4.7,42895,4000,Popular historical destination in Agra,Agra Airport,21 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.2,50399,3000,Popular museum destination in Kolkata,Kolkata Airport,9 km
+Mysuru,Mysore Palace,Palace,Oct–Feb,4.3,56879,2500,Popular palace destination in Mysuru,Mysuru Airport,9 km
+Jaipur,Amer Fort,Historical,Sep–Feb,4.7,30506,3000,Popular historical destination in Jaipur,Jaipur Airport,7 km
+Goa,Baga Beach,Beach,Sep–Feb,4.3,83374,3500,Popular beach destination in Goa,Goa Airport,9 km
+Goa,Baga Beach,Beach,Oct–Mar,4.2,29637,3000,Popular beach destination in Goa,Goa Airport,13 km
+Aurangabad,Ajanta Caves,Heritage,Nov–Feb,4.7,72950,4000,Popular heritage destination in Aurangabad,Aurangabad Airport,5 km
+Munnar,Top Station,Hill,Nov–Feb,4.2,73798,4000,Popular hill destination in Munnar,Munnar Airport,24 km
+Manali,Solang Valley,Valley,Oct–Feb,4.6,69323,3000,Popular valley destination in Manali,Manali Airport,10 km
+Kolkata,Dakshineswar Temple,Temple,Sep–Feb,4.5,93917,3000,Popular temple destination in Kolkata,Kolkata Airport,8 km
+Manali,Rohtang Pass,Mountain,Oct–Mar,4.8,35714,2000,Popular mountain destination in Manali,Manali Airport,24 km
+Pune,Sinhagad Fort,Historical,Oct–Mar,4.9,46257,4000,Popular historical destination in Pune,Pune Airport,9 km
+Chennai,Mahabalipuram,Heritage,Sep–Feb,4.4,88210,3000,Popular heritage destination in Chennai,Chennai Airport,25 km
+Manali,Solang Valley,Valley,Oct–Feb,4.6,64273,3000,Popular valley destination in Manali,Manali Airport,38 km
+Jaipur,Jal Mahal,Lake,Nov–Feb,4.6,58176,2000,Popular lake destination in Jaipur,Jaipur Airport,7 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Mar,4.3,49884,4000,Popular temple destination in Kolkata,Kolkata Airport,33 km
+Agra,Taj Mahal,Monument,Oct–Feb,4.4,20611,3500,Popular monument destination in Agra,Agra Airport,18 km
+Delhi,Red Fort,Historical,Oct–Mar,4.4,23584,3000,Popular historical destination in Delhi,Delhi Airport,5 km
+Munnar,Top Station,Hill,Oct–Feb,4.3,43058,4000,Popular hill destination in Munnar,Munnar Airport,29 km
+Srinagar,Pahalgam,Valley,Oct–Mar,4.9,95343,2500,Popular valley destination in Srinagar,Srinagar Airport,21 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.3,34746,2000,Popular historical destination in Jaipur,Jaipur Airport,7 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Feb,4.7,92662,2500,Popular temple destination in Kolkata,Kolkata Airport,24 km
+Varanasi,Ramnagar Fort,Historical,Oct–Mar,4.4,94341,2000,Popular historical destination in Varanasi,Varanasi Airport,7 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.8,9316,3500,Popular historical destination in Jaipur,Jaipur Airport,24 km
+Aurangabad,Bibi Ka Maqbara,Monument,Oct–Mar,4.9,46817,4000,Popular monument destination in Aurangabad,Aurangabad Airport,35 km
+Goa,Baga Beach,Beach,Sep–Feb,4.6,26218,2000,Popular beach destination in Goa,Goa Airport,26 km
+Manali,Old Manali,Town,Sep–Feb,4.6,75940,2000,Popular town destination in Manali,Manali Airport,13 km
+Mumbai,Juhu Beach,Beach,Nov–Feb,4.8,9459,2000,Popular beach destination in Mumbai,Mumbai Airport,28 km
+Bengaluru,Nandi Hills,Hill Station,Sep–Feb,4.8,45457,3000,Popular hill station destination in Bengaluru,Bengaluru Airport,18 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.6,30743,2000,Popular palace destination in Mysuru,Mysuru Airport,13 km
+Kolkata,Victoria Memorial,Museum,Sep–Feb,4.5,92531,3500,Popular museum destination in Kolkata,Kolkata Airport,36 km
+Amritsar,Wagah Border,Landmark,Sep–Feb,4.2,85206,3000,Popular landmark destination in Amritsar,Amritsar Airport,18 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.3,72681,4000,Popular palace destination in Mysuru,Mysuru Airport,13 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.5,58825,4000,Popular hill destination in Mysuru,Mysuru Airport,39 km
+Mumbai,Gateway of India,Landmark,Nov–Feb,4.8,83828,2500,Popular landmark destination in Mumbai,Mumbai Airport,12 km
+Aurangabad,Ellora Caves,Heritage,Nov–Feb,4.2,66088,2500,Popular heritage destination in Aurangabad,Aurangabad Airport,32 km
+Amritsar,Durgiana Temple,Temple,Sep–Feb,4.7,98204,2000,Popular temple destination in Amritsar,Amritsar Airport,23 km
+Aurangabad,Ajanta Caves,Heritage,Sep–Feb,4.9,34741,2500,Popular heritage destination in Aurangabad,Aurangabad Airport,15 km
+Kochi,Chinese Fishing Nets,Landmark,Nov–Feb,4.8,27141,3000,Popular landmark destination in Kochi,Kochi Airport,23 km
+Mumbai,Juhu Beach,Beach,Nov–Feb,4.7,66639,2500,Popular beach destination in Mumbai,Mumbai Airport,5 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.7,96987,4000,Popular monument destination in Agra,Agra Airport,10 km
+Mysuru,Brindavan Gardens,Garden,Oct–Feb,4.3,51685,3500,Popular garden destination in Mysuru,Mysuru Airport,20 km
+Srinagar,Shankaracharya Temple,Temple,Oct–Feb,4.4,92966,4000,Popular temple destination in Srinagar,Srinagar Airport,26 km
+Mumbai,Marine Drive,Coastal,Sep–Feb,4.8,23591,3500,Popular coastal destination in Mumbai,Mumbai Airport,12 km
+Hyderabad,Salar Jung Museum,Museum,Nov–Feb,4.8,97122,3500,Popular museum destination in Hyderabad,Hyderabad Airport,29 km
+Varanasi,Assi Ghat,Spiritual,Nov–Feb,4.5,26782,4000,Popular spiritual destination in Varanasi,Varanasi Airport,33 km
+Pune,Dagdusheth Temple,Temple,Nov–Feb,4.2,82023,2000,Popular temple destination in Pune,Pune Airport,14 km
+Bengaluru,Bangalore Palace,Palace,Oct–Feb,4.3,97245,2500,Popular palace destination in Bengaluru,Bengaluru Airport,15 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.8,71073,2000,Popular church destination in Mysuru,Mysuru Airport,34 km
+Srinagar,Mughal Gardens,Garden,Nov–Feb,4.2,71697,4000,Popular garden destination in Srinagar,Srinagar Airport,25 km
+Jaipur,Nahargarh Fort,Historical,Oct–Mar,4.4,17341,3000,Popular historical destination in Jaipur,Jaipur Airport,6 km
+Shimla,Jakhoo Temple,Temple,Sep–Feb,4.7,94948,2500,Popular temple destination in Shimla,Shimla Airport,17 km
+Agra,Fatehpur Sikri,Historical,Oct–Mar,4.5,26922,2500,Popular historical destination in Agra,Agra Airport,27 km
+Srinagar,Dal Lake,Lake,Nov–Feb,4.8,48961,2500,Popular lake destination in Srinagar,Srinagar Airport,20 km
+Pune,Shaniwar Wada,Historical,Nov–Feb,4.3,99570,3000,Popular historical destination in Pune,Pune Airport,18 km
+Mumbai,Marine Drive,Coastal,Oct–Mar,4.5,99267,2000,Popular coastal destination in Mumbai,Mumbai Airport,17 km
+Shimla,The Ridge,Landmark,Nov–Feb,4.5,91752,3500,Popular landmark destination in Shimla,Shimla Airport,12 km
+Varanasi,Assi Ghat,Spiritual,Nov–Feb,4.6,17602,2000,Popular spiritual destination in Varanasi,Varanasi Airport,29 km
+Bengaluru,Bangalore Palace,Palace,Oct–Feb,4.4,60331,3500,Popular palace destination in Bengaluru,Bengaluru Airport,20 km
+Shimla,The Ridge,Landmark,Nov–Feb,4.3,45570,3500,Popular landmark destination in Shimla,Shimla Airport,20 km
+Jaipur,City Palace,Palace,Oct–Mar,4.8,10950,4000,Popular palace destination in Jaipur,Jaipur Airport,28 km
+Amritsar,Durgiana Temple,Temple,Sep–Feb,4.4,89696,3500,Popular temple destination in Amritsar,Amritsar Airport,36 km
+Chennai,Marina Beach,Beach,Sep–Feb,4.3,37465,2500,Popular beach destination in Chennai,Chennai Airport,20 km
+Srinagar,Mughal Gardens,Garden,Oct–Mar,4.4,46764,3000,Popular garden destination in Srinagar,Srinagar Airport,7 km
+Goa,Dudhsagar Falls,Nature,Oct–Feb,4.6,37090,2500,Popular nature destination in Goa,Goa Airport,18 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.9,12632,3000,Popular heritage destination in Aurangabad,Aurangabad Airport,33 km
+Udaipur,City Palace,Palace,Oct–Feb,4.4,71118,2500,Popular palace destination in Udaipur,Udaipur Airport,27 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.8,22176,2000,Popular historical destination in Kochi,Kochi Airport,16 km
+Jaipur,City Palace,Palace,Oct–Mar,4.7,79496,2000,Popular palace destination in Jaipur,Jaipur Airport,26 km
+Manali,Old Manali,Town,Nov–Feb,4.8,34848,4000,Popular town destination in Manali,Manali Airport,20 km
+Kolkata,Indian Museum,Museum,Nov–Feb,4.5,73215,3000,Popular museum destination in Kolkata,Kolkata Airport,36 km
+Udaipur,Jag Mandir,Island,Oct–Feb,4.2,17456,4000,Popular island destination in Udaipur,Udaipur Airport,37 km
+Manali,Mall Road,Landmark,Oct–Feb,4.8,45624,3000,Popular landmark destination in Manali,Manali Airport,12 km
+Mumbai,Sanjay Gandhi National Park,Nature,Sep–Feb,4.6,73004,2000,Popular nature destination in Mumbai,Mumbai Airport,30 km
+Delhi,Humayun's Tomb,Historical,Sep–Feb,4.2,75484,3000,Popular historical destination in Delhi,Delhi Airport,15 km
+Bengaluru,Cubbon Park,Nature,Nov–Feb,4.3,18113,2000,Popular nature destination in Bengaluru,Bengaluru Airport,12 km
+Varanasi,Kashi Vishwanath Temple,Temple,Sep–Feb,4.4,19624,3000,Popular temple destination in Varanasi,Varanasi Airport,8 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.7,39760,2000,Popular coastal destination in Kochi,Kochi Airport,22 km
+Mumbai,Sanjay Gandhi National Park,Nature,Nov–Feb,4.3,57970,2000,Popular nature destination in Mumbai,Mumbai Airport,20 km
+Aurangabad,Ajanta Caves,Heritage,Oct–Feb,4.8,14629,2000,Popular heritage destination in Aurangabad,Aurangabad Airport,12 km
+Jaipur,Hawa Mahal,Monument,Oct–Feb,4.9,87600,3500,Popular monument destination in Jaipur,Jaipur Airport,27 km
+Kolkata,Howrah Bridge,Landmark,Sep–Feb,4.6,70025,3500,Popular landmark destination in Kolkata,Kolkata Airport,5 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Mar,4.8,31089,2000,Popular monument destination in Agra,Agra Airport,21 km
+Shimla,Kufri,Hill Station,Oct–Feb,4.9,11810,3500,Popular hill station destination in Shimla,Shimla Airport,16 km
+Amritsar,Golden Temple,Temple,Nov–Feb,4.6,24337,2000,Popular temple destination in Amritsar,Amritsar Airport,30 km
+Delhi,Qutub Minar,Monument,Oct–Mar,4.8,54752,4000,Popular monument destination in Delhi,Delhi Airport,22 km
+Bengaluru,Cubbon Park,Nature,Sep–Feb,4.6,89769,3500,Popular nature destination in Bengaluru,Bengaluru Airport,6 km
+Kolkata,Dakshineswar Temple,Temple,Nov–Feb,4.4,15223,4000,Popular temple destination in Kolkata,Kolkata Airport,27 km
+Mysuru,Mysore Zoo,Zoo,Nov–Feb,4.5,65980,3000,Popular zoo destination in Mysuru,Mysuru Airport,11 km
+Udaipur,City Palace,Palace,Oct–Feb,4.3,82215,2000,Popular palace destination in Udaipur,Udaipur Airport,36 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Feb,4.3,30250,2500,Popular nature destination in Bengaluru,Bengaluru Airport,28 km
+Bengaluru,ISKCON Temple,Temple,Nov–Feb,4.9,12815,3000,Popular temple destination in Bengaluru,Bengaluru Airport,33 km
+Agra,Fatehpur Sikri,Historical,Oct–Feb,4.6,91528,3500,Popular historical destination in Agra,Agra Airport,5 km
+Kolkata,Eco Park,Nature,Oct–Mar,4.6,23723,3500,Popular nature destination in Kolkata,Kolkata Airport,29 km
+Munnar,Eravikulam National Park,Nature,Oct–Feb,4.8,15423,2500,Popular nature destination in Munnar,Munnar Airport,37 km
+Mysuru,Chamundi Hills,Hill,Oct–Mar,4.5,16275,2000,Popular hill destination in Mysuru,Mysuru Airport,34 km
+Delhi,Red Fort,Historical,Oct–Feb,4.7,97521,3500,Popular historical destination in Delhi,Delhi Airport,5 km
+Munnar,Eravikulam National Park,Nature,Oct–Mar,4.9,53063,3000,Popular nature destination in Munnar,Munnar Airport,27 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.8,29268,2500,Popular heritage destination in Aurangabad,Aurangabad Airport,24 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.8,7212,4000,Popular church destination in Mysuru,Mysuru Airport,8 km
+Agra,Taj Mahal,Monument,Nov–Feb,4.4,55456,2500,Popular monument destination in Agra,Agra Airport,40 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Mar,4.3,9485,3500,Popular entertainment destination in Hyderabad,Hyderabad Airport,33 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.5,95550,4000,Popular monument destination in Agra,Agra Airport,23 km
+Goa,Anjuna Beach,Beach,Nov–Feb,4.7,75141,2500,Popular beach destination in Goa,Goa Airport,35 km
+Delhi,India Gate,Landmark,Oct–Mar,4.7,23303,3000,Popular landmark destination in Delhi,Delhi Airport,38 km
+Kolkata,Howrah Bridge,Landmark,Oct–Feb,4.3,91277,4000,Popular landmark destination in Kolkata,Kolkata Airport,8 km
+Munnar,Tea Gardens,Nature,Nov–Feb,4.8,53028,3500,Popular nature destination in Munnar,Munnar Airport,40 km
+Udaipur,Lake Pichola,Lake,Sep–Feb,4.7,44286,3000,Popular lake destination in Udaipur,Udaipur Airport,39 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Mar,4.9,86114,3500,Popular hill station destination in Bengaluru,Bengaluru Airport,5 km
+Bengaluru,Nandi Hills,Hill Station,Nov–Feb,4.8,89627,2000,Popular hill station destination in Bengaluru,Bengaluru Airport,21 km
+Goa,Dudhsagar Falls,Nature,Sep–Feb,4.5,39840,3500,Popular nature destination in Goa,Goa Airport,39 km
+Srinagar,Pahalgam,Valley,Oct–Mar,4.5,24967,3500,Popular valley destination in Srinagar,Srinagar Airport,23 km
+Udaipur,Jag Mandir,Island,Nov–Feb,4.6,70795,3500,Popular island destination in Udaipur,Udaipur Airport,18 km
+Aurangabad,Bibi Ka Maqbara,Monument,Nov–Feb,4.5,47538,2000,Popular monument destination in Aurangabad,Aurangabad Airport,6 km
+Srinagar,Mughal Gardens,Garden,Oct–Feb,4.5,36569,2500,Popular garden destination in Srinagar,Srinagar Airport,13 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.8,36717,4000,Popular historical destination in Hyderabad,Hyderabad Airport,14 km
+Shimla,Christ Church,Church,Oct–Mar,4.7,87943,2500,Popular church destination in Shimla,Shimla Airport,8 km
+Bengaluru,ISKCON Temple,Temple,Nov–Feb,4.3,27928,4000,Popular temple destination in Bengaluru,Bengaluru Airport,30 km
+Pune,Khadakwasla Dam,Nature,Oct–Mar,4.8,5240,2000,Popular nature destination in Pune,Pune Airport,23 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.4,70992,3500,Popular memorial destination in Amritsar,Amritsar Airport,30 km
+Manali,Hadimba Temple,Temple,Sep–Feb,4.3,54827,2500,Popular temple destination in Manali,Manali Airport,36 km
+Shimla,Jakhoo Temple,Temple,Sep–Feb,4.3,24732,3500,Popular temple destination in Shimla,Shimla Airport,32 km
+Munnar,Mattupetty Dam,Nature,Sep–Feb,4.3,52978,2000,Popular nature destination in Munnar,Munnar Airport,28 km
+Chennai,Marina Beach,Beach,Oct–Feb,4.5,69300,3000,Popular beach destination in Chennai,Chennai Airport,11 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.8,23464,3500,Popular garden destination in Agra,Agra Airport,40 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.5,67892,2000,Popular historical destination in Kochi,Kochi Airport,25 km
+Udaipur,Sajjangarh Palace,Palace,Oct–Mar,4.6,99805,3500,Popular palace destination in Udaipur,Udaipur Airport,7 km
+Goa,Anjuna Beach,Beach,Sep–Feb,4.8,12074,4000,Popular beach destination in Goa,Goa Airport,13 km
+Aurangabad,Bibi Ka Maqbara,Monument,Sep–Feb,4.4,86712,4000,Popular monument destination in Aurangabad,Aurangabad Airport,31 km
+Manali,Mall Road,Landmark,Oct–Feb,4.7,88581,2500,Popular landmark destination in Manali,Manali Airport,32 km
+Mumbai,Sanjay Gandhi National Park,Nature,Nov–Feb,4.9,37283,4000,Popular nature destination in Mumbai,Mumbai Airport,20 km
+Manali,Hadimba Temple,Temple,Oct–Mar,4.4,56827,3500,Popular temple destination in Manali,Manali Airport,11 km
+Chennai,Fort St George,Historical,Oct–Feb,4.4,64572,3500,Popular historical destination in Chennai,Chennai Airport,6 km
+Amritsar,Durgiana Temple,Temple,Oct–Feb,4.6,48350,2000,Popular temple destination in Amritsar,Amritsar Airport,14 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.4,72515,2500,Popular historical destination in Jaipur,Jaipur Airport,20 km
+Agra,Fatehpur Sikri,Historical,Sep–Feb,4.7,66238,3000,Popular historical destination in Agra,Agra Airport,40 km
+Jaipur,Hawa Mahal,Monument,Oct–Feb,4.6,57518,3000,Popular monument destination in Jaipur,Jaipur Airport,33 km
+Amritsar,Partition Museum,Museum,Sep–Feb,4.2,77517,3500,Popular museum destination in Amritsar,Amritsar Airport,13 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.4,69513,4000,Popular monument destination in Agra,Agra Airport,11 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Feb,4.9,11804,2500,Popular nature destination in Mumbai,Mumbai Airport,23 km
+Varanasi,Sarnath,Historical,Oct–Feb,4.3,86466,4000,Popular historical destination in Varanasi,Varanasi Airport,14 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.5,48314,4000,Popular spiritual destination in Varanasi,Varanasi Airport,6 km
+Varanasi,Assi Ghat,Spiritual,Oct–Feb,4.7,32873,4000,Popular spiritual destination in Varanasi,Varanasi Airport,23 km
+Mysuru,Chamundi Hills,Hill,Sep–Feb,4.8,91358,3000,Popular hill destination in Mysuru,Mysuru Airport,17 km
+Pune,Aga Khan Palace,Historical,Nov–Feb,4.8,94985,3500,Popular historical destination in Pune,Pune Airport,39 km
+Hyderabad,Hussain Sagar,Lake,Oct–Feb,4.8,97776,3000,Popular lake destination in Hyderabad,Hyderabad Airport,20 km
+Udaipur,City Palace,Palace,Sep–Feb,4.7,57125,3500,Popular palace destination in Udaipur,Udaipur Airport,16 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.5,93803,4000,Popular palace destination in Mysuru,Mysuru Airport,37 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.4,54746,4000,Popular garden destination in Agra,Agra Airport,16 km
+Pune,Khadakwasla Dam,Nature,Oct–Mar,4.6,69543,2000,Popular nature destination in Pune,Pune Airport,29 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.3,20267,2500,Popular temple destination in Amritsar,Amritsar Airport,31 km
+Srinagar,Dal Lake,Lake,Nov–Feb,4.4,89923,2500,Popular lake destination in Srinagar,Srinagar Airport,10 km
+Jaipur,Jal Mahal,Lake,Oct–Mar,4.5,23728,2500,Popular lake destination in Jaipur,Jaipur Airport,17 km
+Delhi,Red Fort,Historical,Nov–Feb,4.5,53974,2000,Popular historical destination in Delhi,Delhi Airport,26 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.5,26551,2000,Popular historical destination in Jaipur,Jaipur Airport,11 km
+Jaipur,Jal Mahal,Lake,Nov–Feb,4.6,95040,2500,Popular lake destination in Jaipur,Jaipur Airport,39 km
+Manali,Old Manali,Town,Nov–Feb,4.5,21555,4000,Popular town destination in Manali,Manali Airport,27 km
+Udaipur,City Palace,Palace,Sep–Feb,4.9,49227,2000,Popular palace destination in Udaipur,Udaipur Airport,14 km
+Manali,Old Manali,Town,Nov–Feb,4.7,38773,3500,Popular town destination in Manali,Manali Airport,20 km
+Jaipur,Jal Mahal,Lake,Nov–Feb,4.9,34357,3000,Popular lake destination in Jaipur,Jaipur Airport,14 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.5,27028,3000,Popular palace destination in Mysuru,Mysuru Airport,11 km
+Kolkata,Victoria Memorial,Museum,Oct–Mar,4.3,27020,2500,Popular museum destination in Kolkata,Kolkata Airport,31 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.3,91633,2500,Popular beach destination in Goa,Goa Airport,6 km
+Munnar,Echo Point,Viewpoint,Oct–Mar,4.4,86330,2000,Popular viewpoint destination in Munnar,Munnar Airport,32 km
+Pune,Dagdusheth Temple,Temple,Oct–Mar,4.8,86753,2500,Popular temple destination in Pune,Pune Airport,26 km
+Manali,Solang Valley,Valley,Sep–Feb,4.8,91504,3000,Popular valley destination in Manali,Manali Airport,8 km
+Manali,Rohtang Pass,Mountain,Oct–Mar,4.8,92725,3500,Popular mountain destination in Manali,Manali Airport,39 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.7,67865,2000,Popular palace destination in Mysuru,Mysuru Airport,33 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.3,84208,2000,Popular historical destination in Kochi,Kochi Airport,17 km
+Udaipur,Lake Pichola,Lake,Nov–Feb,4.7,87246,4000,Popular lake destination in Udaipur,Udaipur Airport,13 km
+Agra,Itmad-ud-Daulah,Monument,Nov–Feb,4.3,66564,4000,Popular monument destination in Agra,Agra Airport,39 km
+Aurangabad,Ellora Caves,Heritage,Oct–Mar,4.5,43741,3500,Popular heritage destination in Aurangabad,Aurangabad Airport,12 km
+Srinagar,Dal Lake,Lake,Nov–Feb,4.6,90247,3000,Popular lake destination in Srinagar,Srinagar Airport,21 km
+Jaipur,Jal Mahal,Lake,Oct–Mar,4.6,23109,4000,Popular lake destination in Jaipur,Jaipur Airport,8 km
+Amritsar,Partition Museum,Museum,Oct–Feb,4.7,37018,3000,Popular museum destination in Amritsar,Amritsar Airport,12 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.7,64100,4000,Popular heritage destination in Chennai,Chennai Airport,6 km
+Srinagar,Pahalgam,Valley,Nov–Feb,4.5,38524,4000,Popular valley destination in Srinagar,Srinagar Airport,9 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Oct–Feb,4.5,18151,2000,Popular spiritual destination in Varanasi,Varanasi Airport,7 km
+Jaipur,City Palace,Palace,Sep–Feb,4.8,21379,2500,Popular palace destination in Jaipur,Jaipur Airport,28 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.2,39027,3500,Popular coastal destination in Kochi,Kochi Airport,9 km
+Agra,Taj Mahal,Monument,Oct–Feb,4.5,8456,2000,Popular monument destination in Agra,Agra Airport,23 km
+Manali,Old Manali,Town,Oct–Feb,4.5,67306,3500,Popular town destination in Manali,Manali Airport,39 km
+Kochi,Fort Kochi,Historical,Nov–Feb,4.2,5280,2000,Popular historical destination in Kochi,Kochi Airport,30 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Sep–Feb,4.8,15282,2500,Popular nature destination in Bengaluru,Bengaluru Airport,17 km
+Pune,Dagdusheth Temple,Temple,Oct–Feb,4.5,13338,3000,Popular temple destination in Pune,Pune Airport,32 km
+Chennai,Kapaleeshwarar Temple,Temple,Nov–Feb,4.6,48104,3000,Popular temple destination in Chennai,Chennai Airport,31 km
+Mumbai,Elephanta Caves,Heritage,Oct–Mar,4.7,21914,3000,Popular heritage destination in Mumbai,Mumbai Airport,21 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.4,99685,3000,Popular temple destination in Amritsar,Amritsar Airport,26 km
+Srinagar,Shankaracharya Temple,Temple,Sep–Feb,4.8,88016,4000,Popular temple destination in Srinagar,Srinagar Airport,21 km
+Bengaluru,Cubbon Park,Nature,Sep–Feb,4.8,14048,3000,Popular nature destination in Bengaluru,Bengaluru Airport,19 km
+Jaipur,Nahargarh Fort,Historical,Nov–Feb,4.6,18333,3000,Popular historical destination in Jaipur,Jaipur Airport,12 km
+Goa,Fort Aguada,Historical,Sep–Feb,4.9,83021,3500,Popular historical destination in Goa,Goa Airport,22 km
+Srinagar,Mughal Gardens,Garden,Oct–Feb,4.5,71442,2500,Popular garden destination in Srinagar,Srinagar Airport,16 km
+Munnar,Echo Point,Viewpoint,Nov–Feb,4.3,98622,3500,Popular viewpoint destination in Munnar,Munnar Airport,35 km
+Manali,Solang Valley,Valley,Oct–Mar,4.8,81941,2500,Popular valley destination in Manali,Manali Airport,37 km
+Mumbai,Gateway of India,Landmark,Oct–Feb,4.8,69084,2000,Popular landmark destination in Mumbai,Mumbai Airport,39 km
+Delhi,India Gate,Landmark,Oct–Feb,4.4,44493,3500,Popular landmark destination in Delhi,Delhi Airport,16 km
+Jaipur,City Palace,Palace,Sep–Feb,4.4,7214,3500,Popular palace destination in Jaipur,Jaipur Airport,15 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.7,13152,2000,Popular historical destination in Hyderabad,Hyderabad Airport,29 km
+Shimla,Christ Church,Church,Sep–Feb,4.6,59536,3500,Popular church destination in Shimla,Shimla Airport,5 km
+Agra,Agra Fort,Historical,Oct–Feb,4.2,19040,3000,Popular historical destination in Agra,Agra Airport,23 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.2,61025,2000,Popular hill destination in Mysuru,Mysuru Airport,32 km
+Munnar,Top Station,Hill,Oct–Mar,4.6,91677,2500,Popular hill destination in Munnar,Munnar Airport,26 km
+Srinagar,Shankaracharya Temple,Temple,Oct–Feb,4.2,12705,2000,Popular temple destination in Srinagar,Srinagar Airport,34 km
+Aurangabad,Ajanta Caves,Heritage,Oct–Mar,4.9,51657,2500,Popular heritage destination in Aurangabad,Aurangabad Airport,9 km
+Jaipur,Jal Mahal,Lake,Nov–Feb,4.4,63621,4000,Popular lake destination in Jaipur,Jaipur Airport,25 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Mar,4.6,20445,3000,Popular nature destination in Mumbai,Mumbai Airport,13 km
+Mysuru,Brindavan Gardens,Garden,Oct–Mar,4.2,78260,2000,Popular garden destination in Mysuru,Mysuru Airport,38 km
+Srinagar,Mughal Gardens,Garden,Oct–Mar,4.9,66800,2500,Popular garden destination in Srinagar,Srinagar Airport,15 km
+Mumbai,Elephanta Caves,Heritage,Oct–Feb,4.3,6982,2000,Popular heritage destination in Mumbai,Mumbai Airport,39 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Feb,4.5,88812,3000,Popular museum destination in Hyderabad,Hyderabad Airport,34 km
+Hyderabad,Ramoji Film City,Entertainment,Sep–Feb,4.3,87140,2500,Popular entertainment destination in Hyderabad,Hyderabad Airport,32 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Feb,4.7,48826,4000,Popular entertainment destination in Hyderabad,Hyderabad Airport,15 km
+Hyderabad,Salar Jung Museum,Museum,Nov–Feb,4.5,81967,2000,Popular museum destination in Hyderabad,Hyderabad Airport,34 km
+Amritsar,Wagah Border,Landmark,Oct–Mar,4.3,60147,3000,Popular landmark destination in Amritsar,Amritsar Airport,9 km
+Jaipur,Hawa Mahal,Monument,Nov–Feb,4.5,70283,2000,Popular monument destination in Jaipur,Jaipur Airport,30 km
+Munnar,Top Station,Hill,Oct–Mar,4.6,15545,4000,Popular hill destination in Munnar,Munnar Airport,25 km
+Udaipur,Lake Pichola,Lake,Sep–Feb,4.6,11267,3500,Popular lake destination in Udaipur,Udaipur Airport,10 km
+Mysuru,Mysore Zoo,Zoo,Oct–Feb,4.2,84325,3500,Popular zoo destination in Mysuru,Mysuru Airport,33 km
+Kolkata,Victoria Memorial,Museum,Sep–Feb,4.6,60849,4000,Popular museum destination in Kolkata,Kolkata Airport,29 km
+Chennai,Marina Beach,Beach,Nov–Feb,4.6,41969,4000,Popular beach destination in Chennai,Chennai Airport,40 km
+Mumbai,Marine Drive,Coastal,Sep–Feb,4.4,54387,2000,Popular coastal destination in Mumbai,Mumbai Airport,20 km
+Chennai,Mahabalipuram,Heritage,Nov–Feb,4.7,89877,2500,Popular heritage destination in Chennai,Chennai Airport,26 km
+Kochi,Cherai Beach,Beach,Oct–Mar,4.3,60499,2000,Popular beach destination in Kochi,Kochi Airport,11 km
+Kochi,Cherai Beach,Beach,Oct–Feb,4.7,6842,4000,Popular beach destination in Kochi,Kochi Airport,13 km
+Delhi,Qutub Minar,Monument,Nov–Feb,4.5,81384,4000,Popular monument destination in Delhi,Delhi Airport,6 km
+Mumbai,Gateway of India,Landmark,Oct–Mar,4.5,88882,4000,Popular landmark destination in Mumbai,Mumbai Airport,16 km
+Amritsar,Partition Museum,Museum,Oct–Mar,4.3,39065,2000,Popular museum destination in Amritsar,Amritsar Airport,17 km
+Jaipur,Jal Mahal,Lake,Sep–Feb,4.4,78971,3500,Popular lake destination in Jaipur,Jaipur Airport,6 km
+Udaipur,City Palace,Palace,Sep–Feb,4.4,68529,4000,Popular palace destination in Udaipur,Udaipur Airport,29 km
+Aurangabad,Panchakki,Historical,Oct–Mar,4.5,71967,2500,Popular historical destination in Aurangabad,Aurangabad Airport,10 km
+Agra,Fatehpur Sikri,Historical,Oct–Mar,4.8,86760,4000,Popular historical destination in Agra,Agra Airport,10 km
+Varanasi,Sarnath,Historical,Sep–Feb,4.6,42537,2000,Popular historical destination in Varanasi,Varanasi Airport,14 km
+Kolkata,Victoria Memorial,Museum,Nov–Feb,4.6,6165,2500,Popular museum destination in Kolkata,Kolkata Airport,10 km
+Manali,Rohtang Pass,Mountain,Oct–Mar,4.7,86925,3000,Popular mountain destination in Manali,Manali Airport,11 km
+Udaipur,Sajjangarh Palace,Palace,Sep–Feb,4.8,21107,2500,Popular palace destination in Udaipur,Udaipur Airport,23 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.5,17591,3000,Popular hill destination in Mysuru,Mysuru Airport,14 km
+Goa,Dudhsagar Falls,Nature,Oct–Mar,4.3,34933,2500,Popular nature destination in Goa,Goa Airport,39 km
+Srinagar,Dal Lake,Lake,Sep–Feb,4.9,96600,2000,Popular lake destination in Srinagar,Srinagar Airport,27 km
+Varanasi,Sarnath,Historical,Oct–Feb,4.6,87272,4000,Popular historical destination in Varanasi,Varanasi Airport,34 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.7,29391,2500,Popular spiritual destination in Varanasi,Varanasi Airport,5 km
+Aurangabad,Daulatabad Fort,Historical,Nov–Feb,4.6,8027,2000,Popular historical destination in Aurangabad,Aurangabad Airport,6 km
+Srinagar,Pahalgam,Valley,Oct–Feb,4.4,88795,4000,Popular valley destination in Srinagar,Srinagar Airport,11 km
+Aurangabad,Ajanta Caves,Heritage,Sep–Feb,4.3,95442,3500,Popular heritage destination in Aurangabad,Aurangabad Airport,21 km
+Manali,Mall Road,Landmark,Oct–Feb,4.8,23876,3500,Popular landmark destination in Manali,Manali Airport,29 km
+Mumbai,Sanjay Gandhi National Park,Nature,Nov–Feb,4.3,65884,2000,Popular nature destination in Mumbai,Mumbai Airport,7 km
+Shimla,Mall Road,Landmark,Oct–Mar,4.4,87449,4000,Popular landmark destination in Shimla,Shimla Airport,36 km
+Varanasi,Kashi Vishwanath Temple,Temple,Nov–Feb,4.7,36999,2500,Popular temple destination in Varanasi,Varanasi Airport,17 km
+Bengaluru,Nandi Hills,Hill Station,Nov–Feb,4.9,69813,4000,Popular hill station destination in Bengaluru,Bengaluru Airport,19 km
+Chennai,Kapaleeshwarar Temple,Temple,Oct–Feb,4.3,23292,2500,Popular temple destination in Chennai,Chennai Airport,5 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Oct–Feb,4.3,70860,3000,Popular spiritual destination in Varanasi,Varanasi Airport,12 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Sep–Feb,4.5,32235,2500,Popular nature destination in Bengaluru,Bengaluru Airport,15 km
+Shimla,Christ Church,Church,Oct–Feb,4.3,90267,2500,Popular church destination in Shimla,Shimla Airport,9 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.2,57831,2500,Popular memorial destination in Amritsar,Amritsar Airport,15 km
+Shimla,Mall Road,Landmark,Oct–Feb,4.9,69196,4000,Popular landmark destination in Shimla,Shimla Airport,11 km
+Amritsar,Durgiana Temple,Temple,Oct–Feb,4.5,55724,2500,Popular temple destination in Amritsar,Amritsar Airport,27 km
+Shimla,Jakhoo Temple,Temple,Oct–Feb,4.7,97948,3000,Popular temple destination in Shimla,Shimla Airport,34 km
+Delhi,Red Fort,Historical,Oct–Feb,4.2,74015,2500,Popular historical destination in Delhi,Delhi Airport,23 km
+Mumbai,Elephanta Caves,Heritage,Oct–Feb,4.7,68648,3500,Popular heritage destination in Mumbai,Mumbai Airport,14 km
+Goa,Baga Beach,Beach,Sep–Feb,4.3,69600,4000,Popular beach destination in Goa,Goa Airport,40 km
+Pune,Khadakwasla Dam,Nature,Oct–Feb,4.3,19562,3500,Popular nature destination in Pune,Pune Airport,9 km
+Shimla,Jakhoo Temple,Temple,Oct–Feb,4.7,95728,4000,Popular temple destination in Shimla,Shimla Airport,20 km
+Shimla,Christ Church,Church,Oct–Feb,4.4,39441,2500,Popular church destination in Shimla,Shimla Airport,33 km
+Srinagar,Mughal Gardens,Garden,Oct–Mar,4.7,51566,3500,Popular garden destination in Srinagar,Srinagar Airport,8 km
+Pune,Shaniwar Wada,Historical,Oct–Mar,4.6,27807,4000,Popular historical destination in Pune,Pune Airport,12 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.8,7695,3500,Popular monument destination in Agra,Agra Airport,40 km
+Srinagar,Shankaracharya Temple,Temple,Sep–Feb,4.5,41279,3500,Popular temple destination in Srinagar,Srinagar Airport,24 km
+Delhi,India Gate,Landmark,Oct–Feb,4.6,27094,4000,Popular landmark destination in Delhi,Delhi Airport,25 km
+Pune,Dagdusheth Temple,Temple,Oct–Mar,4.3,13224,3000,Popular temple destination in Pune,Pune Airport,29 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.2,78088,4000,Popular temple destination in Amritsar,Amritsar Airport,7 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.5,82438,2500,Popular beach destination in Goa,Goa Airport,27 km
+Srinagar,Gulmarg,Hill Station,Oct–Feb,4.4,59989,3000,Popular hill station destination in Srinagar,Srinagar Airport,28 km
+Munnar,Mattupetty Dam,Nature,Sep–Feb,4.8,81249,2000,Popular nature destination in Munnar,Munnar Airport,22 km
+Varanasi,Sarnath,Historical,Sep–Feb,4.5,37390,2000,Popular historical destination in Varanasi,Varanasi Airport,38 km
+Agra,Taj Mahal,Monument,Sep–Feb,4.7,34942,3500,Popular monument destination in Agra,Agra Airport,32 km
+Shimla,Kufri,Hill Station,Sep–Feb,4.6,96195,3000,Popular hill station destination in Shimla,Shimla Airport,33 km
+Varanasi,Assi Ghat,Spiritual,Oct–Feb,4.5,45494,2000,Popular spiritual destination in Varanasi,Varanasi Airport,15 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Feb,4.3,43852,2000,Popular temple destination in Kolkata,Kolkata Airport,19 km
+Hyderabad,Charminar,Monument,Nov–Feb,4.8,59388,2500,Popular monument destination in Hyderabad,Hyderabad Airport,28 km
+Hyderabad,Ramoji Film City,Entertainment,Sep–Feb,4.5,15150,4000,Popular entertainment destination in Hyderabad,Hyderabad Airport,37 km
+Munnar,Top Station,Hill,Nov–Feb,4.5,70969,4000,Popular hill destination in Munnar,Munnar Airport,37 km
+Pune,Sinhagad Fort,Historical,Nov–Feb,4.5,28500,4000,Popular historical destination in Pune,Pune Airport,24 km
+Varanasi,Kashi Vishwanath Temple,Temple,Oct–Mar,4.8,44023,2500,Popular temple destination in Varanasi,Varanasi Airport,13 km
+Udaipur,Sajjangarh Palace,Palace,Sep–Feb,4.7,45453,4000,Popular palace destination in Udaipur,Udaipur Airport,27 km
+Kochi,Cherai Beach,Beach,Oct–Feb,4.9,42985,3000,Popular beach destination in Kochi,Kochi Airport,8 km
+Munnar,Echo Point,Viewpoint,Nov–Feb,4.4,79499,4000,Popular viewpoint destination in Munnar,Munnar Airport,7 km
+Mysuru,St. Philomena's Church,Church,Sep–Feb,4.8,96198,3500,Popular church destination in Mysuru,Mysuru Airport,27 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.3,97584,2000,Popular temple destination in Amritsar,Amritsar Airport,37 km
+Srinagar,Shankaracharya Temple,Temple,Oct–Mar,4.3,90531,3000,Popular temple destination in Srinagar,Srinagar Airport,34 km
+Chennai,Mahabalipuram,Heritage,Oct–Mar,4.7,31171,2500,Popular heritage destination in Chennai,Chennai Airport,27 km
+Kochi,Fort Kochi,Historical,Sep–Feb,4.9,64007,2500,Popular historical destination in Kochi,Kochi Airport,8 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Mar,4.7,39882,2000,Popular nature destination in Bengaluru,Bengaluru Airport,11 km
+Shimla,Mall Road,Landmark,Oct–Feb,4.2,73978,2500,Popular landmark destination in Shimla,Shimla Airport,23 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.5,71491,4000,Popular church destination in Mysuru,Mysuru Airport,11 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.5,66884,2500,Popular memorial destination in Amritsar,Amritsar Airport,34 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Mar,4.7,10788,3500,Popular museum destination in Hyderabad,Hyderabad Airport,38 km
+Aurangabad,Daulatabad Fort,Historical,Nov–Feb,4.5,30711,3500,Popular historical destination in Aurangabad,Aurangabad Airport,28 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.8,63606,2500,Popular temple destination in Amritsar,Amritsar Airport,11 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.7,95314,2500,Popular church destination in Mysuru,Mysuru Airport,18 km
+Jaipur,Nahargarh Fort,Historical,Sep–Feb,4.7,31140,3500,Popular historical destination in Jaipur,Jaipur Airport,37 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Feb,4.5,17315,4000,Popular museum destination in Hyderabad,Hyderabad Airport,13 km
+Shimla,Jakhoo Temple,Temple,Nov–Feb,4.3,68195,4000,Popular temple destination in Shimla,Shimla Airport,30 km
+Bengaluru,ISKCON Temple,Temple,Oct–Feb,4.9,28481,3000,Popular temple destination in Bengaluru,Bengaluru Airport,40 km
+Srinagar,Pahalgam,Valley,Oct–Mar,4.9,86457,4000,Popular valley destination in Srinagar,Srinagar Airport,23 km
+Shimla,Christ Church,Church,Nov–Feb,4.3,34773,2000,Popular church destination in Shimla,Shimla Airport,23 km
+Goa,Anjuna Beach,Beach,Sep–Feb,4.7,91243,4000,Popular beach destination in Goa,Goa Airport,30 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.2,29044,3000,Popular nature destination in Kolkata,Kolkata Airport,29 km
+Goa,Fort Aguada,Historical,Sep–Feb,4.6,40534,3500,Popular historical destination in Goa,Goa Airport,10 km
+Chennai,Guindy National Park,Nature,Oct–Feb,4.8,98594,2500,Popular nature destination in Chennai,Chennai Airport,26 km
+Kochi,Chinese Fishing Nets,Landmark,Oct–Mar,4.4,67859,2500,Popular landmark destination in Kochi,Kochi Airport,39 km
+Mysuru,St. Philomena's Church,Church,Oct–Feb,4.4,91009,4000,Popular church destination in Mysuru,Mysuru Airport,13 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.3,63952,3000,Popular beach destination in Goa,Goa Airport,27 km
+Shimla,The Ridge,Landmark,Oct–Mar,4.7,70612,4000,Popular landmark destination in Shimla,Shimla Airport,17 km
+Jaipur,Nahargarh Fort,Historical,Nov–Feb,4.5,37901,4000,Popular historical destination in Jaipur,Jaipur Airport,32 km
+Agra,Itmad-ud-Daulah,Monument,Nov–Feb,4.5,96793,3000,Popular monument destination in Agra,Agra Airport,20 km
+Manali,Solang Valley,Valley,Nov–Feb,4.7,53548,2000,Popular valley destination in Manali,Manali Airport,15 km
+Agra,Taj Mahal,Monument,Sep–Feb,4.5,98102,3000,Popular monument destination in Agra,Agra Airport,36 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.5,71041,2500,Popular historical destination in Goa,Goa Airport,5 km
+Amritsar,Jallianwala Bagh,Memorial,Nov–Feb,4.5,68545,3000,Popular memorial destination in Amritsar,Amritsar Airport,10 km
+Kochi,Chinese Fishing Nets,Landmark,Sep–Feb,4.7,72120,3000,Popular landmark destination in Kochi,Kochi Airport,15 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.6,13106,4000,Popular coastal destination in Kochi,Kochi Airport,17 km
+Amritsar,Durgiana Temple,Temple,Oct–Feb,4.3,93203,3500,Popular temple destination in Amritsar,Amritsar Airport,21 km
+Udaipur,Jag Mandir,Island,Nov–Feb,4.5,59557,2500,Popular island destination in Udaipur,Udaipur Airport,33 km
+Amritsar,Wagah Border,Landmark,Oct–Feb,4.3,73891,3500,Popular landmark destination in Amritsar,Amritsar Airport,16 km
+Munnar,Echo Point,Viewpoint,Nov–Feb,4.5,41685,3000,Popular viewpoint destination in Munnar,Munnar Airport,9 km
+Kolkata,Howrah Bridge,Landmark,Nov–Feb,4.6,8381,4000,Popular landmark destination in Kolkata,Kolkata Airport,22 km
+Udaipur,Lake Pichola,Lake,Sep–Feb,4.7,77583,3500,Popular lake destination in Udaipur,Udaipur Airport,35 km
+Mumbai,Sanjay Gandhi National Park,Nature,Sep–Feb,4.3,59414,3500,Popular nature destination in Mumbai,Mumbai Airport,13 km
+Pune,Sinhagad Fort,Historical,Oct–Mar,4.2,30695,4000,Popular historical destination in Pune,Pune Airport,13 km
+Goa,Anjuna Beach,Beach,Nov–Feb,4.8,84472,2000,Popular beach destination in Goa,Goa Airport,22 km
+Srinagar,Gulmarg,Hill Station,Nov–Feb,4.9,82208,2500,Popular hill station destination in Srinagar,Srinagar Airport,20 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.5,80813,3000,Popular historical destination in Jaipur,Jaipur Airport,33 km
+Bengaluru,ISKCON Temple,Temple,Nov–Feb,4.5,12223,4000,Popular temple destination in Bengaluru,Bengaluru Airport,9 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.8,64650,3000,Popular garden destination in Agra,Agra Airport,6 km
+Aurangabad,Bibi Ka Maqbara,Monument,Oct–Mar,4.8,13884,2000,Popular monument destination in Aurangabad,Aurangabad Airport,29 km
+Udaipur,City Palace,Palace,Sep–Feb,4.7,39474,2000,Popular palace destination in Udaipur,Udaipur Airport,24 km
+Chennai,Guindy National Park,Nature,Sep–Feb,4.4,62992,4000,Popular nature destination in Chennai,Chennai Airport,10 km
+Mysuru,Chamundi Hills,Hill,Nov–Feb,4.4,88516,4000,Popular hill destination in Mysuru,Mysuru Airport,30 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.5,20298,3500,Popular historical destination in Kochi,Kochi Airport,35 km
+Pune,Shaniwar Wada,Historical,Sep–Feb,4.9,39114,2500,Popular historical destination in Pune,Pune Airport,27 km
+Mumbai,Marine Drive,Coastal,Oct–Mar,4.4,23766,2500,Popular coastal destination in Mumbai,Mumbai Airport,11 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Feb,4.9,47183,3000,Popular nature destination in Bengaluru,Bengaluru Airport,39 km
+Kolkata,Eco Park,Nature,Oct–Mar,4.3,28275,3000,Popular nature destination in Kolkata,Kolkata Airport,15 km
+Agra,Agra Fort,Historical,Oct–Mar,4.6,66835,2000,Popular historical destination in Agra,Agra Airport,18 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.2,64533,2500,Popular monument destination in Jaipur,Jaipur Airport,15 km
+Mysuru,St. Philomena's Church,Church,Oct–Mar,4.6,8295,2000,Popular church destination in Mysuru,Mysuru Airport,20 km
+Munnar,Echo Point,Viewpoint,Oct–Feb,4.2,74115,3500,Popular viewpoint destination in Munnar,Munnar Airport,21 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.8,59728,2500,Popular hill destination in Mysuru,Mysuru Airport,33 km
+Shimla,Kufri,Hill Station,Sep–Feb,4.4,70461,2500,Popular hill station destination in Shimla,Shimla Airport,11 km
+Chennai,Kapaleeshwarar Temple,Temple,Oct–Feb,4.4,53028,2000,Popular temple destination in Chennai,Chennai Airport,6 km
+Delhi,Red Fort,Historical,Sep–Feb,4.4,61943,2000,Popular historical destination in Delhi,Delhi Airport,17 km
+Kochi,Cherai Beach,Beach,Nov–Feb,4.6,70339,3000,Popular beach destination in Kochi,Kochi Airport,27 km
+Goa,Dudhsagar Falls,Nature,Sep–Feb,4.5,58314,2000,Popular nature destination in Goa,Goa Airport,15 km
+Mumbai,Juhu Beach,Beach,Oct–Mar,4.7,75553,2000,Popular beach destination in Mumbai,Mumbai Airport,32 km
+Aurangabad,Bibi Ka Maqbara,Monument,Oct–Mar,4.5,85079,3000,Popular monument destination in Aurangabad,Aurangabad Airport,7 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Feb,4.3,75211,3500,Popular nature destination in Mumbai,Mumbai Airport,16 km
+Amritsar,Durgiana Temple,Temple,Oct–Feb,4.4,69428,4000,Popular temple destination in Amritsar,Amritsar Airport,12 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.8,89706,4000,Popular historical destination in Goa,Goa Airport,39 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Feb,4.2,50833,2500,Popular lake destination in Udaipur,Udaipur Airport,9 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.2,38622,3000,Popular beach destination in Goa,Goa Airport,5 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.6,95132,4000,Popular palace destination in Mysuru,Mysuru Airport,40 km
+Bengaluru,Bangalore Palace,Palace,Sep–Feb,4.8,33556,3500,Popular palace destination in Bengaluru,Bengaluru Airport,24 km
+Munnar,Tea Gardens,Nature,Oct–Mar,4.8,92063,3500,Popular nature destination in Munnar,Munnar Airport,13 km
+Aurangabad,Panchakki,Historical,Oct–Mar,4.9,42515,3000,Popular historical destination in Aurangabad,Aurangabad Airport,6 km
+Mumbai,Marine Drive,Coastal,Nov–Feb,4.6,14440,2500,Popular coastal destination in Mumbai,Mumbai Airport,23 km
+Pune,Dagdusheth Temple,Temple,Sep–Feb,4.6,97527,4000,Popular temple destination in Pune,Pune Airport,23 km
+Srinagar,Gulmarg,Hill Station,Nov–Feb,4.9,78322,4000,Popular hill station destination in Srinagar,Srinagar Airport,28 km
+Bengaluru,Bangalore Palace,Palace,Sep–Feb,4.6,79409,2500,Popular palace destination in Bengaluru,Bengaluru Airport,27 km
+Munnar,Top Station,Hill,Nov–Feb,4.5,12827,4000,Popular hill destination in Munnar,Munnar Airport,15 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.9,10000,3000,Popular coastal destination in Kochi,Kochi Airport,36 km
+Mysuru,Chamundi Hills,Hill,Sep–Feb,4.4,36311,4000,Popular hill destination in Mysuru,Mysuru Airport,15 km
+Goa,Dudhsagar Falls,Nature,Nov–Feb,4.5,56366,2500,Popular nature destination in Goa,Goa Airport,6 km
+Chennai,Marina Beach,Beach,Oct–Mar,4.8,76289,3500,Popular beach destination in Chennai,Chennai Airport,35 km
+Manali,Rohtang Pass,Mountain,Nov–Feb,4.2,57246,2000,Popular mountain destination in Manali,Manali Airport,7 km
+Hyderabad,Ramoji Film City,Entertainment,Nov–Feb,4.6,82980,3500,Popular entertainment destination in Hyderabad,Hyderabad Airport,29 km
+Delhi,Lotus Temple,Religious,Sep–Feb,4.7,47055,3500,Popular religious destination in Delhi,Delhi Airport,30 km
+Amritsar,Jallianwala Bagh,Memorial,Oct–Feb,4.9,79525,2500,Popular memorial destination in Amritsar,Amritsar Airport,30 km
+Kolkata,Eco Park,Nature,Sep–Feb,4.2,8656,3000,Popular nature destination in Kolkata,Kolkata Airport,5 km
+Hyderabad,Salar Jung Museum,Museum,Sep–Feb,4.6,49984,2500,Popular museum destination in Hyderabad,Hyderabad Airport,21 km
+Shimla,The Ridge,Landmark,Nov–Feb,4.7,46141,3500,Popular landmark destination in Shimla,Shimla Airport,21 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.4,70148,3000,Popular nature destination in Kolkata,Kolkata Airport,6 km
+Kolkata,Howrah Bridge,Landmark,Sep–Feb,4.6,29618,3000,Popular landmark destination in Kolkata,Kolkata Airport,34 km
+Pune,Aga Khan Palace,Historical,Sep–Feb,4.6,86706,2000,Popular historical destination in Pune,Pune Airport,23 km
+Shimla,Christ Church,Church,Oct–Mar,4.5,65131,3500,Popular church destination in Shimla,Shimla Airport,5 km
+Jaipur,City Palace,Palace,Oct–Feb,4.6,28645,3500,Popular palace destination in Jaipur,Jaipur Airport,11 km
+Jaipur,City Palace,Palace,Oct–Feb,4.4,14118,2000,Popular palace destination in Jaipur,Jaipur Airport,17 km
+Goa,Dudhsagar Falls,Nature,Sep–Feb,4.3,84468,4000,Popular nature destination in Goa,Goa Airport,32 km
+Bengaluru,Cubbon Park,Nature,Sep–Feb,4.4,99068,4000,Popular nature destination in Bengaluru,Bengaluru Airport,25 km
+Aurangabad,Panchakki,Historical,Sep–Feb,4.8,17577,2500,Popular historical destination in Aurangabad,Aurangabad Airport,29 km
+Varanasi,Kashi Vishwanath Temple,Temple,Sep–Feb,4.3,94604,2500,Popular temple destination in Varanasi,Varanasi Airport,28 km
+Varanasi,Kashi Vishwanath Temple,Temple,Sep–Feb,4.7,34968,4000,Popular temple destination in Varanasi,Varanasi Airport,37 km
+Mysuru,Brindavan Gardens,Garden,Oct–Feb,4.5,68968,2000,Popular garden destination in Mysuru,Mysuru Airport,34 km
+Varanasi,Kashi Vishwanath Temple,Temple,Oct–Feb,4.9,55767,2500,Popular temple destination in Varanasi,Varanasi Airport,40 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Feb,4.4,26526,3000,Popular hill station destination in Bengaluru,Bengaluru Airport,23 km
+Agra,Taj Mahal,Monument,Nov–Feb,4.7,35172,4000,Popular monument destination in Agra,Agra Airport,11 km
+Udaipur,Lake Pichola,Lake,Nov–Feb,4.3,51646,3000,Popular lake destination in Udaipur,Udaipur Airport,17 km
+Jaipur,Jal Mahal,Lake,Oct–Mar,4.9,71774,2000,Popular lake destination in Jaipur,Jaipur Airport,14 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.7,82959,3500,Popular monument destination in Agra,Agra Airport,14 km
+Mysuru,Mysore Palace,Palace,Sep–Feb,4.5,82303,2500,Popular palace destination in Mysuru,Mysuru Airport,18 km
+Goa,Baga Beach,Beach,Oct–Feb,4.7,36757,3000,Popular beach destination in Goa,Goa Airport,26 km
+Mumbai,Gateway of India,Landmark,Sep–Feb,4.6,57131,2000,Popular landmark destination in Mumbai,Mumbai Airport,18 km
+Goa,Fort Aguada,Historical,Nov–Feb,4.8,86929,2500,Popular historical destination in Goa,Goa Airport,32 km
+Kolkata,Howrah Bridge,Landmark,Sep–Feb,4.8,36037,3500,Popular landmark destination in Kolkata,Kolkata Airport,36 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Feb,4.8,41067,3000,Popular lake destination in Udaipur,Udaipur Airport,19 km
+Pune,Sinhagad Fort,Historical,Nov–Feb,4.5,29035,3500,Popular historical destination in Pune,Pune Airport,22 km
+Goa,Fort Aguada,Historical,Sep–Feb,4.7,42047,2000,Popular historical destination in Goa,Goa Airport,24 km
+Goa,Fort Aguada,Historical,Nov–Feb,4.3,40715,4000,Popular historical destination in Goa,Goa Airport,15 km
+Kochi,Chinese Fishing Nets,Landmark,Oct–Feb,4.6,18646,3500,Popular landmark destination in Kochi,Kochi Airport,5 km
+Bengaluru,ISKCON Temple,Temple,Sep–Feb,4.4,20739,4000,Popular temple destination in Bengaluru,Bengaluru Airport,23 km
+Shimla,The Ridge,Landmark,Oct–Mar,4.5,60515,2000,Popular landmark destination in Shimla,Shimla Airport,10 km
+Srinagar,Mughal Gardens,Garden,Oct–Feb,4.3,10969,2500,Popular garden destination in Srinagar,Srinagar Airport,6 km
+Hyderabad,Hussain Sagar,Lake,Nov–Feb,4.3,15062,4000,Popular lake destination in Hyderabad,Hyderabad Airport,7 km
+Pune,Khadakwasla Dam,Nature,Sep–Feb,4.7,12702,3500,Popular nature destination in Pune,Pune Airport,30 km
+Kochi,Cherai Beach,Beach,Sep–Feb,4.5,50291,3500,Popular beach destination in Kochi,Kochi Airport,13 km
+Jaipur,City Palace,Palace,Nov–Feb,4.4,90406,2500,Popular palace destination in Jaipur,Jaipur Airport,27 km
+Munnar,Mattupetty Dam,Nature,Oct–Feb,4.3,20623,3000,Popular nature destination in Munnar,Munnar Airport,15 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.7,44340,4000,Popular monument destination in Agra,Agra Airport,14 km
+Manali,Solang Valley,Valley,Nov–Feb,4.5,17577,2500,Popular valley destination in Manali,Manali Airport,29 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Mar,4.7,64431,2500,Popular hill station destination in Bengaluru,Bengaluru Airport,7 km
+Chennai,Fort St George,Historical,Sep–Feb,4.8,49099,2000,Popular historical destination in Chennai,Chennai Airport,10 km
+Pune,Khadakwasla Dam,Nature,Sep–Feb,4.6,42719,2500,Popular nature destination in Pune,Pune Airport,36 km
+Varanasi,Kashi Vishwanath Temple,Temple,Nov–Feb,4.7,38310,3500,Popular temple destination in Varanasi,Varanasi Airport,32 km
+Munnar,Top Station,Hill,Oct–Mar,4.5,87744,2000,Popular hill destination in Munnar,Munnar Airport,7 km
+Bengaluru,ISKCON Temple,Temple,Oct–Mar,4.5,8086,3500,Popular temple destination in Bengaluru,Bengaluru Airport,5 km
+Delhi,Red Fort,Historical,Nov–Feb,4.6,48148,2000,Popular historical destination in Delhi,Delhi Airport,24 km
+Goa,Fort Aguada,Historical,Nov–Feb,4.4,71245,2500,Popular historical destination in Goa,Goa Airport,10 km
+Udaipur,Sajjangarh Palace,Palace,Oct–Mar,4.8,66584,2000,Popular palace destination in Udaipur,Udaipur Airport,36 km
+Manali,Rohtang Pass,Mountain,Nov–Feb,4.7,95175,2500,Popular mountain destination in Manali,Manali Airport,35 km
+Mysuru,Chamundi Hills,Hill,Nov–Feb,4.2,40723,3000,Popular hill destination in Mysuru,Mysuru Airport,16 km
+Hyderabad,Charminar,Monument,Sep–Feb,4.7,64601,2500,Popular monument destination in Hyderabad,Hyderabad Airport,9 km
+Delhi,Humayun's Tomb,Historical,Sep–Feb,4.7,35080,2000,Popular historical destination in Delhi,Delhi Airport,28 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Mar,4.4,16858,4000,Popular lake destination in Udaipur,Udaipur Airport,27 km
+Goa,Baga Beach,Beach,Sep–Feb,4.5,50576,4000,Popular beach destination in Goa,Goa Airport,6 km
+Udaipur,Sajjangarh Palace,Palace,Oct–Feb,4.5,7941,2500,Popular palace destination in Udaipur,Udaipur Airport,34 km
+Delhi,Qutub Minar,Monument,Sep–Feb,4.2,28251,3500,Popular monument destination in Delhi,Delhi Airport,22 km
+Aurangabad,Daulatabad Fort,Historical,Oct–Mar,4.6,75634,2500,Popular historical destination in Aurangabad,Aurangabad Airport,25 km
+Aurangabad,Ellora Caves,Heritage,Oct–Feb,4.8,95322,4000,Popular heritage destination in Aurangabad,Aurangabad Airport,13 km
+Hyderabad,Charminar,Monument,Oct–Mar,4.6,66046,2000,Popular monument destination in Hyderabad,Hyderabad Airport,9 km
+Varanasi,Ramnagar Fort,Historical,Sep–Feb,4.6,76367,4000,Popular historical destination in Varanasi,Varanasi Airport,25 km
+Munnar,Eravikulam National Park,Nature,Nov–Feb,4.8,30646,2000,Popular nature destination in Munnar,Munnar Airport,29 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Oct–Feb,4.4,83733,3000,Popular nature destination in Bengaluru,Bengaluru Airport,28 km
+Mysuru,Mysore Palace,Palace,Oct–Mar,4.4,61328,2000,Popular palace destination in Mysuru,Mysuru Airport,25 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.4,16079,4000,Popular temple destination in Amritsar,Amritsar Airport,40 km
+Manali,Old Manali,Town,Oct–Feb,4.5,75115,3500,Popular town destination in Manali,Manali Airport,27 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Mar,4.5,26504,2500,Popular temple destination in Kolkata,Kolkata Airport,32 km
+Udaipur,City Palace,Palace,Sep–Feb,4.3,22534,3000,Popular palace destination in Udaipur,Udaipur Airport,15 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Mar,4.6,48276,3500,Popular hill station destination in Bengaluru,Bengaluru Airport,22 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.2,49037,2000,Popular museum destination in Kolkata,Kolkata Airport,33 km
+Varanasi,Kashi Vishwanath Temple,Temple,Nov–Feb,4.6,72161,3000,Popular temple destination in Varanasi,Varanasi Airport,11 km
+Shimla,The Ridge,Landmark,Sep–Feb,4.8,91347,4000,Popular landmark destination in Shimla,Shimla Airport,21 km
+Amritsar,Wagah Border,Landmark,Nov–Feb,4.9,20801,3500,Popular landmark destination in Amritsar,Amritsar Airport,27 km
+Mysuru,Brindavan Gardens,Garden,Sep–Feb,4.6,24667,2000,Popular garden destination in Mysuru,Mysuru Airport,9 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Feb,4.6,30001,2000,Popular hill station destination in Bengaluru,Bengaluru Airport,18 km
+Hyderabad,Hussain Sagar,Lake,Oct–Mar,4.6,45323,3000,Popular lake destination in Hyderabad,Hyderabad Airport,10 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.4,23696,3500,Popular church destination in Mysuru,Mysuru Airport,24 km
+Kochi,Chinese Fishing Nets,Landmark,Sep–Feb,4.3,92070,3500,Popular landmark destination in Kochi,Kochi Airport,40 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.8,56313,3500,Popular historical destination in Goa,Goa Airport,36 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.2,40946,3500,Popular heritage destination in Chennai,Chennai Airport,23 km
+Udaipur,Lake Pichola,Lake,Oct–Mar,4.3,45524,3500,Popular lake destination in Udaipur,Udaipur Airport,20 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.9,13637,4000,Popular hill destination in Mysuru,Mysuru Airport,29 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.3,71333,4000,Popular spiritual destination in Varanasi,Varanasi Airport,29 km
+Aurangabad,Bibi Ka Maqbara,Monument,Nov–Feb,4.4,54155,3000,Popular monument destination in Aurangabad,Aurangabad Airport,24 km
+Srinagar,Gulmarg,Hill Station,Nov–Feb,4.6,70001,2000,Popular hill station destination in Srinagar,Srinagar Airport,8 km
+Aurangabad,Ajanta Caves,Heritage,Sep–Feb,4.5,92564,3500,Popular heritage destination in Aurangabad,Aurangabad Airport,36 km
+Hyderabad,Charminar,Monument,Nov–Feb,4.9,69134,2000,Popular monument destination in Hyderabad,Hyderabad Airport,23 km
+Hyderabad,Hussain Sagar,Lake,Oct–Mar,4.3,62349,4000,Popular lake destination in Hyderabad,Hyderabad Airport,24 km
+Aurangabad,Daulatabad Fort,Historical,Oct–Mar,4.8,67315,4000,Popular historical destination in Aurangabad,Aurangabad Airport,6 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Feb,4.3,18850,2500,Popular temple destination in Kolkata,Kolkata Airport,34 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Feb,4.9,12575,2000,Popular entertainment destination in Hyderabad,Hyderabad Airport,25 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.4,82665,3500,Popular monument destination in Agra,Agra Airport,20 km
+Aurangabad,Daulatabad Fort,Historical,Nov–Feb,4.9,6279,3500,Popular historical destination in Aurangabad,Aurangabad Airport,40 km
+Mysuru,Mysore Zoo,Zoo,Nov–Feb,4.8,65271,3000,Popular zoo destination in Mysuru,Mysuru Airport,20 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.2,17399,2000,Popular historical destination in Goa,Goa Airport,17 km
+Agra,Mehtab Bagh,Garden,Sep–Feb,4.8,51227,2500,Popular garden destination in Agra,Agra Airport,25 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Mar,4.6,20931,2000,Popular temple destination in Kolkata,Kolkata Airport,8 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.2,28562,3500,Popular heritage destination in Chennai,Chennai Airport,32 km
+Mysuru,St. Philomena's Church,Church,Oct–Mar,4.6,75140,2500,Popular church destination in Mysuru,Mysuru Airport,23 km
+Amritsar,Partition Museum,Museum,Oct–Feb,4.7,58552,2000,Popular museum destination in Amritsar,Amritsar Airport,26 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.5,98457,4000,Popular historical destination in Pune,Pune Airport,33 km
+Amritsar,Wagah Border,Landmark,Sep–Feb,4.3,7531,3500,Popular landmark destination in Amritsar,Amritsar Airport,14 km
+Hyderabad,Charminar,Monument,Oct–Mar,4.9,47092,3500,Popular monument destination in Hyderabad,Hyderabad Airport,22 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.5,28527,4000,Popular heritage destination in Aurangabad,Aurangabad Airport,31 km
+Kochi,Mattancherry Palace,Palace,Sep–Feb,4.2,45929,3000,Popular palace destination in Kochi,Kochi Airport,26 km
+Shimla,Mall Road,Landmark,Sep–Feb,4.7,89654,4000,Popular landmark destination in Shimla,Shimla Airport,33 km
+Goa,Baga Beach,Beach,Nov–Feb,4.7,83589,3500,Popular beach destination in Goa,Goa Airport,11 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.4,94345,3000,Popular nature destination in Kolkata,Kolkata Airport,10 km
+Kochi,Marine Drive,Coastal,Oct–Mar,4.5,9089,2500,Popular coastal destination in Kochi,Kochi Airport,26 km
+Mumbai,Juhu Beach,Beach,Oct–Feb,4.5,63342,3000,Popular beach destination in Mumbai,Mumbai Airport,11 km
+Munnar,Tea Gardens,Nature,Oct–Mar,4.8,42070,4000,Popular nature destination in Munnar,Munnar Airport,15 km
+Varanasi,Assi Ghat,Spiritual,Oct–Feb,4.8,22637,2000,Popular spiritual destination in Varanasi,Varanasi Airport,29 km
+Pune,Shaniwar Wada,Historical,Sep–Feb,4.4,21317,3000,Popular historical destination in Pune,Pune Airport,12 km
+Varanasi,Kashi Vishwanath Temple,Temple,Nov–Feb,4.7,61392,4000,Popular temple destination in Varanasi,Varanasi Airport,27 km
+Goa,Calangute Beach,Beach,Oct–Mar,4.3,95031,4000,Popular beach destination in Goa,Goa Airport,10 km
+Shimla,Christ Church,Church,Oct–Mar,4.3,6593,2000,Popular church destination in Shimla,Shimla Airport,28 km
+Amritsar,Partition Museum,Museum,Sep–Feb,4.8,83747,3500,Popular museum destination in Amritsar,Amritsar Airport,21 km
+Shimla,Kufri,Hill Station,Sep–Feb,4.8,79803,3500,Popular hill station destination in Shimla,Shimla Airport,16 km
+Mumbai,Sanjay Gandhi National Park,Nature,Nov–Feb,4.8,22515,4000,Popular nature destination in Mumbai,Mumbai Airport,25 km
+Kochi,Marine Drive,Coastal,Oct–Feb,4.6,11903,2500,Popular coastal destination in Kochi,Kochi Airport,30 km
+Hyderabad,Salar Jung Museum,Museum,Nov–Feb,4.2,9195,4000,Popular museum destination in Hyderabad,Hyderabad Airport,15 km
+Goa,Anjuna Beach,Beach,Oct–Mar,4.6,40154,4000,Popular beach destination in Goa,Goa Airport,38 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.3,41495,4000,Popular museum destination in Kolkata,Kolkata Airport,32 km
+Mumbai,Elephanta Caves,Heritage,Oct–Mar,4.9,99208,2000,Popular heritage destination in Mumbai,Mumbai Airport,29 km
+Delhi,India Gate,Landmark,Sep–Feb,4.5,60581,3000,Popular landmark destination in Delhi,Delhi Airport,32 km
+Shimla,Jakhoo Temple,Temple,Oct–Mar,4.4,85188,4000,Popular temple destination in Shimla,Shimla Airport,5 km
+Munnar,Eravikulam National Park,Nature,Nov–Feb,4.9,11525,2000,Popular nature destination in Munnar,Munnar Airport,16 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Mar,4.9,29512,4000,Popular temple destination in Kolkata,Kolkata Airport,37 km
+Udaipur,Jag Mandir,Island,Sep–Feb,4.5,53257,2500,Popular island destination in Udaipur,Udaipur Airport,20 km
+Agra,Agra Fort,Historical,Oct–Mar,4.8,28743,3000,Popular historical destination in Agra,Agra Airport,7 km
+Hyderabad,Charminar,Monument,Oct–Mar,4.8,97330,4000,Popular monument destination in Hyderabad,Hyderabad Airport,12 km
+Kolkata,Howrah Bridge,Landmark,Oct–Mar,4.5,35594,3500,Popular landmark destination in Kolkata,Kolkata Airport,22 km
+Varanasi,Ramnagar Fort,Historical,Sep–Feb,4.7,78001,2500,Popular historical destination in Varanasi,Varanasi Airport,15 km
+Mysuru,St. Philomena's Church,Church,Oct–Feb,4.7,77968,2500,Popular church destination in Mysuru,Mysuru Airport,36 km
+Kochi,Chinese Fishing Nets,Landmark,Oct–Mar,4.3,60376,2000,Popular landmark destination in Kochi,Kochi Airport,5 km
+Shimla,Mall Road,Landmark,Nov–Feb,4.2,69347,2500,Popular landmark destination in Shimla,Shimla Airport,16 km
+Srinagar,Mughal Gardens,Garden,Nov–Feb,4.4,33259,3000,Popular garden destination in Srinagar,Srinagar Airport,27 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.7,57959,3500,Popular palace destination in Mysuru,Mysuru Airport,19 km
+Aurangabad,Daulatabad Fort,Historical,Nov–Feb,4.2,30293,3000,Popular historical destination in Aurangabad,Aurangabad Airport,23 km
+Kolkata,Dakshineswar Temple,Temple,Oct–Feb,4.6,24759,3500,Popular temple destination in Kolkata,Kolkata Airport,6 km
+Delhi,Qutub Minar,Monument,Oct–Mar,4.4,31338,3500,Popular monument destination in Delhi,Delhi Airport,34 km
+Kochi,Mattancherry Palace,Palace,Oct–Mar,4.6,34762,3000,Popular palace destination in Kochi,Kochi Airport,17 km
+Kolkata,Victoria Memorial,Museum,Nov–Feb,4.6,36775,2000,Popular museum destination in Kolkata,Kolkata Airport,18 km
+Udaipur,Jag Mandir,Island,Nov–Feb,4.5,49095,2000,Popular island destination in Udaipur,Udaipur Airport,9 km
+Varanasi,Assi Ghat,Spiritual,Nov–Feb,4.8,88960,4000,Popular spiritual destination in Varanasi,Varanasi Airport,23 km
+Manali,Old Manali,Town,Oct–Mar,4.3,26018,3000,Popular town destination in Manali,Manali Airport,11 km
+Kochi,Mattancherry Palace,Palace,Oct–Mar,4.4,60163,2500,Popular palace destination in Kochi,Kochi Airport,5 km
+Udaipur,Jag Mandir,Island,Oct–Feb,4.7,24393,2000,Popular island destination in Udaipur,Udaipur Airport,30 km
+Chennai,Guindy National Park,Nature,Nov–Feb,4.6,88743,4000,Popular nature destination in Chennai,Chennai Airport,37 km
+Mumbai,Sanjay Gandhi National Park,Nature,Oct–Mar,4.6,8089,4000,Popular nature destination in Mumbai,Mumbai Airport,17 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.3,96263,4000,Popular monument destination in Jaipur,Jaipur Airport,36 km
+Varanasi,Sarnath,Historical,Nov–Feb,4.8,49608,3500,Popular historical destination in Varanasi,Varanasi Airport,15 km
+Aurangabad,Panchakki,Historical,Sep–Feb,4.9,32814,3000,Popular historical destination in Aurangabad,Aurangabad Airport,30 km
+Srinagar,Gulmarg,Hill Station,Oct–Feb,4.9,15583,3500,Popular hill station destination in Srinagar,Srinagar Airport,35 km
+Bengaluru,Bangalore Palace,Palace,Sep–Feb,4.8,30420,4000,Popular palace destination in Bengaluru,Bengaluru Airport,36 km
+Manali,Hadimba Temple,Temple,Oct–Mar,4.6,14134,4000,Popular temple destination in Manali,Manali Airport,6 km
+Pune,Dagdusheth Temple,Temple,Oct–Feb,4.9,85883,3500,Popular temple destination in Pune,Pune Airport,21 km
+Shimla,The Ridge,Landmark,Oct–Feb,4.8,71159,3000,Popular landmark destination in Shimla,Shimla Airport,32 km
+Munnar,Echo Point,Viewpoint,Oct–Feb,4.9,26082,2000,Popular viewpoint destination in Munnar,Munnar Airport,21 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.6,45490,4000,Popular historical destination in Pune,Pune Airport,28 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Nov–Feb,4.5,13844,3000,Popular spiritual destination in Varanasi,Varanasi Airport,21 km
+Mumbai,Gateway of India,Landmark,Sep–Feb,4.6,74246,3500,Popular landmark destination in Mumbai,Mumbai Airport,34 km
+Pune,Sinhagad Fort,Historical,Nov–Feb,4.6,19993,2500,Popular historical destination in Pune,Pune Airport,19 km
+Bengaluru,Cubbon Park,Nature,Nov–Feb,4.5,35250,4000,Popular nature destination in Bengaluru,Bengaluru Airport,39 km
+Mumbai,Marine Drive,Coastal,Nov–Feb,4.6,70106,3500,Popular coastal destination in Mumbai,Mumbai Airport,7 km
+Udaipur,City Palace,Palace,Oct–Feb,4.3,34540,4000,Popular palace destination in Udaipur,Udaipur Airport,37 km
+Jaipur,Hawa Mahal,Monument,Oct–Feb,4.2,59708,2500,Popular monument destination in Jaipur,Jaipur Airport,18 km
+Delhi,Qutub Minar,Monument,Oct–Mar,4.3,29622,2500,Popular monument destination in Delhi,Delhi Airport,12 km
+Agra,Agra Fort,Historical,Oct–Mar,4.3,46180,3500,Popular historical destination in Agra,Agra Airport,8 km
+Pune,Sinhagad Fort,Historical,Nov–Feb,4.4,69413,3500,Popular historical destination in Pune,Pune Airport,40 km
+Jaipur,City Palace,Palace,Oct–Mar,4.2,57259,2500,Popular palace destination in Jaipur,Jaipur Airport,13 km
+Mysuru,St. Philomena's Church,Church,Oct–Mar,4.8,75988,3000,Popular church destination in Mysuru,Mysuru Airport,6 km
+Chennai,Kapaleeshwarar Temple,Temple,Oct–Mar,4.3,44059,3500,Popular temple destination in Chennai,Chennai Airport,7 km
+Kolkata,Eco Park,Nature,Oct–Feb,4.9,10559,2000,Popular nature destination in Kolkata,Kolkata Airport,21 km
+Pune,Dagdusheth Temple,Temple,Nov–Feb,4.7,8091,2500,Popular temple destination in Pune,Pune Airport,9 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.6,34917,2500,Popular nature destination in Kolkata,Kolkata Airport,12 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Mar,4.3,83024,2500,Popular hill station destination in Bengaluru,Bengaluru Airport,29 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.8,38693,3000,Popular historical destination in Goa,Goa Airport,20 km
+Bengaluru,Nandi Hills,Hill Station,Sep–Feb,4.6,20117,4000,Popular hill station destination in Bengaluru,Bengaluru Airport,18 km
+Jaipur,City Palace,Palace,Sep–Feb,4.6,68828,4000,Popular palace destination in Jaipur,Jaipur Airport,7 km
+Chennai,Marina Beach,Beach,Oct–Feb,4.5,75283,4000,Popular beach destination in Chennai,Chennai Airport,11 km
+Goa,Dudhsagar Falls,Nature,Oct–Mar,4.6,63025,3500,Popular nature destination in Goa,Goa Airport,28 km
+Mumbai,Elephanta Caves,Heritage,Oct–Feb,4.7,88037,2000,Popular heritage destination in Mumbai,Mumbai Airport,12 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.5,38773,3500,Popular heritage destination in Aurangabad,Aurangabad Airport,31 km
+Hyderabad,Charminar,Monument,Sep–Feb,4.4,6366,2500,Popular monument destination in Hyderabad,Hyderabad Airport,23 km
+Kolkata,Victoria Memorial,Museum,Oct–Feb,4.6,96712,3000,Popular museum destination in Kolkata,Kolkata Airport,38 km
+Manali,Hadimba Temple,Temple,Sep–Feb,4.2,92902,3500,Popular temple destination in Manali,Manali Airport,9 km
+Pune,Aga Khan Palace,Historical,Oct–Mar,4.3,70550,2000,Popular historical destination in Pune,Pune Airport,19 km
+Hyderabad,Charminar,Monument,Sep–Feb,4.6,24123,2000,Popular monument destination in Hyderabad,Hyderabad Airport,17 km
+Kolkata,Eco Park,Nature,Oct–Mar,4.3,60047,3500,Popular nature destination in Kolkata,Kolkata Airport,30 km
+Aurangabad,Ajanta Caves,Heritage,Nov–Feb,4.6,65946,2500,Popular heritage destination in Aurangabad,Aurangabad Airport,17 km
+Mysuru,St. Philomena's Church,Church,Oct–Feb,4.2,53920,4000,Popular church destination in Mysuru,Mysuru Airport,18 km
+Mysuru,Chamundi Hills,Hill,Nov–Feb,4.9,88250,3000,Popular hill destination in Mysuru,Mysuru Airport,32 km
+Pune,Khadakwasla Dam,Nature,Oct–Mar,4.5,65450,3500,Popular nature destination in Pune,Pune Airport,27 km
+Amritsar,Golden Temple,Temple,Nov–Feb,4.3,25610,2000,Popular temple destination in Amritsar,Amritsar Airport,27 km
+Goa,Calangute Beach,Beach,Sep–Feb,4.9,41546,3000,Popular beach destination in Goa,Goa Airport,5 km
+Agra,Fatehpur Sikri,Historical,Oct–Feb,4.9,53380,2500,Popular historical destination in Agra,Agra Airport,37 km
+Mumbai,Marine Drive,Coastal,Sep–Feb,4.8,93802,3500,Popular coastal destination in Mumbai,Mumbai Airport,10 km
+Kochi,Mattancherry Palace,Palace,Sep–Feb,4.8,8218,2000,Popular palace destination in Kochi,Kochi Airport,12 km
+Amritsar,Partition Museum,Museum,Oct–Mar,4.7,84479,2000,Popular museum destination in Amritsar,Amritsar Airport,13 km
+Shimla,Mall Road,Landmark,Sep–Feb,4.4,76733,2500,Popular landmark destination in Shimla,Shimla Airport,7 km
+Shimla,Jakhoo Temple,Temple,Oct–Feb,4.6,27366,2500,Popular temple destination in Shimla,Shimla Airport,13 km
+Manali,Mall Road,Landmark,Oct–Mar,4.4,96973,2000,Popular landmark destination in Manali,Manali Airport,36 km
+Mumbai,Elephanta Caves,Heritage,Nov–Feb,4.7,37898,4000,Popular heritage destination in Mumbai,Mumbai Airport,24 km
+Manali,Mall Road,Landmark,Oct–Mar,4.5,93469,4000,Popular landmark destination in Manali,Manali Airport,22 km
+Munnar,Eravikulam National Park,Nature,Oct–Feb,4.6,80114,3000,Popular nature destination in Munnar,Munnar Airport,28 km
+Srinagar,Shankaracharya Temple,Temple,Oct–Mar,4.7,68050,3500,Popular temple destination in Srinagar,Srinagar Airport,6 km
+Kolkata,Victoria Memorial,Museum,Oct–Mar,4.9,86572,2000,Popular museum destination in Kolkata,Kolkata Airport,8 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Feb,4.6,26016,3500,Popular lake destination in Udaipur,Udaipur Airport,23 km
+Agra,Agra Fort,Historical,Oct–Feb,4.8,90744,4000,Popular historical destination in Agra,Agra Airport,13 km
+Varanasi,Sarnath,Historical,Sep–Feb,4.6,90319,3500,Popular historical destination in Varanasi,Varanasi Airport,18 km
+Srinagar,Shankaracharya Temple,Temple,Nov–Feb,4.7,33301,4000,Popular temple destination in Srinagar,Srinagar Airport,24 km
+Srinagar,Mughal Gardens,Garden,Sep–Feb,4.5,83406,3500,Popular garden destination in Srinagar,Srinagar Airport,6 km
+Mumbai,Gateway of India,Landmark,Nov–Feb,4.5,43272,2000,Popular landmark destination in Mumbai,Mumbai Airport,9 km
+Shimla,Jakhoo Temple,Temple,Oct–Feb,4.2,64038,3500,Popular temple destination in Shimla,Shimla Airport,37 km
+Goa,Calangute Beach,Beach,Oct–Feb,4.7,61437,2000,Popular beach destination in Goa,Goa Airport,26 km
+Goa,Baga Beach,Beach,Sep–Feb,4.8,16562,2500,Popular beach destination in Goa,Goa Airport,5 km
+Aurangabad,Bibi Ka Maqbara,Monument,Oct–Mar,4.8,30416,3000,Popular monument destination in Aurangabad,Aurangabad Airport,21 km
+Goa,Calangute Beach,Beach,Oct–Feb,4.9,86171,3000,Popular beach destination in Goa,Goa Airport,32 km
+Kolkata,Victoria Memorial,Museum,Sep–Feb,4.4,63901,3000,Popular museum destination in Kolkata,Kolkata Airport,22 km
+Pune,Shaniwar Wada,Historical,Sep–Feb,4.6,85541,2500,Popular historical destination in Pune,Pune Airport,20 km
+Pune,Dagdusheth Temple,Temple,Nov–Feb,4.4,90221,3000,Popular temple destination in Pune,Pune Airport,36 km
+Jaipur,Nahargarh Fort,Historical,Oct–Feb,4.6,84375,3000,Popular historical destination in Jaipur,Jaipur Airport,13 km
+Kolkata,Dakshineswar Temple,Temple,Nov–Feb,4.8,39218,3500,Popular temple destination in Kolkata,Kolkata Airport,9 km
+Kochi,Mattancherry Palace,Palace,Sep–Feb,4.6,45632,3000,Popular palace destination in Kochi,Kochi Airport,29 km
+Mumbai,Juhu Beach,Beach,Oct–Feb,4.8,10315,4000,Popular beach destination in Mumbai,Mumbai Airport,37 km
+Kochi,Cherai Beach,Beach,Sep–Feb,4.9,38038,3500,Popular beach destination in Kochi,Kochi Airport,30 km
+Mumbai,Elephanta Caves,Heritage,Oct–Feb,4.7,38451,4000,Popular heritage destination in Mumbai,Mumbai Airport,33 km
+Jaipur,Amer Fort,Historical,Sep–Feb,4.6,37011,3000,Popular historical destination in Jaipur,Jaipur Airport,23 km
+Goa,Dudhsagar Falls,Nature,Sep–Feb,4.6,27148,2000,Popular nature destination in Goa,Goa Airport,19 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.9,16409,4000,Popular heritage destination in Chennai,Chennai Airport,34 km
+Udaipur,Sajjangarh Palace,Palace,Nov–Feb,4.7,42417,3500,Popular palace destination in Udaipur,Udaipur Airport,27 km
+Shimla,Mall Road,Landmark,Sep–Feb,4.4,31825,2500,Popular landmark destination in Shimla,Shimla Airport,21 km
+Srinagar,Dal Lake,Lake,Oct–Mar,4.5,49077,4000,Popular lake destination in Srinagar,Srinagar Airport,6 km
+Shimla,Jakhoo Temple,Temple,Sep–Feb,4.9,73504,3000,Popular temple destination in Shimla,Shimla Airport,15 km
+Agra,Mehtab Bagh,Garden,Oct–Mar,4.2,6428,2500,Popular garden destination in Agra,Agra Airport,26 km
+Hyderabad,Ramoji Film City,Entertainment,Sep–Feb,4.7,90194,4000,Popular entertainment destination in Hyderabad,Hyderabad Airport,27 km
+Pune,Aga Khan Palace,Historical,Oct–Feb,4.8,40724,2000,Popular historical destination in Pune,Pune Airport,39 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.4,67684,2000,Popular historical destination in Pune,Pune Airport,17 km
+Mumbai,Juhu Beach,Beach,Oct–Feb,4.2,49591,3000,Popular beach destination in Mumbai,Mumbai Airport,24 km
+Varanasi,Sarnath,Historical,Sep–Feb,4.3,95082,2500,Popular historical destination in Varanasi,Varanasi Airport,20 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.6,99492,3500,Popular heritage destination in Chennai,Chennai Airport,34 km
+Shimla,Christ Church,Church,Oct–Mar,4.5,73326,3500,Popular church destination in Shimla,Shimla Airport,31 km
+Kolkata,Victoria Memorial,Museum,Oct–Mar,4.6,29319,3500,Popular museum destination in Kolkata,Kolkata Airport,33 km
+Manali,Mall Road,Landmark,Oct–Feb,4.7,6285,3500,Popular landmark destination in Manali,Manali Airport,39 km
+Amritsar,Wagah Border,Landmark,Oct–Feb,4.6,40123,2500,Popular landmark destination in Amritsar,Amritsar Airport,28 km
+Agra,Mehtab Bagh,Garden,Sep–Feb,4.3,30868,2000,Popular garden destination in Agra,Agra Airport,32 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.3,74237,3000,Popular temple destination in Amritsar,Amritsar Airport,17 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.5,13658,3000,Popular memorial destination in Amritsar,Amritsar Airport,22 km
+Manali,Hadimba Temple,Temple,Sep–Feb,4.6,18810,3000,Popular temple destination in Manali,Manali Airport,37 km
+Aurangabad,Ajanta Caves,Heritage,Oct–Feb,4.4,54036,4000,Popular heritage destination in Aurangabad,Aurangabad Airport,30 km
+Mysuru,Brindavan Gardens,Garden,Oct–Mar,4.2,80019,3000,Popular garden destination in Mysuru,Mysuru Airport,17 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Nov–Feb,4.9,7121,4000,Popular spiritual destination in Varanasi,Varanasi Airport,13 km
+Bengaluru,Nandi Hills,Hill Station,Sep–Feb,4.2,10950,3000,Popular hill station destination in Bengaluru,Bengaluru Airport,10 km
+Hyderabad,Hussain Sagar,Lake,Sep–Feb,4.9,51481,2500,Popular lake destination in Hyderabad,Hyderabad Airport,26 km
+Bengaluru,Bangalore Palace,Palace,Nov–Feb,4.5,7269,2000,Popular palace destination in Bengaluru,Bengaluru Airport,17 km
+Manali,Hadimba Temple,Temple,Sep–Feb,4.4,40517,2500,Popular temple destination in Manali,Manali Airport,32 km
+Mysuru,Mysore Zoo,Zoo,Oct–Feb,4.2,54154,4000,Popular zoo destination in Mysuru,Mysuru Airport,7 km
+Udaipur,Lake Pichola,Lake,Oct–Feb,4.2,86918,2500,Popular lake destination in Udaipur,Udaipur Airport,18 km
+Kochi,Mattancherry Palace,Palace,Sep–Feb,4.8,34247,3500,Popular palace destination in Kochi,Kochi Airport,19 km
+Kochi,Fort Kochi,Historical,Oct–Feb,4.8,19330,2500,Popular historical destination in Kochi,Kochi Airport,30 km
+Chennai,Mahabalipuram,Heritage,Nov–Feb,4.5,70104,3000,Popular heritage destination in Chennai,Chennai Airport,23 km
+Jaipur,Jal Mahal,Lake,Oct–Feb,4.5,47362,2500,Popular lake destination in Jaipur,Jaipur Airport,7 km
+Chennai,Mahabalipuram,Heritage,Oct–Mar,4.5,93610,2500,Popular heritage destination in Chennai,Chennai Airport,34 km
+Amritsar,Golden Temple,Temple,Sep–Feb,4.3,50902,3500,Popular temple destination in Amritsar,Amritsar Airport,32 km
+Aurangabad,Daulatabad Fort,Historical,Nov–Feb,4.5,48190,4000,Popular historical destination in Aurangabad,Aurangabad Airport,18 km
+Delhi,Humayun's Tomb,Historical,Nov–Feb,4.2,55600,3500,Popular historical destination in Delhi,Delhi Airport,34 km
+Hyderabad,Golconda Fort,Historical,Oct–Feb,4.4,13323,3000,Popular historical destination in Hyderabad,Hyderabad Airport,12 km
+Srinagar,Pahalgam,Valley,Nov–Feb,4.6,17347,4000,Popular valley destination in Srinagar,Srinagar Airport,9 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.4,73701,3500,Popular historical destination in Goa,Goa Airport,37 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.5,89553,4000,Popular historical destination in Pune,Pune Airport,10 km
+Shimla,Mall Road,Landmark,Sep–Feb,4.4,68288,2500,Popular landmark destination in Shimla,Shimla Airport,19 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.8,9215,2000,Popular historical destination in Pune,Pune Airport,9 km
+Varanasi,Sarnath,Historical,Oct–Feb,4.5,61048,4000,Popular historical destination in Varanasi,Varanasi Airport,23 km
+Mysuru,Mysore Palace,Palace,Nov–Feb,4.3,12533,2000,Popular palace destination in Mysuru,Mysuru Airport,11 km
+Kochi,Marine Drive,Coastal,Nov–Feb,4.5,67311,4000,Popular coastal destination in Kochi,Kochi Airport,11 km
+Delhi,India Gate,Landmark,Sep–Feb,4.5,97292,2000,Popular landmark destination in Delhi,Delhi Airport,13 km
+Manali,Mall Road,Landmark,Sep–Feb,4.9,12562,2500,Popular landmark destination in Manali,Manali Airport,35 km
+Munnar,Top Station,Hill,Nov–Feb,4.8,88657,2500,Popular hill destination in Munnar,Munnar Airport,34 km
+Srinagar,Mughal Gardens,Garden,Nov–Feb,4.7,91306,2500,Popular garden destination in Srinagar,Srinagar Airport,31 km
+Delhi,Lotus Temple,Religious,Oct–Feb,4.3,63874,3000,Popular religious destination in Delhi,Delhi Airport,34 km
+Kolkata,Victoria Memorial,Museum,Oct–Mar,4.8,89376,3500,Popular museum destination in Kolkata,Kolkata Airport,6 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Feb,4.8,14935,3500,Popular lake destination in Udaipur,Udaipur Airport,37 km
+Kochi,Cherai Beach,Beach,Nov–Feb,4.4,43296,3000,Popular beach destination in Kochi,Kochi Airport,26 km
+Delhi,India Gate,Landmark,Sep–Feb,4.3,67904,4000,Popular landmark destination in Delhi,Delhi Airport,37 km
+Kolkata,Howrah Bridge,Landmark,Nov–Feb,4.6,29287,3500,Popular landmark destination in Kolkata,Kolkata Airport,37 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Mar,4.9,27687,4000,Popular entertainment destination in Hyderabad,Hyderabad Airport,35 km
+Manali,Solang Valley,Valley,Sep–Feb,4.5,55940,2000,Popular valley destination in Manali,Manali Airport,36 km
+Hyderabad,Charminar,Monument,Sep–Feb,4.3,85982,2500,Popular monument destination in Hyderabad,Hyderabad Airport,30 km
+Varanasi,Assi Ghat,Spiritual,Nov–Feb,4.9,8449,2000,Popular spiritual destination in Varanasi,Varanasi Airport,7 km
+Amritsar,Durgiana Temple,Temple,Oct–Mar,4.8,82832,4000,Popular temple destination in Amritsar,Amritsar Airport,39 km
+Shimla,Mall Road,Landmark,Oct–Mar,4.6,82459,3000,Popular landmark destination in Shimla,Shimla Airport,11 km
+Agra,Itmad-ud-Daulah,Monument,Sep–Feb,4.6,8616,2000,Popular monument destination in Agra,Agra Airport,34 km
+Chennai,Kapaleeshwarar Temple,Temple,Nov–Feb,4.2,55806,2500,Popular temple destination in Chennai,Chennai Airport,14 km
+Pune,Khadakwasla Dam,Nature,Sep–Feb,4.8,24878,2000,Popular nature destination in Pune,Pune Airport,30 km
+Hyderabad,Hussain Sagar,Lake,Nov–Feb,4.8,87409,2000,Popular lake destination in Hyderabad,Hyderabad Airport,12 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.6,41792,3000,Popular historical destination in Pune,Pune Airport,29 km
+Goa,Baga Beach,Beach,Oct–Mar,4.9,18239,2000,Popular beach destination in Goa,Goa Airport,35 km
+Bengaluru,Cubbon Park,Nature,Oct–Mar,4.8,99248,2000,Popular nature destination in Bengaluru,Bengaluru Airport,8 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Feb,4.6,17277,2000,Popular entertainment destination in Hyderabad,Hyderabad Airport,26 km
+Delhi,Lotus Temple,Religious,Nov–Feb,4.7,58303,3000,Popular religious destination in Delhi,Delhi Airport,6 km
+Shimla,The Ridge,Landmark,Oct–Mar,4.6,58910,3500,Popular landmark destination in Shimla,Shimla Airport,38 km
+Chennai,Kapaleeshwarar Temple,Temple,Nov–Feb,4.5,69303,3500,Popular temple destination in Chennai,Chennai Airport,6 km
+Mumbai,Elephanta Caves,Heritage,Oct–Feb,4.3,31627,4000,Popular heritage destination in Mumbai,Mumbai Airport,10 km
+Kochi,Fort Kochi,Historical,Oct–Feb,4.2,67033,4000,Popular historical destination in Kochi,Kochi Airport,32 km
+Munnar,Echo Point,Viewpoint,Nov–Feb,4.8,70515,3500,Popular viewpoint destination in Munnar,Munnar Airport,29 km
+Shimla,Kufri,Hill Station,Nov–Feb,4.3,84775,2500,Popular hill station destination in Shimla,Shimla Airport,22 km
+Shimla,Jakhoo Temple,Temple,Oct–Mar,4.3,11801,3000,Popular temple destination in Shimla,Shimla Airport,13 km
+Amritsar,Jallianwala Bagh,Memorial,Oct–Feb,4.8,23836,3500,Popular memorial destination in Amritsar,Amritsar Airport,17 km
+Agra,Taj Mahal,Monument,Nov–Feb,4.3,75665,2500,Popular monument destination in Agra,Agra Airport,18 km
+Pune,Khadakwasla Dam,Nature,Oct–Feb,4.8,37374,3000,Popular nature destination in Pune,Pune Airport,17 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Feb,4.2,40668,2500,Popular museum destination in Hyderabad,Hyderabad Airport,8 km
+Mysuru,Chamundi Hills,Hill,Oct–Feb,4.9,32401,2500,Popular hill destination in Mysuru,Mysuru Airport,10 km
+Jaipur,Nahargarh Fort,Historical,Sep–Feb,4.6,25951,3500,Popular historical destination in Jaipur,Jaipur Airport,28 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Mar,4.5,60995,3000,Popular monument destination in Agra,Agra Airport,34 km
+Shimla,Christ Church,Church,Sep–Feb,4.8,35920,2500,Popular church destination in Shimla,Shimla Airport,24 km
+Chennai,Fort St George,Historical,Oct–Mar,4.7,74149,3000,Popular historical destination in Chennai,Chennai Airport,40 km
+Manali,Old Manali,Town,Nov–Feb,4.4,13482,2000,Popular town destination in Manali,Manali Airport,12 km
+Pune,Dagdusheth Temple,Temple,Sep–Feb,4.7,74666,2500,Popular temple destination in Pune,Pune Airport,20 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.9,89307,3000,Popular monument destination in Jaipur,Jaipur Airport,22 km

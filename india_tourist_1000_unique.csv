@@ -1,0 +1,1001 @@
+City,Places,Category,Best_Time,Rating,Reviews,Avg_Budget_Per_Day_INR,Significance,Airport,Airport_Distance
+Mumbai,Sanjay Gandhi National Park,Nature,Sep–Feb,4.9,73096,3500,Popular nature destination in Mumbai,Mumbai Airport,8 km
+Aurangabad,Daulatabad Fort,Historical,Oct–Feb,4.8,82894,3500,Popular historical destination in Aurangabad,Aurangabad Airport,40 km
+Srinagar,Gulmarg,Hill Station,Oct–Mar,4.4,79777,2000,Popular hill station destination in Srinagar,Srinagar Airport,31 km
+Jaipur,Amer Fort,Historical,Sep–Feb,4.2,61163,4000,Popular historical destination in Jaipur,Jaipur Airport,8 km
+Udaipur,Fateh Sagar Lake,Lake,Oct–Mar,4.7,69274,4000,Popular lake destination in Udaipur,Udaipur Airport,30 km
+Amritsar,Durgiana Temple,Temple,Sep–Feb,4.5,43709,2500,Popular temple destination in Amritsar,Amritsar Airport,26 km
+Delhi,Lotus Temple,Religious,Sep–Feb,4.7,38134,4000,Popular religious destination in Delhi,Delhi Airport,26 km
+Manali,Rohtang Pass,Mountain,Nov–Feb,4.3,26924,3000,Popular mountain destination in Manali,Manali Airport,35 km
+Goa,Anjuna Beach,Beach,Oct–Feb,4.7,17523,2000,Popular beach destination in Goa,Goa Airport,20 km
+Jaipur,Nahargarh Fort,Historical,Sep–Feb,4.9,40107,4000,Popular historical destination in Jaipur,Jaipur Airport,25 km
+Chennai,Guindy National Park,Nature,Nov–Feb,4.2,29539,2500,Popular nature destination in Chennai,Chennai Airport,29 km
+Bengaluru,Cubbon Park,Nature,Sep–Feb,4.8,92682,2500,Popular nature destination in Bengaluru,Bengaluru Airport,35 km
+Bengaluru,Bangalore Palace,Palace,Oct–Mar,4.5,88488,3500,Popular palace destination in Bengaluru,Bengaluru Airport,21 km
+Hyderabad,Golconda Fort,Historical,Nov–Feb,4.5,58094,2000,Popular historical destination in Hyderabad,Hyderabad Airport,30 km
+Srinagar,Shankaracharya Temple,Temple,Sep–Feb,4.5,16925,3500,Popular temple destination in Srinagar,Srinagar Airport,9 km
+Jaipur,Hawa Mahal,Monument,Sep–Feb,4.8,25154,3500,Popular monument destination in Jaipur,Jaipur Airport,27 km
+Varanasi,Assi Ghat,Spiritual,Sep–Feb,4.3,86671,3500,Popular spiritual destination in Varanasi,Varanasi Airport,15 km
+Manali,Mall Road,Landmark,Oct–Feb,4.9,34290,4000,Popular landmark destination in Manali,Manali Airport,36 km
+Bengaluru,Nandi Hills,Hill Station,Oct–Feb,4.5,83536,4000,Popular hill station destination in Bengaluru,Bengaluru Airport,31 km
+Agra,Agra Fort,Historical,Nov–Feb,4.4,83007,3500,Popular historical destination in Agra,Agra Airport,26 km
+Chennai,Fort St George,Historical,Nov–Feb,4.4,32228,3000,Popular historical destination in Chennai,Chennai Airport,14 km
+Mysuru,Mysore Palace,Palace,Oct–Mar,4.5,65362,4000,Popular palace destination in Mysuru,Mysuru Airport,17 km
+Mysuru,Brindavan Gardens,Garden,Nov–Feb,4.9,18404,4000,Popular garden destination in Mysuru,Mysuru Airport,6 km
+Chennai,Mahabalipuram,Heritage,Oct–Feb,4.6,61906,3500,Popular heritage destination in Chennai,Chennai Airport,35 km
+Delhi,India Gate,Landmark,Nov–Feb,4.3,98021,4000,Popular landmark destination in Delhi,Delhi Airport,17 km
+Agra,Taj Mahal,Monument,Oct–Mar,4.4,10214,3000,Popular monument destination in Agra,Agra Airport,12 km
+Bengaluru,Lalbagh Botanical Garden,Nature,Sep–Feb,4.5,29726,2000,Popular nature destination in Bengaluru,Bengaluru Airport,31 km
+Kochi,Marine Drive,Coastal,Oct–Feb,4.4,44485,3500,Popular coastal destination in Kochi,Kochi Airport,30 km
+Kochi,Mattancherry Palace,Palace,Oct–Feb,4.5,10994,3000,Popular palace destination in Kochi,Kochi Airport,19 km
+Shimla,The Ridge,Landmark,Sep–Feb,4.9,45373,2500,Popular landmark destination in Shimla,Shimla Airport,5 km
+Aurangabad,Ellora Caves,Heritage,Sep–Feb,4.7,32802,2000,Popular heritage destination in Aurangabad,Aurangabad Airport,40 km
+Amritsar,Wagah Border,Landmark,Nov–Feb,4.5,95383,4000,Popular landmark destination in Amritsar,Amritsar Airport,39 km
+Kochi,Cherai Beach,Beach,Sep–Feb,4.3,42283,3000,Popular beach destination in Kochi,Kochi Airport,26 km
+Mumbai,Gateway of India,Landmark,Oct–Feb,4.6,19831,4000,Popular landmark destination in Mumbai,Mumbai Airport,18 km
+Varanasi,Sarnath,Historical,Nov–Feb,4.4,13763,3000,Popular historical destination in Varanasi,Varanasi Airport,37 km
+Pune,Aga Khan Palace,Historical,Oct–Mar,4.4,83993,3000,Popular historical destination in Pune,Pune Airport,30 km
+Srinagar,Mughal Gardens,Garden,Oct–Mar,4.4,41808,2000,Popular garden destination in Srinagar,Srinagar Airport,28 km
+Amritsar,Golden Temple,Temple,Oct–Feb,4.7,15365,2000,Popular temple destination in Amritsar,Amritsar Airport,39 km
+Pune,Shaniwar Wada,Historical,Oct–Feb,4.4,52178,4000,Popular historical destination in Pune,Pune Airport,21 km
+Jaipur,City Palace,Palace,Oct–Feb,4.6,97405,3500,Popular palace destination in Jaipur,Jaipur Airport,11 km
+Kolkata,Howrah Bridge,Landmark,Oct–Feb,4.5,26355,2500,Popular landmark destination in Kolkata,Kolkata Airport,24 km
+Mysuru,Mysore Zoo,Zoo,Sep–Feb,4.5,63967,2000,Popular zoo destination in Mysuru,Mysuru Airport,14 km
+Kolkata,Dakshineswar Temple,Temple,Sep–Feb,4.6,60650,3000,Popular temple destination in Kolkata,Kolkata Airport,24 km
+Srinagar,Dal Lake,Lake,Oct–Feb,4.5,69400,3000,Popular lake destination in Srinagar,Srinagar Airport,40 km
+Agra,Mehtab Bagh,Garden,Nov–Feb,4.3,41267,3000,Popular garden destination in Agra,Agra Airport,13 km
+Goa,Calangute Beach,Beach,Nov–Feb,4.3,66830,2500,Popular beach destination in Goa,Goa Airport,23 km
+Shimla,Kufri,Hill Station,Oct–Feb,4.3,50467,4000,Popular hill station destination in Shimla,Shimla Airport,40 km
+Varanasi,Dashashwamedh Ghat,Spiritual,Sep–Feb,4.6,84040,3500,Popular spiritual destination in Varanasi,Varanasi Airport,18 km
+Pune,Sinhagad Fort,Historical,Oct–Feb,4.6,48527,2500,Popular historical destination in Pune,Pune Airport,36 km
+Shimla,Christ Church,Church,Nov–Feb,4.2,17936,2000,Popular church destination in Shimla,Shimla Airport,22 km
+Hyderabad,Charminar,Monument,Oct–Feb,4.4,57272,3500,Popular monument destination in Hyderabad,Hyderabad Airport,10 km
+Amritsar,Partition Museum,Museum,Oct–Feb,4.2,36994,2000,Popular museum destination in Amritsar,Amritsar Airport,26 km
+Chennai,Marina Beach,Beach,Nov–Feb,4.6,71293,4000,Popular beach destination in Chennai,Chennai Airport,26 km
+Mysuru,Chamundi Hills,Hill,Sep–Feb,4.8,23270,2500,Popular hill destination in Mysuru,Mysuru Airport,5 km
+Mumbai,Juhu Beach,Beach,Oct–Feb,4.4,14939,3500,Popular beach destination in Mumbai,Mumbai Airport,9 km
+Munnar,Echo Point,Viewpoint,Sep–Feb,4.6,24354,2000,Popular viewpoint destination in Munnar,Munnar Airport,10 km
+Kolkata,Indian Museum,Museum,Sep–Feb,4.6,65182,4000,Popular museum destination in Kolkata,Kolkata Airport,40 km
+Goa,Baga Beach,Beach,Oct–Mar,4.5,86247,3000,Popular beach destination in Goa,Goa Airport,14 km
+Delhi,Humayun's Tomb,Historical,Oct–Feb,4.8,56060,3000,Popular historical destination in Delhi,Delhi Airport,22 km
+Manali,Solang Valley,Valley,Oct–Mar,4.8,70373,4000,Popular valley destination in Manali,Manali Airport,7 km
+Udaipur,Sajjangarh Palace,Palace,Sep–Feb,4.4,88399,2500,Popular palace destination in Udaipur,Udaipur Airport,40 km
+Chennai,Kapaleeshwarar Temple,Temple,Sep–Feb,4.7,61158,2500,Popular temple destination in Chennai,Chennai Airport,14 km
+Mumbai,Elephanta Caves,Heritage,Oct–Mar,4.7,97713,3000,Popular heritage destination in Mumbai,Mumbai Airport,17 km
+Delhi,Red Fort,Historical,Sep–Feb,4.6,79789,3000,Popular historical destination in Delhi,Delhi Airport,13 km
+Shimla,Jakhoo Temple,Temple,Nov–Feb,4.5,69162,2500,Popular temple destination in Shimla,Shimla Airport,19 km
+Hyderabad,Hussain Sagar,Lake,Sep–Feb,4.7,40034,4000,Popular lake destination in Hyderabad,Hyderabad Airport,18 km
+Varanasi,Ramnagar Fort,Historical,Oct–Mar,4.6,67557,4000,Popular historical destination in Varanasi,Varanasi Airport,19 km
+Munnar,Mattupetty Dam,Nature,Sep–Feb,4.6,83081,2500,Popular nature destination in Munnar,Munnar Airport,33 km
+Hyderabad,Ramoji Film City,Entertainment,Oct–Mar,4.4,32290,2000,Popular entertainment destination in Hyderabad,Hyderabad Airport,31 km
+Pune,Dagdusheth Temple,Temple,Oct–Feb,4.8,90308,4000,Popular temple destination in Pune,Pune Airport,24 km
+Kochi,Fort Kochi,Historical,Oct–Mar,4.5,76759,4000,Popular historical destination in Kochi,Kochi Airport,29 km
+Udaipur,Jag Mandir,Island,Sep–Feb,4.6,65941,2000,Popular island destination in Udaipur,Udaipur Airport,30 km
+Amritsar,Jallianwala Bagh,Memorial,Sep–Feb,4.4,86756,4000,Popular memorial destination in Amritsar,Amritsar Airport,7 km
+Kolkata,Eco Park,Nature,Nov–Feb,4.8,24812,2500,Popular nature destination in Kolkata,Kolkata Airport,6 km
+Kolkata,Victoria Memorial,Museum,Nov–Feb,4.2,58701,2000,Popular museum destination in Kolkata,Kolkata Airport,36 km
+Goa,Fort Aguada,Historical,Oct–Mar,4.5,85246,3500,Popular historical destination in Goa,Goa Airport,39 km
+Agra,Itmad-ud-Daulah,Monument,Oct–Feb,4.8,46853,4000,Popular monument destination in Agra,Agra Airport,28 km
+Munnar,Eravikulam National Park,Nature,Sep–Feb,4.5,5338,3000,Popular nature destination in Munnar,Munnar Airport,23 km
+Manali,Old Manali,Town,Nov–Feb,4.4,15212,3500,Popular town destination in Manali,Manali Airport,27 km
+Udaipur,Lake Pichola,Lake,Nov–Feb,4.2,89143,3000,Popular lake destination in Udaipur,Udaipur Airport,33 km
+Bengaluru,ISKCON Temple,Temple,Oct–Mar,4.5,85414,2000,Popular temple destination in Bengaluru,Bengaluru Airport,13 km
+Aurangabad,Bibi Ka Maqbara,Monument,Sep–Feb,4.6,45905,3500,Popular monument destination in Aurangabad,Aurangabad Airport,39 km
+Goa,Dudhsagar Falls,Nature,Oct–Mar,4.9,21720,2000,Popular nature destination in Goa,Goa Airport,6 km
+Agra,Fatehpur Sikri,Historical,Sep–Feb,4.6,29368,3500,Popular historical destination in Agra,Agra Airport,15 km
+Munnar,Top Station,Hill,Nov–Feb,4.6,98914,2500,Popular hill destination in Munnar,Munnar Airport,7 km
+Kochi,Chinese Fishing Nets,Landmark,Nov–Feb,4.6,59555,2000,Popular landmark destination in Kochi,Kochi Airport,36 km
+Munnar,Tea Gardens,Nature,Oct–Feb,4.3,59069,3000,Popular nature destination in Munnar,Munnar Airport,23 km
+Manali,Hadimba Temple,Temple,Oct–Mar,4.6,21824,2500,Popular temple destination in Manali,Manali Airport,11 km
+Delhi,Qutub Minar,Monument,Oct–Feb,4.3,77737,2500,Popular monument destination in Delhi,Delhi Airport,34 km
+Mysuru,St. Philomena's Church,Church,Nov–Feb,4.6,19070,3500,Popular church destination in Mysuru,Mysuru Airport,31 km
+Aurangabad,Panchakki,Historical,Oct–Feb,4.2,18853,2000,Popular historical destination in Aurangabad,Aurangabad Airport,27 km
+Aurangabad,Ajanta Caves,Heritage,Oct–Feb,4.9,45733,2000,Popular heritage destination in Aurangabad,Aurangabad Airport,30 km
+Jaipur,Jal Mahal,Lake,Sep–Feb,4.3,44759,2000,Popular lake destination in Jaipur,Jaipur Airport,29 km
+Hyderabad,Salar Jung Museum,Museum,Oct–Mar,4.6,51478,3000,Popular museum destination in Hyderabad,Hyderabad Airport,27 km
+Srinagar,Pahalgam,Valley,Oct–Mar,4.9,95343,2500,Popular valley destination in Srinagar,Srinagar Airport,21 km
+Varanasi,Kashi Vishwanath Temple,Temple,Sep–Feb,4.4,19624,3000,Popular temple destination in Varanasi,Varanasi Airport,8 km
+Pune,Khadakwasla Dam,Nature,Oct–Mar,4.8,5240,2000,Popular nature destination in Pune,Pune Airport,23 km
+Pune,Golden Pune Palace,Lake,Nov–Feb,4.2,59455,3500,Popular lake destination in Pune,Pune Airport,31 km
+Kota,Green Kota Falls,Monument,Sep–Feb,4.7,84540,2000,Popular monument destination in Kota,Kota Airport,18 km
+Ahmedabad,Hidden Ahmedabad Ghat,Beach,Sep–Feb,4.5,55606,3000,Popular beach destination in Ahmedabad,Ahmedabad Airport,50 km
+Vadodara,Hidden Vadodara Museum,Religious,Nov–Feb,4.3,45236,2500,Popular religious destination in Vadodara,Vadodara Airport,23 km
+Navi Mumbai,New Navi Mumbai Garden,Lake,Year-round,4.7,38614,3000,Popular lake destination in Navi Mumbai,Navi Mumbai Airport,37 km
+Jodhpur,Old Jodhpur Temple,Temple,Year-round,4.1,34566,2000,Popular temple destination in Jodhpur,Jodhpur Airport,23 km
+Jabalpur,Old Jabalpur Point,Monument,Sep–Feb,4.2,58760,4000,Popular monument destination in Jabalpur,Jabalpur Airport,22 km
+Tiruppur,Old Tiruppur Lake,Temple,Oct–Feb,4.3,67000,3000,Popular temple destination in Tiruppur,Tiruppur Airport,42 km
+Kanpur,Old Kanpur Museum,Temple,Oct–Feb,4.8,92764,4000,Popular temple destination in Kanpur,Kanpur Airport,42 km
+Jodhpur,Green Jodhpur Falls,Mountain,Nov–Feb,4.6,22432,3000,Popular mountain destination in Jodhpur,Jodhpur Airport,23 km
+Delhi,Royal Delhi Museum,Nature,Sep–Feb,4.3,95393,5000,Popular nature destination in Delhi,Delhi Airport,39 km
+Aurangabad,Blue Aurangabad Temple,Mountain,Year-round,4.8,84563,3000,Popular mountain destination in Aurangabad,Aurangabad Airport,7 km
+Aurangabad,Golden Aurangabad Temple,Historical,Nov–Feb,4.4,59730,3500,Popular historical destination in Aurangabad,Aurangabad Airport,37 km
+Madurai,New Madurai Valley,Temple,Year-round,4.8,59430,4500,Popular temple destination in Madurai,Madurai Airport,22 km
+Hyderabad,Royal Hyderabad Falls,Hill Station,Oct–Mar,4.9,59849,3500,Popular hill station destination in Hyderabad,Hyderabad Airport,17 km
+Hyderabad,Sacred Hyderabad Ghat,Religious,Nov–Feb,4.9,24193,4500,Popular religious destination in Hyderabad,Hyderabad Airport,43 km
+Jalandhar,Hidden Jalandhar Park,Historical,Nov–Feb,4.0,42936,3000,Popular historical destination in Jalandhar,Jalandhar Airport,50 km
+Madurai,Old Madurai Garden,Museum,Year-round,4.3,6970,2500,Popular museum destination in Madurai,Madurai Airport,19 km
+Warangal,Old Warangal Valley,Nature,Oct–Feb,4.6,84099,3500,Popular nature destination in Warangal,Warangal Airport,10 km
+Ranchi,Hidden Ranchi Garden,Lake,Oct–Mar,4.0,74175,3500,Popular lake destination in Ranchi,Ranchi Airport,27 km
+Nagpur,Sacred Nagpur Museum,Wildlife Sanctuary,Year-round,4.4,67956,3000,Popular wildlife sanctuary destination in Nagpur,Nagpur Airport,5 km
+Kalyan-Dombivli,Royal Kalyan-Dombivli Falls,Lake,Year-round,4.1,63768,2000,Popular lake destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,41 km
+Tiruppur,Blue Tiruppur Temple,Temple,Jun–Sep,4.4,78279,3000,Popular temple destination in Tiruppur,Tiruppur Airport,13 km
+Mumbai,Old Mumbai Fort,Religious,Oct–Feb,4.7,92228,5000,Popular religious destination in Mumbai,Mumbai Airport,32 km
+Aurangabad,Sacred Aurangabad Falls,Museum,Year-round,4.7,18775,4500,Popular museum destination in Aurangabad,Aurangabad Airport,23 km
+Bareilly,Hidden Bareilly Valley,Monument,Jun–Sep,4.2,55496,2000,Popular monument destination in Bareilly,Bareilly Airport,49 km
+Kolkata,Golden Kolkata Palace,Hill Station,Sep–Feb,4.8,32361,2500,Popular hill station destination in Kolkata,Kolkata Airport,24 km
+Agra,Old Agra Ghat,Hill Station,Oct–Feb,5.0,80030,2000,Popular hill station destination in Agra,Agra Airport,14 km
+Dhanbad,Old Dhanbad Temple,Hill Station,Jun–Sep,4.9,5040,5000,Popular hill station destination in Dhanbad,Dhanbad Airport,24 km
+Kota,Old Kota Lake,Temple,Nov–Feb,4.2,5691,4500,Popular temple destination in Kota,Kota Airport,44 km
+Warangal,Blue Warangal Fort,Religious,Sep–Feb,4.5,60558,3000,Popular religious destination in Warangal,Warangal Airport,6 km
+Faridabad,Golden Faridabad Park,Nature,Year-round,4.0,32319,3500,Popular nature destination in Faridabad,Faridabad Airport,42 km
+Salem,Hidden Salem Fort,Monument,Year-round,4.9,99648,5000,Popular monument destination in Salem,Salem Airport,20 km
+Amritsar,Hidden Amritsar Lake,Hill Station,Nov–Feb,4.7,96017,2500,Popular hill station destination in Amritsar,Amritsar Airport,20 km
+Lucknow,Blue Lucknow Museum,Nature,Year-round,4.8,30880,5000,Popular nature destination in Lucknow,Lucknow Airport,29 km
+Gurgaon,Green Gurgaon Garden,Historical,Nov–Feb,4.9,50855,5000,Popular historical destination in Gurgaon,Gurgaon Airport,7 km
+Aligarh,New Aligarh Park,Museum,Oct–Mar,4.6,42602,3500,Popular museum destination in Aligarh,Aligarh Airport,23 km
+Navi Mumbai,Golden Navi Mumbai Falls,Historical,Year-round,4.6,95587,2000,Popular historical destination in Navi Mumbai,Navi Mumbai Airport,7 km
+Hubli-Dharwad,Royal Hubli-Dharwad Lake,Temple,Oct–Feb,4.5,49167,4500,Popular temple destination in Hubli-Dharwad,Hubli-Dharwad Airport,10 km
+Chandigarh,Hidden Chandigarh Point,Hill Station,Nov–Feb,4.3,10786,5000,Popular hill station destination in Chandigarh,Chandigarh Airport,27 km
+Jabalpur,Green Jabalpur Garden,Beach,Oct–Feb,4.1,71204,4500,Popular beach destination in Jabalpur,Jabalpur Airport,47 km
+Vadodara,New Vadodara Falls,Religious,Oct–Mar,4.2,87050,2000,Popular religious destination in Vadodara,Vadodara Airport,31 km
+Hyderabad,Sacred Hyderabad Lake,Religious,Oct–Mar,4.6,60686,3000,Popular religious destination in Hyderabad,Hyderabad Airport,41 km
+Salem,Old Salem Park,Lake,Oct–Mar,5.0,56882,3000,Popular lake destination in Salem,Salem Airport,22 km
+Salem,Blue Salem Garden,Museum,Oct–Feb,4.4,11274,5000,Popular museum destination in Salem,Salem Airport,35 km
+Jaipur,Royal Jaipur Garden,Lake,Oct–Mar,4.3,78221,4500,Popular lake destination in Jaipur,Jaipur Airport,33 km
+Raipur,Ancient Raipur Lake,Hill Station,Nov–Feb,5.0,5318,5000,Popular hill station destination in Raipur,Raipur Airport,23 km
+Jalandhar,Royal Jalandhar Park,Temple,Oct–Mar,4.4,83071,5000,Popular temple destination in Jalandhar,Jalandhar Airport,11 km
+Faridabad,Ancient Faridabad Fort,Mountain,Sep–Feb,4.6,26882,5000,Popular mountain destination in Faridabad,Faridabad Airport,36 km
+Faridabad,Hidden Faridabad Ghat,Wildlife Sanctuary,Nov–Feb,4.6,10834,2000,Popular wildlife sanctuary destination in Faridabad,Faridabad Airport,15 km
+Bhubaneswar,New Bhubaneswar Ghat,Historical,Oct–Mar,4.4,87046,4000,Popular historical destination in Bhubaneswar,Bhubaneswar Airport,42 km
+Salem,Hidden Salem Valley,Religious,Oct–Mar,4.4,48825,4500,Popular religious destination in Salem,Salem Airport,37 km
+Ranchi,Blue Ranchi Falls,Mountain,Oct–Mar,4.8,13693,3500,Popular mountain destination in Ranchi,Ranchi Airport,44 km
+Chandigarh,Royal Chandigarh Valley,Religious,Nov–Feb,4.2,6289,5000,Popular religious destination in Chandigarh,Chandigarh Airport,21 km
+Srinagar,Hidden Srinagar Palace,Lake,Sep–Feb,4.7,54186,4500,Popular lake destination in Srinagar,Srinagar Airport,23 km
+Bangalore,Golden Bangalore Museum,Museum,Sep–Feb,4.7,73834,5000,Popular museum destination in Bangalore,Bangalore Airport,30 km
+Kolkata,Ancient Kolkata Palace,Monument,Jun–Sep,4.3,79254,4500,Popular monument destination in Kolkata,Kolkata Airport,20 km
+Vasai-Virar,Hidden Vasai-Virar Fort,Lake,Nov–Feb,4.8,58556,4500,Popular lake destination in Vasai-Virar,Vasai-Virar Airport,41 km
+Vasai-Virar,Royal Vasai-Virar Museum,Historical,Jun–Sep,4.1,98223,3500,Popular historical destination in Vasai-Virar,Vasai-Virar Airport,49 km
+Vijayawada,Old Vijayawada Fort,Beach,Oct–Mar,4.2,47352,3000,Popular beach destination in Vijayawada,Vijayawada Airport,37 km
+Howrah,Green Howrah Temple,Beach,Oct–Feb,4.3,27552,2500,Popular beach destination in Howrah,Howrah Airport,43 km
+Hubli-Dharwad,Golden Hubli-Dharwad Museum,Wildlife Sanctuary,Jun–Sep,4.9,55713,2500,Popular wildlife sanctuary destination in Hubli-Dharwad,Hubli-Dharwad Airport,20 km
+Hubli-Dharwad,Hidden Hubli-Dharwad Falls,Beach,Jun–Sep,4.1,33955,4500,Popular beach destination in Hubli-Dharwad,Hubli-Dharwad Airport,9 km
+Gurgaon,Sacred Gurgaon Park,Museum,Jun–Sep,4.8,23740,2500,Popular museum destination in Gurgaon,Gurgaon Airport,7 km
+Dhanbad,Royal Dhanbad Palace,Temple,Sep–Feb,4.6,94192,2500,Popular temple destination in Dhanbad,Dhanbad Airport,36 km
+Raipur,Blue Raipur Garden,Beach,Year-round,4.3,66540,2500,Popular beach destination in Raipur,Raipur Airport,34 km
+Jabalpur,Blue Jabalpur Point,Wildlife Sanctuary,Nov–Feb,4.5,19796,3000,Popular wildlife sanctuary destination in Jabalpur,Jabalpur Airport,38 km
+Thane,Old Thane Ghat,Hill Station,Jun–Sep,4.2,70406,4000,Popular hill station destination in Thane,Thane Airport,40 km
+Tiruchirappalli,Hidden Tiruchirappalli Park,Beach,Jun–Sep,4.7,88319,5000,Popular beach destination in Tiruchirappalli,Tiruchirappalli Airport,32 km
+Jaipur,Hidden Jaipur Ghat,Museum,Nov–Feb,4.5,90898,2500,Popular museum destination in Jaipur,Jaipur Airport,29 km
+Aligarh,Ancient Aligarh Park,Monument,Oct–Mar,4.1,9345,2500,Popular monument destination in Aligarh,Aligarh Airport,34 km
+Gwalior,Old Gwalior Valley,Hill Station,Jun–Sep,4.5,97195,3500,Popular hill station destination in Gwalior,Gwalior Airport,45 km
+Chennai,Royal Chennai Palace,Temple,Nov–Feb,4.7,51572,2500,Popular temple destination in Chennai,Chennai Airport,35 km
+Guwahati,Old Guwahati Falls,Religious,Oct–Feb,4.6,59653,5000,Popular religious destination in Guwahati,Guwahati Airport,16 km
+Jalandhar,Green Jalandhar Caves,Lake,Sep–Feb,4.8,80344,3500,Popular lake destination in Jalandhar,Jalandhar Airport,46 km
+Surat,Green Surat Temple,Nature,Nov–Feb,4.2,74632,4000,Popular nature destination in Surat,Surat Airport,38 km
+Solapur,Ancient Solapur Fort,Hill Station,Nov–Feb,4.7,25136,3000,Popular hill station destination in Solapur,Solapur Airport,42 km
+Jabalpur,New Jabalpur Point,Temple,Oct–Feb,4.8,22000,3500,Popular temple destination in Jabalpur,Jabalpur Airport,39 km
+Lucknow,Golden Lucknow Park,Hill Station,Jun–Sep,4.7,11420,3500,Popular hill station destination in Lucknow,Lucknow Airport,33 km
+Bangalore,Sacred Bangalore Falls,Historical,Jun–Sep,4.1,74327,2000,Popular historical destination in Bangalore,Bangalore Airport,27 km
+Jaipur,Golden Jaipur Lake,Beach,Oct–Mar,4.9,83164,2000,Popular beach destination in Jaipur,Jaipur Airport,16 km
+Salem,Royal Salem Falls,Wildlife Sanctuary,Year-round,4.8,88726,2500,Popular wildlife sanctuary destination in Salem,Salem Airport,41 km
+Vadodara,Green Vadodara Fort,Religious,Jun–Sep,4.0,30171,5000,Popular religious destination in Vadodara,Vadodara Airport,39 km
+Nashik,Old Nashik Caves,Lake,Nov–Feb,4.7,21276,3500,Popular lake destination in Nashik,Nashik Airport,5 km
+Raipur,New Raipur Garden,Monument,Sep–Feb,4.2,58663,4000,Popular monument destination in Raipur,Raipur Airport,19 km
+Pimpri-Chinchwad,Sacred Pimpri-Chinchwad Lake,Lake,Oct–Mar,4.3,93497,4000,Popular lake destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,12 km
+Nagpur,Royal Nagpur Garden,Mountain,Year-round,4.2,54213,3000,Popular mountain destination in Nagpur,Nagpur Airport,42 km
+Warangal,Royal Warangal Palace,Museum,Jun–Sep,4.3,27304,5000,Popular museum destination in Warangal,Warangal Airport,28 km
+Ahmedabad,Ancient Ahmedabad Temple,Hill Station,Year-round,4.6,35581,2000,Popular hill station destination in Ahmedabad,Ahmedabad Airport,10 km
+Varanasi,New Varanasi Garden,Nature,Oct–Mar,5.0,10780,2000,Popular nature destination in Varanasi,Varanasi Airport,21 km
+Bareilly,New Bareilly Falls,Wildlife Sanctuary,Jun–Sep,4.0,68430,2000,Popular wildlife sanctuary destination in Bareilly,Bareilly Airport,34 km
+Vadodara,Golden Vadodara Museum,Mountain,Oct–Mar,4.1,35356,3000,Popular mountain destination in Vadodara,Vadodara Airport,33 km
+Pimpri-Chinchwad,New Pimpri-Chinchwad Ghat,Museum,Oct–Mar,4.3,49090,3000,Popular museum destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,15 km
+Bareilly,Royal Bareilly Fort,Wildlife Sanctuary,Nov–Feb,4.3,81512,2000,Popular wildlife sanctuary destination in Bareilly,Bareilly Airport,42 km
+Vadodara,New Vadodara Fort,Museum,Year-round,4.8,49439,3000,Popular museum destination in Vadodara,Vadodara Airport,21 km
+Patna,Royal Patna Falls,Temple,Jun–Sep,4.0,50829,3000,Popular temple destination in Patna,Patna Airport,20 km
+Ludhiana,Golden Ludhiana Ghat,Museum,Sep–Feb,4.3,12001,4000,Popular museum destination in Ludhiana,Ludhiana Airport,28 km
+Ludhiana,Old Ludhiana Temple,Lake,Sep–Feb,4.7,95939,5000,Popular lake destination in Ludhiana,Ludhiana Airport,47 km
+Gwalior,Green Gwalior Temple,Hill Station,Oct–Mar,4.2,62883,4500,Popular hill station destination in Gwalior,Gwalior Airport,34 km
+Tiruchirappalli,Ancient Tiruchirappalli Ghat,Religious,Year-round,4.0,71359,3000,Popular religious destination in Tiruchirappalli,Tiruchirappalli Airport,49 km
+Kalyan-Dombivli,Hidden Kalyan-Dombivli Valley,Historical,Sep–Feb,4.1,86328,4500,Popular historical destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,22 km
+Bhopal,Ancient Bhopal Fort,Temple,Oct–Feb,4.7,8499,4000,Popular temple destination in Bhopal,Bhopal Airport,48 km
+Jodhpur,Golden Jodhpur Palace,Mountain,Sep–Feb,4.9,26120,3500,Popular mountain destination in Jodhpur,Jodhpur Airport,41 km
+Surat,Sacred Surat Fort,Museum,Jun–Sep,4.4,96957,5000,Popular museum destination in Surat,Surat Airport,5 km
+Mysore,Old Mysore Park,Beach,Nov–Feb,4.8,35693,4000,Popular beach destination in Mysore,Mysore Airport,34 km
+Bhubaneswar,Ancient Bhubaneswar Park,Beach,Sep–Feb,4.3,72786,3500,Popular beach destination in Bhubaneswar,Bhubaneswar Airport,29 km
+Nagpur,Royal Nagpur Caves,Mountain,Oct–Feb,4.2,26943,5000,Popular mountain destination in Nagpur,Nagpur Airport,24 km
+Tiruppur,Old Tiruppur Park,Temple,Year-round,4.7,60611,2000,Popular temple destination in Tiruppur,Tiruppur Airport,47 km
+Pune,Hidden Pune Park,Beach,Year-round,4.8,97793,4500,Popular beach destination in Pune,Pune Airport,8 km
+Visakhapatnam,Sacred Visakhapatnam Caves,Religious,Year-round,4.2,44606,2000,Popular religious destination in Visakhapatnam,Visakhapatnam Airport,32 km
+Visakhapatnam,Ancient Visakhapatnam Lake,Religious,Oct–Mar,4.1,73055,4000,Popular religious destination in Visakhapatnam,Visakhapatnam Airport,31 km
+Jalandhar,Old Jalandhar Garden,Hill Station,Oct–Feb,4.9,80763,2500,Popular hill station destination in Jalandhar,Jalandhar Airport,19 km
+Agra,Ancient Agra Caves,Beach,Nov–Feb,4.9,63293,4000,Popular beach destination in Agra,Agra Airport,19 km
+Warangal,Royal Warangal Museum,Temple,Oct–Feb,4.4,29050,3000,Popular temple destination in Warangal,Warangal Airport,8 km
+Solapur,Green Solapur Falls,Wildlife Sanctuary,Year-round,4.6,8752,4000,Popular wildlife sanctuary destination in Solapur,Solapur Airport,35 km
+Kota,Old Kota Ghat,Mountain,Oct–Mar,4.3,99697,2000,Popular mountain destination in Kota,Kota Airport,10 km
+Agra,Sacred Agra Ghat,Monument,Oct–Feb,4.3,8518,3500,Popular monument destination in Agra,Agra Airport,8 km
+Kolkata,Golden Kolkata Garden,Beach,Jun–Sep,4.4,47905,2500,Popular beach destination in Kolkata,Kolkata Airport,40 km
+Thane,Green Thane Fort,Wildlife Sanctuary,Sep–Feb,4.4,34202,4500,Popular wildlife sanctuary destination in Thane,Thane Airport,5 km
+Kalyan-Dombivli,Old Kalyan-Dombivli Lake,Nature,Sep–Feb,4.1,45909,3000,Popular nature destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,7 km
+Delhi,Blue Delhi Lake,Mountain,Sep–Feb,4.6,75335,3500,Popular mountain destination in Delhi,Delhi Airport,46 km
+Kolkata,New Kolkata Temple,Lake,Jun–Sep,4.4,61662,3000,Popular lake destination in Kolkata,Kolkata Airport,21 km
+Mysore,Sacred Mysore Museum,Lake,Oct–Feb,4.9,78841,5000,Popular lake destination in Mysore,Mysore Airport,49 km
+Kota,Royal Kota Temple,Lake,Oct–Feb,4.3,75062,2500,Popular lake destination in Kota,Kota Airport,48 km
+Patna,New Patna Caves,Lake,Year-round,4.6,39731,5000,Popular lake destination in Patna,Patna Airport,33 km
+Hyderabad,Blue Hyderabad Caves,Mountain,Jun–Sep,4.3,63721,3000,Popular mountain destination in Hyderabad,Hyderabad Airport,22 km
+Howrah,Sacred Howrah Temple,Monument,Year-round,4.7,28015,3500,Popular monument destination in Howrah,Howrah Airport,49 km
+Ranchi,Ancient Ranchi Palace,Religious,Jun–Sep,4.2,88833,4000,Popular religious destination in Ranchi,Ranchi Airport,22 km
+Hyderabad,Green Hyderabad Museum,Hill Station,Nov–Feb,4.5,5533,2500,Popular hill station destination in Hyderabad,Hyderabad Airport,37 km
+Bareilly,Ancient Bareilly Lake,Hill Station,Nov–Feb,4.6,55875,4500,Popular hill station destination in Bareilly,Bareilly Airport,32 km
+Rajkot,Ancient Rajkot Caves,Historical,Sep–Feb,4.8,64856,3500,Popular historical destination in Rajkot,Rajkot Airport,47 km
+Jodhpur,Old Jodhpur Garden,Beach,Nov–Feb,4.5,31055,2000,Popular beach destination in Jodhpur,Jodhpur Airport,41 km
+Amritsar,New Amritsar Palace,Lake,Sep–Feb,4.2,69370,2500,Popular lake destination in Amritsar,Amritsar Airport,6 km
+Guwahati,Ancient Guwahati Valley,Nature,Jun–Sep,4.5,60047,2000,Popular nature destination in Guwahati,Guwahati Airport,21 km
+Meerut,New Meerut Valley,Beach,Oct–Mar,4.3,65057,5000,Popular beach destination in Meerut,Meerut Airport,10 km
+Raipur,Old Raipur Ghat,Wildlife Sanctuary,Oct–Mar,4.5,95240,5000,Popular wildlife sanctuary destination in Raipur,Raipur Airport,5 km
+Jaipur,Blue Jaipur Fort,Museum,Nov–Feb,4.4,76262,4000,Popular museum destination in Jaipur,Jaipur Airport,43 km
+Surat,Blue Surat Falls,Temple,Jun–Sep,4.8,88421,5000,Popular temple destination in Surat,Surat Airport,27 km
+Guwahati,Blue Guwahati Valley,Monument,Sep–Feb,4.6,82061,4000,Popular monument destination in Guwahati,Guwahati Airport,25 km
+Ghaziabad,Green Ghaziabad Falls,Mountain,Nov–Feb,4.1,58673,2500,Popular mountain destination in Ghaziabad,Ghaziabad Airport,13 km
+Pune,Sacred Pune Point,Mountain,Year-round,4.1,10607,3000,Popular mountain destination in Pune,Pune Airport,48 km
+Gurgaon,Sacred Gurgaon Valley,Nature,Oct–Feb,4.9,44556,3000,Popular nature destination in Gurgaon,Gurgaon Airport,39 km
+Chennai,Sacred Chennai Garden,Wildlife Sanctuary,Sep–Feb,5.0,99239,4500,Popular wildlife sanctuary destination in Chennai,Chennai Airport,41 km
+Mysore,Blue Mysore Valley,Museum,Oct–Feb,4.6,54213,4500,Popular museum destination in Mysore,Mysore Airport,26 km
+Allahabad,Sacred Allahabad Ghat,Mountain,Year-round,4.6,40206,2500,Popular mountain destination in Allahabad,Allahabad Airport,15 km
+Tiruchirappalli,Sacred Tiruchirappalli Caves,Religious,Oct–Mar,4.3,48479,4500,Popular religious destination in Tiruchirappalli,Tiruchirappalli Airport,49 km
+Vijayawada,Golden Vijayawada Lake,Beach,Jun–Sep,4.7,30434,4000,Popular beach destination in Vijayawada,Vijayawada Airport,48 km
+Dhanbad,Hidden Dhanbad Valley,Hill Station,Nov–Feb,4.3,67327,2000,Popular hill station destination in Dhanbad,Dhanbad Airport,21 km
+Tiruchirappalli,Green Tiruchirappalli Ghat,Temple,Year-round,4.3,15095,3500,Popular temple destination in Tiruchirappalli,Tiruchirappalli Airport,15 km
+Bangalore,Royal Bangalore Valley,Hill Station,Oct–Feb,4.6,20127,5000,Popular hill station destination in Bangalore,Bangalore Airport,19 km
+Raipur,Hidden Raipur Valley,Monument,Year-round,4.1,55351,5000,Popular monument destination in Raipur,Raipur Airport,41 km
+Jalandhar,Ancient Jalandhar Point,Nature,Year-round,4.5,74423,5000,Popular nature destination in Jalandhar,Jalandhar Airport,33 km
+Aligarh,Blue Aligarh Point,Hill Station,Oct–Mar,4.4,70644,4000,Popular hill station destination in Aligarh,Aligarh Airport,20 km
+Mysore,Blue Mysore Lake,Beach,Oct–Mar,4.8,29987,3500,Popular beach destination in Mysore,Mysore Airport,40 km
+Meerut,Ancient Meerut Point,Hill Station,Sep–Feb,4.2,69836,4500,Popular hill station destination in Meerut,Meerut Airport,8 km
+Mysore,New Mysore Valley,Lake,Nov–Feb,4.1,47808,3000,Popular lake destination in Mysore,Mysore Airport,11 km
+Moradabad,Ancient Moradabad Lake,Beach,Nov–Feb,4.7,11038,4000,Popular beach destination in Moradabad,Moradabad Airport,34 km
+Meerut,Old Meerut Palace,Lake,Oct–Feb,4.2,55052,5000,Popular lake destination in Meerut,Meerut Airport,43 km
+Warangal,Golden Warangal Falls,Museum,Nov–Feb,4.7,9623,3500,Popular museum destination in Warangal,Warangal Airport,24 km
+Aurangabad,Blue Aurangabad Caves,Beach,Jun–Sep,4.8,25301,2000,Popular beach destination in Aurangabad,Aurangabad Airport,7 km
+Guwahati,Royal Guwahati Valley,Religious,Year-round,4.6,46969,5000,Popular religious destination in Guwahati,Guwahati Airport,43 km
+Vasai-Virar,Old Vasai-Virar Fort,Temple,Year-round,4.4,72654,3500,Popular temple destination in Vasai-Virar,Vasai-Virar Airport,42 km
+Lucknow,Blue Lucknow Fort,Hill Station,Nov–Feb,4.2,45647,3000,Popular hill station destination in Lucknow,Lucknow Airport,17 km
+Howrah,Royal Howrah Falls,Religious,Oct–Mar,4.3,11938,2500,Popular religious destination in Howrah,Howrah Airport,10 km
+Mysore,Royal Mysore Caves,Lake,Oct–Feb,4.2,6840,4500,Popular lake destination in Mysore,Mysore Airport,35 km
+Hubli-Dharwad,Ancient Hubli-Dharwad Temple,Beach,Oct–Mar,4.1,55602,5000,Popular beach destination in Hubli-Dharwad,Hubli-Dharwad Airport,34 km
+Warangal,New Warangal Palace,Monument,Oct–Feb,4.2,40498,3000,Popular monument destination in Warangal,Warangal Airport,28 km
+Patna,Ancient Patna Museum,Historical,Jun–Sep,4.7,33833,4500,Popular historical destination in Patna,Patna Airport,11 km
+Varanasi,Blue Varanasi Point,Religious,Oct–Feb,4.9,93473,2500,Popular religious destination in Varanasi,Varanasi Airport,10 km
+Ahmedabad,Sacred Ahmedabad Garden,Temple,Oct–Mar,4.6,31351,5000,Popular temple destination in Ahmedabad,Ahmedabad Airport,40 km
+Srinagar,Royal Srinagar Caves,Monument,Year-round,4.2,21517,4000,Popular monument destination in Srinagar,Srinagar Airport,39 km
+Warangal,Golden Warangal Temple,Beach,Oct–Feb,4.8,93862,4000,Popular beach destination in Warangal,Warangal Airport,32 km
+Madurai,New Madurai Fort,Hill Station,Sep–Feb,4.1,8073,3000,Popular hill station destination in Madurai,Madurai Airport,28 km
+Lucknow,Green Lucknow Garden,Temple,Oct–Feb,4.0,6532,3500,Popular temple destination in Lucknow,Lucknow Airport,43 km
+Tiruchirappalli,New Tiruchirappalli Palace,Museum,Oct–Mar,4.4,62641,4500,Popular museum destination in Tiruchirappalli,Tiruchirappalli Airport,20 km
+Vijayawada,Green Vijayawada Temple,Beach,Nov–Feb,4.1,89782,2500,Popular beach destination in Vijayawada,Vijayawada Airport,23 km
+Thane,Golden Thane Valley,Museum,Jun–Sep,5.0,79989,4500,Popular museum destination in Thane,Thane Airport,48 km
+Jabalpur,New Jabalpur Lake,Nature,Oct–Feb,4.0,24904,4000,Popular nature destination in Jabalpur,Jabalpur Airport,45 km
+Howrah,Hidden Howrah Palace,Wildlife Sanctuary,Oct–Mar,4.1,46961,2500,Popular wildlife sanctuary destination in Howrah,Howrah Airport,36 km
+Howrah,Ancient Howrah Fort,Beach,Jun–Sep,4.1,45165,4500,Popular beach destination in Howrah,Howrah Airport,12 km
+Vijayawada,Ancient Vijayawada Caves,Monument,Year-round,4.7,59316,4500,Popular monument destination in Vijayawada,Vijayawada Airport,20 km
+Bareilly,Green Bareilly Park,Beach,Nov–Feb,4.5,70618,3000,Popular beach destination in Bareilly,Bareilly Airport,32 km
+Vijayawada,Golden Vijayawada Museum,Monument,Oct–Mar,4.8,62633,4000,Popular monument destination in Vijayawada,Vijayawada Airport,49 km
+Faridabad,Sacred Faridabad Garden,Wildlife Sanctuary,Jun–Sep,4.7,89662,3500,Popular wildlife sanctuary destination in Faridabad,Faridabad Airport,31 km
+Guwahati,Hidden Guwahati Valley,Lake,Jun–Sep,4.1,30174,4000,Popular lake destination in Guwahati,Guwahati Airport,24 km
+Rajkot,Old Rajkot Fort,Beach,Nov–Feb,4.8,37557,4500,Popular beach destination in Rajkot,Rajkot Airport,39 km
+Indore,Golden Indore Temple,Hill Station,Oct–Feb,4.4,15947,2500,Popular hill station destination in Indore,Indore Airport,12 km
+Faridabad,Royal Faridabad Garden,Nature,Year-round,4.7,73685,3000,Popular nature destination in Faridabad,Faridabad Airport,33 km
+Surat,Old Surat Falls,Nature,Nov–Feb,4.3,22887,2500,Popular nature destination in Surat,Surat Airport,34 km
+Navi Mumbai,Golden Navi Mumbai Museum,Monument,Nov–Feb,4.3,94032,4500,Popular monument destination in Navi Mumbai,Navi Mumbai Airport,10 km
+Bangalore,Golden Bangalore Lake,Beach,Jun–Sep,4.6,37329,3000,Popular beach destination in Bangalore,Bangalore Airport,40 km
+Visakhapatnam,Royal Visakhapatnam Valley,Hill Station,Jun–Sep,4.4,35428,3500,Popular hill station destination in Visakhapatnam,Visakhapatnam Airport,34 km
+Kolkata,Sacred Kolkata Palace,Monument,Nov–Feb,4.6,79973,2000,Popular monument destination in Kolkata,Kolkata Airport,13 km
+Kolkata,Ancient Kolkata Point,Beach,Jun–Sep,4.4,93219,4000,Popular beach destination in Kolkata,Kolkata Airport,27 km
+Mysore,Green Mysore Falls,Monument,Jun–Sep,4.3,13923,2000,Popular monument destination in Mysore,Mysore Airport,16 km
+Lucknow,Ancient Lucknow Lake,Religious,Jun–Sep,4.2,35659,2000,Popular religious destination in Lucknow,Lucknow Airport,21 km
+Bangalore,Blue Bangalore Palace,Historical,Nov–Feb,4.1,36965,5000,Popular historical destination in Bangalore,Bangalore Airport,46 km
+Srinagar,Old Srinagar Lake,Museum,Year-round,4.1,11302,4000,Popular museum destination in Srinagar,Srinagar Airport,11 km
+Jaipur,Green Jaipur Ghat,Museum,Jun–Sep,4.4,94021,2000,Popular museum destination in Jaipur,Jaipur Airport,49 km
+Ahmedabad,Royal Ahmedabad Lake,Museum,Jun–Sep,4.9,67292,3000,Popular museum destination in Ahmedabad,Ahmedabad Airport,47 km
+Faridabad,New Faridabad Museum,Wildlife Sanctuary,Oct–Mar,4.9,28968,3000,Popular wildlife sanctuary destination in Faridabad,Faridabad Airport,28 km
+Vasai-Virar,Blue Vasai-Virar Valley,Religious,Year-round,4.5,96614,5000,Popular religious destination in Vasai-Virar,Vasai-Virar Airport,28 km
+Mumbai,Old Mumbai Valley,Temple,Nov–Feb,4.3,11826,2000,Popular temple destination in Mumbai,Mumbai Airport,36 km
+Tiruppur,Royal Tiruppur Point,Mountain,Sep–Feb,4.5,55526,3000,Popular mountain destination in Tiruppur,Tiruppur Airport,36 km
+Jodhpur,New Jodhpur Caves,Nature,Oct–Feb,4.3,34730,2500,Popular nature destination in Jodhpur,Jodhpur Airport,34 km
+Gwalior,Royal Gwalior Falls,Hill Station,Jun–Sep,4.4,55714,4500,Popular hill station destination in Gwalior,Gwalior Airport,37 km
+Bangalore,Royal Bangalore Fort,Temple,Oct–Feb,4.3,70629,3500,Popular temple destination in Bangalore,Bangalore Airport,44 km
+Delhi,Old Delhi Ghat,Mountain,Oct–Feb,4.9,41534,2500,Popular mountain destination in Delhi,Delhi Airport,33 km
+Jodhpur,New Jodhpur Garden,Religious,Nov–Feb,4.4,16331,4000,Popular religious destination in Jodhpur,Jodhpur Airport,23 km
+Chennai,Royal Chennai Temple,Wildlife Sanctuary,Sep–Feb,4.2,93266,3500,Popular wildlife sanctuary destination in Chennai,Chennai Airport,47 km
+Pimpri-Chinchwad,Hidden Pimpri-Chinchwad Park,Beach,Oct–Feb,4.3,51126,3500,Popular beach destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,47 km
+Hyderabad,Old Hyderabad Museum,Mountain,Oct–Mar,4.4,94708,2000,Popular mountain destination in Hyderabad,Hyderabad Airport,47 km
+Bhopal,Ancient Bhopal Falls,Museum,Nov–Feb,4.6,71301,4500,Popular museum destination in Bhopal,Bhopal Airport,45 km
+Surat,Old Surat Temple,Hill Station,Jun–Sep,4.2,93896,2000,Popular hill station destination in Surat,Surat Airport,19 km
+Kanpur,Blue Kanpur Ghat,Temple,Oct–Feb,4.8,25057,3000,Popular temple destination in Kanpur,Kanpur Airport,31 km
+Bhubaneswar,Golden Bhubaneswar Museum,Temple,Oct–Feb,4.6,51457,4000,Popular temple destination in Bhubaneswar,Bhubaneswar Airport,42 km
+Kolkata,Golden Kolkata Temple,Museum,Nov–Feb,4.7,41110,4500,Popular museum destination in Kolkata,Kolkata Airport,19 km
+Surat,New Surat Caves,Hill Station,Oct–Mar,4.3,88221,4500,Popular hill station destination in Surat,Surat Airport,32 km
+Surat,Green Surat Falls,Temple,Jun–Sep,4.6,7371,4500,Popular temple destination in Surat,Surat Airport,10 km
+Bangalore,Hidden Bangalore Point,Hill Station,Oct–Feb,4.2,73744,4500,Popular hill station destination in Bangalore,Bangalore Airport,42 km
+Indore,Blue Indore Garden,Monument,Oct–Feb,4.4,84228,2000,Popular monument destination in Indore,Indore Airport,24 km
+Meerut,Ancient Meerut Caves,Monument,Oct–Feb,4.8,49824,4000,Popular monument destination in Meerut,Meerut Airport,48 km
+Ranchi,Ancient Ranchi Caves,Mountain,Jun–Sep,4.5,89862,5000,Popular mountain destination in Ranchi,Ranchi Airport,23 km
+Indore,New Indore Park,Temple,Year-round,4.4,94070,4500,Popular temple destination in Indore,Indore Airport,22 km
+Bareilly,New Bareilly Valley,Mountain,Jun–Sep,5.0,20641,3500,Popular mountain destination in Bareilly,Bareilly Airport,34 km
+Pune,New Pune Park,Monument,Oct–Feb,4.2,75845,3000,Popular monument destination in Pune,Pune Airport,28 km
+Ludhiana,Blue Ludhiana Park,Nature,Nov–Feb,4.5,66195,3000,Popular nature destination in Ludhiana,Ludhiana Airport,17 km
+Pune,New Pune Valley,Mountain,Nov–Feb,4.7,67732,4500,Popular mountain destination in Pune,Pune Airport,12 km
+Bareilly,Blue Bareilly Garden,Monument,Year-round,4.8,27908,3000,Popular monument destination in Bareilly,Bareilly Airport,26 km
+Kalyan-Dombivli,Hidden Kalyan-Dombivli Point,Lake,Nov–Feb,4.8,93156,2500,Popular lake destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,18 km
+Srinagar,Sacred Srinagar Lake,Beach,Year-round,4.4,43283,3500,Popular beach destination in Srinagar,Srinagar Airport,31 km
+Gwalior,Green Gwalior Valley,Historical,Oct–Feb,4.5,24817,5000,Popular historical destination in Gwalior,Gwalior Airport,18 km
+Varanasi,Golden Varanasi Park,Temple,Sep–Feb,4.9,84226,2000,Popular temple destination in Varanasi,Varanasi Airport,43 km
+Howrah,New Howrah Museum,Monument,Sep–Feb,4.0,22173,2000,Popular monument destination in Howrah,Howrah Airport,42 km
+Tiruchirappalli,Green Tiruchirappalli Park,Beach,Jun–Sep,4.1,26300,5000,Popular beach destination in Tiruchirappalli,Tiruchirappalli Airport,35 km
+Hubli-Dharwad,Golden Hubli-Dharwad Garden,Nature,Jun–Sep,4.6,98140,2500,Popular nature destination in Hubli-Dharwad,Hubli-Dharwad Airport,16 km
+Kanpur,Golden Kanpur Point,Monument,Sep–Feb,4.7,20047,5000,Popular monument destination in Kanpur,Kanpur Airport,5 km
+Surat,Old Surat Palace,Religious,Sep–Feb,4.8,91936,4000,Popular religious destination in Surat,Surat Airport,14 km
+Mumbai,Ancient Mumbai Lake,Monument,Jun–Sep,4.0,12353,4500,Popular monument destination in Mumbai,Mumbai Airport,21 km
+Jabalpur,Royal Jabalpur Falls,Lake,Sep–Feb,4.6,47430,3500,Popular lake destination in Jabalpur,Jabalpur Airport,9 km
+Varanasi,Ancient Varanasi Ghat,Hill Station,Sep–Feb,4.5,67632,3000,Popular hill station destination in Varanasi,Varanasi Airport,33 km
+Tiruchirappalli,Blue Tiruchirappalli Valley,Wildlife Sanctuary,Sep–Feb,4.2,82260,5000,Popular wildlife sanctuary destination in Tiruchirappalli,Tiruchirappalli Airport,43 km
+Vadodara,Blue Vadodara Point,Hill Station,Jun–Sep,4.9,89194,3000,Popular hill station destination in Vadodara,Vadodara Airport,26 km
+Warangal,Royal Warangal Point,Temple,Oct–Mar,4.9,37516,4000,Popular temple destination in Warangal,Warangal Airport,6 km
+Tiruchirappalli,Blue Tiruchirappalli Palace,Hill Station,Oct–Feb,4.3,25572,5000,Popular hill station destination in Tiruchirappalli,Tiruchirappalli Airport,5 km
+Amritsar,Blue Amritsar Temple,Hill Station,Year-round,4.2,55876,2500,Popular hill station destination in Amritsar,Amritsar Airport,35 km
+Amritsar,Sacred Amritsar Garden,Religious,Nov–Feb,4.0,98876,2500,Popular religious destination in Amritsar,Amritsar Airport,7 km
+Tiruchirappalli,Royal Tiruchirappalli Lake,Religious,Year-round,4.9,82671,3500,Popular religious destination in Tiruchirappalli,Tiruchirappalli Airport,35 km
+Ghaziabad,Golden Ghaziabad Palace,Monument,Oct–Feb,4.7,87550,5000,Popular monument destination in Ghaziabad,Ghaziabad Airport,24 km
+Surat,Hidden Surat Valley,Nature,Year-round,4.5,37555,4000,Popular nature destination in Surat,Surat Airport,21 km
+Lucknow,Hidden Lucknow Ghat,Religious,Oct–Feb,4.3,69543,4500,Popular religious destination in Lucknow,Lucknow Airport,23 km
+Salem,Royal Salem Park,Temple,Nov–Feb,4.4,89465,5000,Popular temple destination in Salem,Salem Airport,19 km
+Nashik,Royal Nashik Garden,Lake,Year-round,4.3,63294,4000,Popular lake destination in Nashik,Nashik Airport,12 km
+Nagpur,Golden Nagpur Temple,Temple,Jun–Sep,4.9,74575,4500,Popular temple destination in Nagpur,Nagpur Airport,48 km
+Agra,Royal Agra Temple,Beach,Nov–Feb,4.3,72677,2500,Popular beach destination in Agra,Agra Airport,46 km
+Jabalpur,Sacred Jabalpur Falls,Religious,Oct–Mar,4.7,24800,3500,Popular religious destination in Jabalpur,Jabalpur Airport,6 km
+Kota,Golden Kota Lake,Hill Station,Jun–Sep,4.7,9034,2000,Popular hill station destination in Kota,Kota Airport,48 km
+Indore,New Indore Ghat,Lake,Jun–Sep,4.9,27383,3500,Popular lake destination in Indore,Indore Airport,18 km
+Chandigarh,Royal Chandigarh Garden,Nature,Sep–Feb,4.2,43094,3500,Popular nature destination in Chandigarh,Chandigarh Airport,15 km
+Jaipur,Sacred Jaipur Valley,Nature,Oct–Feb,4.5,63592,3000,Popular nature destination in Jaipur,Jaipur Airport,5 km
+Pune,Hidden Pune Palace,Museum,Year-round,4.0,95077,2000,Popular museum destination in Pune,Pune Airport,12 km
+Hyderabad,Blue Hyderabad Valley,Monument,Sep–Feb,4.5,78596,2500,Popular monument destination in Hyderabad,Hyderabad Airport,34 km
+Chandigarh,Sacred Chandigarh Museum,Temple,Sep–Feb,4.9,50834,4500,Popular temple destination in Chandigarh,Chandigarh Airport,43 km
+Salem,Old Salem Museum,Nature,Year-round,4.5,47398,2500,Popular nature destination in Salem,Salem Airport,8 km
+Vijayawada,Green Vijayawada Caves,Beach,Jun–Sep,4.8,61651,2000,Popular beach destination in Vijayawada,Vijayawada Airport,8 km
+Kota,New Kota Park,Nature,Oct–Mar,4.4,47657,2500,Popular nature destination in Kota,Kota Airport,43 km
+Vijayawada,Old Vijayawada Palace,Lake,Sep–Feb,4.3,93583,5000,Popular lake destination in Vijayawada,Vijayawada Airport,47 km
+Amritsar,Old Amritsar Museum,Museum,Oct–Feb,4.6,16350,2500,Popular museum destination in Amritsar,Amritsar Airport,21 km
+Solapur,Sacred Solapur Point,Wildlife Sanctuary,Oct–Feb,4.0,7025,2000,Popular wildlife sanctuary destination in Solapur,Solapur Airport,50 km
+Kalyan-Dombivli,Blue Kalyan-Dombivli Palace,Museum,Jun–Sep,4.8,77080,5000,Popular museum destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,12 km
+Vadodara,Royal Vadodara Park,Hill Station,Sep–Feb,4.1,85400,5000,Popular hill station destination in Vadodara,Vadodara Airport,14 km
+Bangalore,Ancient Bangalore Garden,Hill Station,Sep–Feb,4.3,87473,5000,Popular hill station destination in Bangalore,Bangalore Airport,49 km
+Jodhpur,Sacred Jodhpur Valley,Wildlife Sanctuary,Nov–Feb,4.2,53947,2000,Popular wildlife sanctuary destination in Jodhpur,Jodhpur Airport,28 km
+Vadodara,Hidden Vadodara Ghat,Religious,Jun–Sep,4.6,42256,2000,Popular religious destination in Vadodara,Vadodara Airport,23 km
+Jalandhar,New Jalandhar Fort,Temple,Sep–Feb,4.7,98052,4500,Popular temple destination in Jalandhar,Jalandhar Airport,46 km
+Navi Mumbai,Hidden Navi Mumbai Ghat,Mountain,Jun–Sep,4.9,78835,2500,Popular mountain destination in Navi Mumbai,Navi Mumbai Airport,36 km
+Hubli-Dharwad,Golden Hubli-Dharwad Falls,Beach,Oct–Mar,4.7,97677,5000,Popular beach destination in Hubli-Dharwad,Hubli-Dharwad Airport,50 km
+Jalandhar,Blue Jalandhar Lake,Religious,Oct–Feb,4.5,36143,3500,Popular religious destination in Jalandhar,Jalandhar Airport,27 km
+Salem,Royal Salem Caves,Temple,Jun–Sep,4.3,90284,4000,Popular temple destination in Salem,Salem Airport,37 km
+Faridabad,Ancient Faridabad Lake,Religious,Sep–Feb,4.1,11504,2500,Popular religious destination in Faridabad,Faridabad Airport,38 km
+Hubli-Dharwad,Golden Hubli-Dharwad Palace,Nature,Oct–Feb,4.7,34311,3500,Popular nature destination in Hubli-Dharwad,Hubli-Dharwad Airport,26 km
+Surat,Blue Surat Fort,Historical,Jun–Sep,4.2,98628,3000,Popular historical destination in Surat,Surat Airport,19 km
+Chandigarh,Blue Chandigarh Caves,Temple,Nov–Feb,4.6,92532,3500,Popular temple destination in Chandigarh,Chandigarh Airport,15 km
+Chandigarh,Green Chandigarh Valley,Temple,Oct–Feb,5.0,53442,4500,Popular temple destination in Chandigarh,Chandigarh Airport,31 km
+Bhopal,Hidden Bhopal Palace,Mountain,Sep–Feb,4.1,58228,3000,Popular mountain destination in Bhopal,Bhopal Airport,10 km
+Hyderabad,New Hyderabad Point,Nature,Year-round,4.3,22537,4000,Popular nature destination in Hyderabad,Hyderabad Airport,26 km
+Gwalior,Ancient Gwalior Ghat,Nature,Oct–Mar,4.4,96047,3500,Popular nature destination in Gwalior,Gwalior Airport,16 km
+Pimpri-Chinchwad,Hidden Pimpri-Chinchwad Garden,Temple,Year-round,4.9,11050,3500,Popular temple destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,47 km
+Nagpur,Royal Nagpur Park,Nature,Sep–Feb,4.9,50444,2500,Popular nature destination in Nagpur,Nagpur Airport,17 km
+Jalandhar,Ancient Jalandhar Museum,Lake,Jun–Sep,4.3,63898,4000,Popular lake destination in Jalandhar,Jalandhar Airport,17 km
+Visakhapatnam,Golden Visakhapatnam Park,Nature,Oct–Mar,4.7,69732,5000,Popular nature destination in Visakhapatnam,Visakhapatnam Airport,45 km
+Kanpur,Green Kanpur Garden,Temple,Jun–Sep,4.6,81304,2000,Popular temple destination in Kanpur,Kanpur Airport,42 km
+Tiruppur,Golden Tiruppur Ghat,Mountain,Sep–Feb,4.9,20885,2000,Popular mountain destination in Tiruppur,Tiruppur Airport,38 km
+Amritsar,Royal Amritsar Garden,Lake,Year-round,4.4,51543,3000,Popular lake destination in Amritsar,Amritsar Airport,7 km
+Jaipur,New Jaipur Caves,Temple,Oct–Feb,5.0,18310,4000,Popular temple destination in Jaipur,Jaipur Airport,6 km
+Moradabad,Hidden Moradabad Garden,Historical,Nov–Feb,4.6,57016,3500,Popular historical destination in Moradabad,Moradabad Airport,34 km
+Visakhapatnam,Golden Visakhapatnam Ghat,Beach,Oct–Feb,4.1,5972,3500,Popular beach destination in Visakhapatnam,Visakhapatnam Airport,32 km
+Kota,Golden Kota Valley,Beach,Jun–Sep,4.1,97377,2000,Popular beach destination in Kota,Kota Airport,22 km
+Surat,Blue Surat Lake,Mountain,Jun–Sep,4.4,61353,2500,Popular mountain destination in Surat,Surat Airport,18 km
+Raipur,Sacred Raipur Lake,Hill Station,Oct–Feb,5.0,69009,4000,Popular hill station destination in Raipur,Raipur Airport,33 km
+Srinagar,New Srinagar Park,Nature,Jun–Sep,4.4,27722,2000,Popular nature destination in Srinagar,Srinagar Airport,13 km
+Visakhapatnam,New Visakhapatnam Temple,Historical,Oct–Mar,4.3,37694,4000,Popular historical destination in Visakhapatnam,Visakhapatnam Airport,23 km
+Kanpur,Blue Kanpur Point,Lake,Year-round,4.6,20778,4500,Popular lake destination in Kanpur,Kanpur Airport,17 km
+Surat,Ancient Surat Point,Monument,Sep–Feb,4.3,78742,4000,Popular monument destination in Surat,Surat Airport,41 km
+Jabalpur,Green Jabalpur Park,Religious,Year-round,4.1,63587,5000,Popular religious destination in Jabalpur,Jabalpur Airport,27 km
+Moradabad,Hidden Moradabad Museum,Beach,Sep–Feb,4.7,92820,2000,Popular beach destination in Moradabad,Moradabad Airport,12 km
+Bhopal,New Bhopal Temple,Nature,Nov–Feb,4.1,58191,2000,Popular nature destination in Bhopal,Bhopal Airport,47 km
+Bareilly,Blue Bareilly Lake,Beach,Year-round,4.6,91510,2000,Popular beach destination in Bareilly,Bareilly Airport,33 km
+Rajkot,Hidden Rajkot Valley,Lake,Jun–Sep,4.2,74755,4000,Popular lake destination in Rajkot,Rajkot Airport,26 km
+Howrah,Blue Howrah Point,Museum,Year-round,4.4,70705,5000,Popular museum destination in Howrah,Howrah Airport,11 km
+Allahabad,Royal Allahabad Garden,Beach,Nov–Feb,4.3,52705,4000,Popular beach destination in Allahabad,Allahabad Airport,43 km
+Bhubaneswar,Old Bhubaneswar Falls,Lake,Nov–Feb,4.5,53930,2500,Popular lake destination in Bhubaneswar,Bhubaneswar Airport,42 km
+Madurai,Old Madurai Park,Lake,Oct–Feb,4.8,12685,5000,Popular lake destination in Madurai,Madurai Airport,47 km
+Agra,Green Agra Lake,Lake,Oct–Mar,4.3,30624,2500,Popular lake destination in Agra,Agra Airport,19 km
+Allahabad,Golden Allahabad Garden,Museum,Oct–Feb,4.8,59201,2500,Popular museum destination in Allahabad,Allahabad Airport,31 km
+Ahmedabad,New Ahmedabad Caves,Museum,Year-round,4.3,37819,3000,Popular museum destination in Ahmedabad,Ahmedabad Airport,20 km
+Jalandhar,Ancient Jalandhar Ghat,Wildlife Sanctuary,Year-round,4.3,88825,4000,Popular wildlife sanctuary destination in Jalandhar,Jalandhar Airport,38 km
+Mysore,New Mysore Lake,Nature,Jun–Sep,4.6,75481,4500,Popular nature destination in Mysore,Mysore Airport,42 km
+Aurangabad,Green Aurangabad Point,Religious,Jun–Sep,5.0,77178,5000,Popular religious destination in Aurangabad,Aurangabad Airport,28 km
+Faridabad,Royal Faridabad Falls,Nature,Oct–Mar,4.8,44116,2500,Popular nature destination in Faridabad,Faridabad Airport,42 km
+Meerut,Ancient Meerut Palace,Museum,Oct–Mar,4.5,56042,2000,Popular museum destination in Meerut,Meerut Airport,8 km
+Ahmedabad,Blue Ahmedabad Ghat,Mountain,Sep–Feb,4.0,22667,2500,Popular mountain destination in Ahmedabad,Ahmedabad Airport,23 km
+Ghaziabad,Hidden Ghaziabad Caves,Nature,Sep–Feb,5.0,75785,3500,Popular nature destination in Ghaziabad,Ghaziabad Airport,22 km
+Hubli-Dharwad,Blue Hubli-Dharwad Museum,Lake,Oct–Mar,4.2,75213,5000,Popular lake destination in Hubli-Dharwad,Hubli-Dharwad Airport,49 km
+Nashik,Golden Nashik Temple,Nature,Oct–Mar,4.3,5661,4500,Popular nature destination in Nashik,Nashik Airport,33 km
+Thane,Golden Thane Palace,Historical,Sep–Feb,4.4,25441,3500,Popular historical destination in Thane,Thane Airport,41 km
+Vijayawada,Golden Vijayawada Palace,Wildlife Sanctuary,Oct–Mar,4.5,15022,4500,Popular wildlife sanctuary destination in Vijayawada,Vijayawada Airport,45 km
+Vijayawada,Old Vijayawada Ghat,Museum,Jun–Sep,4.9,91433,5000,Popular museum destination in Vijayawada,Vijayawada Airport,33 km
+Aligarh,Royal Aligarh Park,Wildlife Sanctuary,Sep–Feb,4.5,15141,3500,Popular wildlife sanctuary destination in Aligarh,Aligarh Airport,38 km
+Aurangabad,Ancient Aurangabad Valley,Nature,Nov–Feb,4.5,85826,2000,Popular nature destination in Aurangabad,Aurangabad Airport,47 km
+Warangal,Royal Warangal Ghat,Mountain,Year-round,4.2,19051,2500,Popular mountain destination in Warangal,Warangal Airport,22 km
+Kota,Sacred Kota Museum,Museum,Sep–Feb,4.8,87190,4500,Popular museum destination in Kota,Kota Airport,44 km
+Delhi,Green Delhi Caves,Nature,Sep–Feb,4.7,15037,5000,Popular nature destination in Delhi,Delhi Airport,36 km
+Tiruppur,Sacred Tiruppur Fort,Wildlife Sanctuary,Jun–Sep,4.5,7158,3500,Popular wildlife sanctuary destination in Tiruppur,Tiruppur Airport,49 km
+Salem,Ancient Salem Park,Monument,Sep–Feb,4.0,87798,2000,Popular monument destination in Salem,Salem Airport,35 km
+Vijayawada,Sacred Vijayawada Ghat,Lake,Nov–Feb,4.0,23661,4500,Popular lake destination in Vijayawada,Vijayawada Airport,7 km
+Howrah,Sacred Howrah Fort,Wildlife Sanctuary,Oct–Mar,4.7,98932,2500,Popular wildlife sanctuary destination in Howrah,Howrah Airport,27 km
+Pimpri-Chinchwad,New Pimpri-Chinchwad Valley,Historical,Year-round,4.9,16248,3000,Popular historical destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,8 km
+Ahmedabad,New Ahmedabad Palace,Lake,Jun–Sep,4.5,83777,4000,Popular lake destination in Ahmedabad,Ahmedabad Airport,40 km
+Indore,Green Indore Point,Religious,Sep–Feb,4.3,84840,2500,Popular religious destination in Indore,Indore Airport,12 km
+Bhopal,Blue Bhopal Fort,Beach,Sep–Feb,4.1,94555,3500,Popular beach destination in Bhopal,Bhopal Airport,7 km
+Ghaziabad,Royal Ghaziabad Falls,Beach,Year-round,4.1,91344,2000,Popular beach destination in Ghaziabad,Ghaziabad Airport,38 km
+Pune,New Pune Palace,Nature,Oct–Mar,5.0,5604,3500,Popular nature destination in Pune,Pune Airport,12 km
+Visakhapatnam,Sacred Visakhapatnam Park,Nature,Oct–Mar,4.4,26046,3000,Popular nature destination in Visakhapatnam,Visakhapatnam Airport,8 km
+Allahabad,Golden Allahabad Caves,Lake,Nov–Feb,4.8,28078,4500,Popular lake destination in Allahabad,Allahabad Airport,35 km
+Pimpri-Chinchwad,Sacred Pimpri-Chinchwad Museum,Nature,Oct–Mar,4.3,97381,3500,Popular nature destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,25 km
+Ranchi,New Ranchi Garden,Historical,Nov–Feb,4.2,22320,3000,Popular historical destination in Ranchi,Ranchi Airport,14 km
+Hyderabad,Golden Hyderabad Caves,Mountain,Oct–Mar,4.9,39142,2500,Popular mountain destination in Hyderabad,Hyderabad Airport,31 km
+Howrah,Royal Howrah Fort,Museum,Jun–Sep,4.3,78485,4500,Popular museum destination in Howrah,Howrah Airport,5 km
+Ahmedabad,Green Ahmedabad Museum,Lake,Oct–Feb,4.6,48913,3500,Popular lake destination in Ahmedabad,Ahmedabad Airport,19 km
+Indore,Green Indore Ghat,Mountain,Year-round,4.1,25078,2500,Popular mountain destination in Indore,Indore Airport,35 km
+Hubli-Dharwad,Hidden Hubli-Dharwad Temple,Museum,Oct–Feb,4.7,56526,4000,Popular museum destination in Hubli-Dharwad,Hubli-Dharwad Airport,24 km
+Bhopal,Sacred Bhopal Fort,Nature,Oct–Mar,4.7,85262,2500,Popular nature destination in Bhopal,Bhopal Airport,48 km
+Kalyan-Dombivli,Hidden Kalyan-Dombivli Park,Historical,Oct–Mar,4.2,14273,3500,Popular historical destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,7 km
+Vasai-Virar,Blue Vasai-Virar Lake,Lake,Oct–Feb,4.8,98388,2500,Popular lake destination in Vasai-Virar,Vasai-Virar Airport,43 km
+Bangalore,Old Bangalore Point,Monument,Oct–Mar,4.6,26971,4500,Popular monument destination in Bangalore,Bangalore Airport,21 km
+Mumbai,Blue Mumbai Point,Historical,Oct–Feb,5.0,61860,3500,Popular historical destination in Mumbai,Mumbai Airport,20 km
+Jodhpur,Blue Jodhpur Palace,Historical,Year-round,4.9,74670,4000,Popular historical destination in Jodhpur,Jodhpur Airport,5 km
+Tiruppur,New Tiruppur Falls,Beach,Oct–Feb,5.0,28739,5000,Popular beach destination in Tiruppur,Tiruppur Airport,34 km
+Moradabad,Blue Moradabad Palace,Temple,Sep–Feb,4.4,20518,3500,Popular temple destination in Moradabad,Moradabad Airport,44 km
+Pune,Old Pune Temple,Hill Station,Sep–Feb,4.7,59115,2000,Popular hill station destination in Pune,Pune Airport,16 km
+Salem,Ancient Salem Point,Religious,Oct–Feb,4.9,81528,3500,Popular religious destination in Salem,Salem Airport,5 km
+Dhanbad,Royal Dhanbad Ghat,Religious,Sep–Feb,5.0,53134,2000,Popular religious destination in Dhanbad,Dhanbad Airport,36 km
+Indore,New Indore Palace,Wildlife Sanctuary,Nov–Feb,4.2,18375,2000,Popular wildlife sanctuary destination in Indore,Indore Airport,41 km
+Chandigarh,Sacred Chandigarh Palace,Museum,Jun–Sep,4.8,68262,5000,Popular museum destination in Chandigarh,Chandigarh Airport,39 km
+Vijayawada,Golden Vijayawada Park,Historical,Nov–Feb,4.1,79744,4500,Popular historical destination in Vijayawada,Vijayawada Airport,6 km
+Gurgaon,New Gurgaon Valley,Museum,Sep–Feb,5.0,55651,4000,Popular museum destination in Gurgaon,Gurgaon Airport,33 km
+Guwahati,Royal Guwahati Lake,Monument,Oct–Mar,4.1,81469,3500,Popular monument destination in Guwahati,Guwahati Airport,6 km
+Pimpri-Chinchwad,Royal Pimpri-Chinchwad Ghat,Beach,Nov–Feb,4.4,88819,4500,Popular beach destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,50 km
+Bhopal,Green Bhopal Garden,Mountain,Nov–Feb,4.9,89628,4500,Popular mountain destination in Bhopal,Bhopal Airport,40 km
+Navi Mumbai,Old Navi Mumbai Point,Lake,Oct–Mar,4.5,35829,2500,Popular lake destination in Navi Mumbai,Navi Mumbai Airport,39 km
+Kalyan-Dombivli,Green Kalyan-Dombivli Point,Nature,Jun–Sep,4.7,94992,2500,Popular nature destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,8 km
+Nagpur,Hidden Nagpur Palace,Museum,Jun–Sep,5.0,94099,3000,Popular museum destination in Nagpur,Nagpur Airport,7 km
+Raipur,Old Raipur Garden,Temple,Oct–Mar,4.9,40367,4000,Popular temple destination in Raipur,Raipur Airport,23 km
+Bareilly,Hidden Bareilly Park,Hill Station,Oct–Feb,4.2,18828,2000,Popular hill station destination in Bareilly,Bareilly Airport,5 km
+Srinagar,Green Srinagar Falls,Monument,Oct–Mar,5.0,37339,3500,Popular monument destination in Srinagar,Srinagar Airport,25 km
+Bhopal,New Bhopal Falls,Beach,Sep–Feb,4.6,81368,3500,Popular beach destination in Bhopal,Bhopal Airport,16 km
+Kota,New Kota Garden,Museum,Oct–Feb,4.6,15567,4500,Popular museum destination in Kota,Kota Airport,28 km
+Nashik,Ancient Nashik Caves,Nature,Year-round,4.8,18500,3000,Popular nature destination in Nashik,Nashik Airport,8 km
+Indore,Sacred Indore Caves,Mountain,Year-round,4.8,46609,3000,Popular mountain destination in Indore,Indore Airport,16 km
+Surat,Hidden Surat Garden,Religious,Year-round,4.3,60234,3500,Popular religious destination in Surat,Surat Airport,14 km
+Jabalpur,Hidden Jabalpur Lake,Lake,Oct–Mar,4.9,39894,3000,Popular lake destination in Jabalpur,Jabalpur Airport,43 km
+Howrah,Blue Howrah Caves,Museum,Sep–Feb,4.1,79436,4000,Popular museum destination in Howrah,Howrah Airport,16 km
+Pimpri-Chinchwad,Ancient Pimpri-Chinchwad Garden,Museum,Year-round,4.8,19691,2000,Popular museum destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,37 km
+Navi Mumbai,Green Navi Mumbai Garden,Nature,Sep–Feb,4.1,19466,3500,Popular nature destination in Navi Mumbai,Navi Mumbai Airport,9 km
+Warangal,Golden Warangal Park,Temple,Nov–Feb,4.5,80022,3500,Popular temple destination in Warangal,Warangal Airport,18 km
+Meerut,Old Meerut Caves,Mountain,Year-round,4.6,26700,4500,Popular mountain destination in Meerut,Meerut Airport,35 km
+Thane,Royal Thane Falls,Religious,Jun–Sep,4.8,42085,3500,Popular religious destination in Thane,Thane Airport,25 km
+Kota,Blue Kota Point,Temple,Nov–Feb,4.5,78864,3500,Popular temple destination in Kota,Kota Airport,19 km
+Warangal,Green Warangal Garden,Lake,Year-round,4.4,32883,5000,Popular lake destination in Warangal,Warangal Airport,45 km
+Agra,Blue Agra Fort,Mountain,Oct–Feb,4.4,56331,5000,Popular mountain destination in Agra,Agra Airport,42 km
+Delhi,Ancient Delhi Point,Monument,Sep–Feb,5.0,45549,3500,Popular monument destination in Delhi,Delhi Airport,27 km
+Raipur,Golden Raipur Lake,Mountain,Jun–Sep,4.1,75985,4500,Popular mountain destination in Raipur,Raipur Airport,40 km
+Jaipur,Golden Jaipur Garden,Wildlife Sanctuary,Oct–Feb,4.4,81764,4000,Popular wildlife sanctuary destination in Jaipur,Jaipur Airport,19 km
+Faridabad,Blue Faridabad Lake,Historical,Oct–Mar,4.7,34115,2500,Popular historical destination in Faridabad,Faridabad Airport,29 km
+Dhanbad,Golden Dhanbad Park,Wildlife Sanctuary,Nov–Feb,4.3,52932,4000,Popular wildlife sanctuary destination in Dhanbad,Dhanbad Airport,20 km
+Mumbai,New Mumbai Falls,Wildlife Sanctuary,Oct–Mar,4.4,56423,4000,Popular wildlife sanctuary destination in Mumbai,Mumbai Airport,49 km
+Solapur,Ancient Solapur Palace,Hill Station,Oct–Mar,4.8,44906,2000,Popular hill station destination in Solapur,Solapur Airport,39 km
+Jaipur,New Jaipur Lake,Hill Station,Oct–Mar,4.8,27110,2500,Popular hill station destination in Jaipur,Jaipur Airport,8 km
+Visakhapatnam,Hidden Visakhapatnam Garden,Museum,Oct–Feb,4.4,17708,2500,Popular museum destination in Visakhapatnam,Visakhapatnam Airport,33 km
+Dhanbad,New Dhanbad Park,Beach,Sep–Feb,4.3,55394,2000,Popular beach destination in Dhanbad,Dhanbad Airport,37 km
+Nashik,New Nashik Palace,Beach,Oct–Mar,4.9,62371,4500,Popular beach destination in Nashik,Nashik Airport,45 km
+Aurangabad,Hidden Aurangabad Lake,Hill Station,Year-round,4.3,99411,3000,Popular hill station destination in Aurangabad,Aurangabad Airport,15 km
+Raipur,Sacred Raipur Caves,Historical,Jun–Sep,4.7,89547,4500,Popular historical destination in Raipur,Raipur Airport,33 km
+Kolkata,Green Kolkata Temple,Wildlife Sanctuary,Nov–Feb,4.5,49465,3500,Popular wildlife sanctuary destination in Kolkata,Kolkata Airport,24 km
+Kanpur,Old Kanpur Lake,Mountain,Jun–Sep,4.1,62587,3500,Popular mountain destination in Kanpur,Kanpur Airport,46 km
+Nagpur,Ancient Nagpur Palace,Historical,Oct–Mar,4.6,36854,2000,Popular historical destination in Nagpur,Nagpur Airport,17 km
+Nagpur,Sacred Nagpur Point,Wildlife Sanctuary,Nov–Feb,4.0,49280,3500,Popular wildlife sanctuary destination in Nagpur,Nagpur Airport,32 km
+Mysore,Hidden Mysore Temple,Monument,Jun–Sep,4.6,40021,2500,Popular monument destination in Mysore,Mysore Airport,14 km
+Raipur,Blue Raipur Fort,Monument,Nov–Feb,4.0,97815,4000,Popular monument destination in Raipur,Raipur Airport,29 km
+Solapur,Ancient Solapur Park,Wildlife Sanctuary,Year-round,4.5,7762,3000,Popular wildlife sanctuary destination in Solapur,Solapur Airport,11 km
+Meerut,Royal Meerut Falls,Temple,Oct–Mar,4.9,77985,3000,Popular temple destination in Meerut,Meerut Airport,7 km
+Indore,Blue Indore Falls,Temple,Year-round,4.8,36036,4000,Popular temple destination in Indore,Indore Airport,39 km
+Tiruchirappalli,New Tiruchirappalli Museum,Hill Station,Nov–Feb,4.5,54188,4000,Popular hill station destination in Tiruchirappalli,Tiruchirappalli Airport,18 km
+Allahabad,New Allahabad Palace,Lake,Nov–Feb,5.0,37174,2500,Popular lake destination in Allahabad,Allahabad Airport,14 km
+Thane,Royal Thane Caves,Religious,Jun–Sep,4.5,46343,3000,Popular religious destination in Thane,Thane Airport,42 km
+Allahabad,Old Allahabad Valley,Mountain,Oct–Feb,4.8,10096,3500,Popular mountain destination in Allahabad,Allahabad Airport,13 km
+Ahmedabad,Royal Ahmedabad Valley,Lake,Oct–Feb,4.5,86099,4000,Popular lake destination in Ahmedabad,Ahmedabad Airport,45 km
+Kalyan-Dombivli,Ancient Kalyan-Dombivli Ghat,Mountain,Year-round,4.3,81661,3000,Popular mountain destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,7 km
+Raipur,Ancient Raipur Palace,Beach,Nov–Feb,4.8,37946,3500,Popular beach destination in Raipur,Raipur Airport,34 km
+Ghaziabad,Ancient Ghaziabad Ghat,Museum,Oct–Feb,4.7,54732,2000,Popular museum destination in Ghaziabad,Ghaziabad Airport,34 km
+Thane,Old Thane Museum,Beach,Jun–Sep,4.2,27850,4500,Popular beach destination in Thane,Thane Airport,38 km
+Agra,Ancient Agra Palace,Beach,Year-round,4.1,37388,5000,Popular beach destination in Agra,Agra Airport,8 km
+Navi Mumbai,Blue Navi Mumbai Lake,Nature,Oct–Feb,4.9,91688,4000,Popular nature destination in Navi Mumbai,Navi Mumbai Airport,49 km
+Aurangabad,Old Aurangabad Falls,Wildlife Sanctuary,Jun–Sep,4.2,65907,4500,Popular wildlife sanctuary destination in Aurangabad,Aurangabad Airport,31 km
+Kalyan-Dombivli,Royal Kalyan-Dombivli Museum,Hill Station,Nov–Feb,4.4,46392,3500,Popular hill station destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,20 km
+Mysore,Hidden Mysore Ghat,Lake,Sep–Feb,4.2,14606,5000,Popular lake destination in Mysore,Mysore Airport,29 km
+Kalyan-Dombivli,Golden Kalyan-Dombivli Caves,Lake,Jun–Sep,4.2,71820,4500,Popular lake destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,9 km
+Varanasi,Hidden Varanasi Lake,Lake,Oct–Mar,4.2,13144,4000,Popular lake destination in Varanasi,Varanasi Airport,25 km
+Kolkata,Sacred Kolkata Park,Nature,Jun–Sep,4.7,78216,2000,Popular nature destination in Kolkata,Kolkata Airport,21 km
+Tiruchirappalli,Royal Tiruchirappalli Point,Historical,Oct–Mar,4.0,9299,5000,Popular historical destination in Tiruchirappalli,Tiruchirappalli Airport,15 km
+Bareilly,Golden Bareilly Falls,Religious,Jun–Sep,4.5,80804,3500,Popular religious destination in Bareilly,Bareilly Airport,33 km
+Gwalior,Golden Gwalior Museum,Historical,Oct–Mar,4.2,90786,3500,Popular historical destination in Gwalior,Gwalior Airport,25 km
+Kalyan-Dombivli,Green Kalyan-Dombivli Fort,Beach,Sep–Feb,4.3,92597,4000,Popular beach destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,27 km
+Jodhpur,Golden Jodhpur Fort,Beach,Year-round,4.1,64892,4000,Popular beach destination in Jodhpur,Jodhpur Airport,21 km
+Thane,New Thane Park,Historical,Oct–Mar,4.5,45315,2500,Popular historical destination in Thane,Thane Airport,40 km
+Navi Mumbai,Blue Navi Mumbai Falls,Mountain,Sep–Feb,4.7,7408,2000,Popular mountain destination in Navi Mumbai,Navi Mumbai Airport,44 km
+Ghaziabad,Green Ghaziabad Temple,Religious,Jun–Sep,5.0,61294,4000,Popular religious destination in Ghaziabad,Ghaziabad Airport,25 km
+Allahabad,Sacred Allahabad Falls,Monument,Year-round,5.0,96688,3000,Popular monument destination in Allahabad,Allahabad Airport,16 km
+Jodhpur,Green Jodhpur Point,Lake,Nov–Feb,4.6,47697,2500,Popular lake destination in Jodhpur,Jodhpur Airport,12 km
+Hyderabad,New Hyderabad Falls,Mountain,Year-round,4.2,71072,4000,Popular mountain destination in Hyderabad,Hyderabad Airport,21 km
+Jaipur,Old Jaipur Garden,Historical,Jun–Sep,5.0,20664,5000,Popular historical destination in Jaipur,Jaipur Airport,21 km
+Gwalior,Ancient Gwalior Temple,Lake,Year-round,4.6,31719,4000,Popular lake destination in Gwalior,Gwalior Airport,47 km
+Pune,Green Pune Falls,Historical,Nov–Feb,4.9,32613,2500,Popular historical destination in Pune,Pune Airport,7 km
+Ghaziabad,Royal Ghaziabad Temple,Wildlife Sanctuary,Jun–Sep,4.1,52690,4500,Popular wildlife sanctuary destination in Ghaziabad,Ghaziabad Airport,41 km
+Nashik,Green Nashik Museum,Nature,Year-round,4.9,48437,4500,Popular nature destination in Nashik,Nashik Airport,45 km
+Moradabad,Blue Moradabad Point,Wildlife Sanctuary,Sep–Feb,4.3,35480,4500,Popular wildlife sanctuary destination in Moradabad,Moradabad Airport,18 km
+Tiruppur,New Tiruppur Point,Beach,Jun–Sep,4.5,50388,3000,Popular beach destination in Tiruppur,Tiruppur Airport,44 km
+Ghaziabad,Blue Ghaziabad Palace,Nature,Jun–Sep,4.7,95472,4000,Popular nature destination in Ghaziabad,Ghaziabad Airport,18 km
+Thane,Royal Thane Palace,Religious,Oct–Mar,4.5,45922,3000,Popular religious destination in Thane,Thane Airport,25 km
+Rajkot,Green Rajkot Fort,Temple,Oct–Mar,5.0,48520,3000,Popular temple destination in Rajkot,Rajkot Airport,15 km
+Faridabad,Royal Faridabad Lake,Lake,Oct–Feb,4.2,72384,3000,Popular lake destination in Faridabad,Faridabad Airport,43 km
+Solapur,Sacred Solapur Ghat,Religious,Oct–Mar,4.3,92527,4500,Popular religious destination in Solapur,Solapur Airport,34 km
+Kolkata,Blue Kolkata Fort,Temple,Year-round,4.0,41479,3000,Popular temple destination in Kolkata,Kolkata Airport,31 km
+Indore,Green Indore Temple,Lake,Sep–Feb,4.1,18965,5000,Popular lake destination in Indore,Indore Airport,9 km
+Kota,Ancient Kota Fort,Lake,Oct–Mar,4.0,34653,3500,Popular lake destination in Kota,Kota Airport,43 km
+Indore,Sacred Indore Park,Historical,Oct–Mar,4.4,91836,3500,Popular historical destination in Indore,Indore Airport,15 km
+Agra,Green Agra Park,Wildlife Sanctuary,Jun–Sep,4.1,43579,2000,Popular wildlife sanctuary destination in Agra,Agra Airport,45 km
+Kota,Sacred Kota Lake,Beach,Nov–Feb,4.7,36183,2000,Popular beach destination in Kota,Kota Airport,48 km
+Bhopal,Hidden Bhopal Park,Hill Station,Oct–Mar,4.3,87410,4500,Popular hill station destination in Bhopal,Bhopal Airport,30 km
+Jaipur,Ancient Jaipur Caves,Temple,Oct–Mar,4.1,85843,3000,Popular temple destination in Jaipur,Jaipur Airport,27 km
+Visakhapatnam,Green Visakhapatnam Point,Religious,Sep–Feb,5.0,10712,2000,Popular religious destination in Visakhapatnam,Visakhapatnam Airport,8 km
+Patna,Old Patna Park,Lake,Nov–Feb,4.9,54007,4500,Popular lake destination in Patna,Patna Airport,49 km
+Hyderabad,Royal Hyderabad Fort,Religious,Jun–Sep,4.5,86789,4000,Popular religious destination in Hyderabad,Hyderabad Airport,13 km
+Faridabad,New Faridabad Palace,Nature,Jun–Sep,4.2,40923,3000,Popular nature destination in Faridabad,Faridabad Airport,30 km
+Chandigarh,Royal Chandigarh Museum,Temple,Jun–Sep,4.4,48860,3500,Popular temple destination in Chandigarh,Chandigarh Airport,29 km
+Bhopal,Green Bhopal Valley,Lake,Oct–Mar,4.5,18253,5000,Popular lake destination in Bhopal,Bhopal Airport,10 km
+Gwalior,Royal Gwalior Garden,Religious,Sep–Feb,4.3,80046,3500,Popular religious destination in Gwalior,Gwalior Airport,50 km
+Vasai-Virar,Green Vasai-Virar Caves,Historical,Oct–Feb,4.3,74849,5000,Popular historical destination in Vasai-Virar,Vasai-Virar Airport,6 km
+Allahabad,Sacred Allahabad Park,Monument,Jun–Sep,4.4,40291,3000,Popular monument destination in Allahabad,Allahabad Airport,28 km
+Guwahati,Blue Guwahati Palace,Religious,Sep–Feb,4.4,39026,3000,Popular religious destination in Guwahati,Guwahati Airport,35 km
+Ludhiana,Golden Ludhiana Palace,Museum,Oct–Feb,4.3,92728,5000,Popular museum destination in Ludhiana,Ludhiana Airport,9 km
+Vijayawada,Royal Vijayawada Palace,Temple,Nov–Feb,4.6,72250,2500,Popular temple destination in Vijayawada,Vijayawada Airport,44 km
+Jaipur,Blue Jaipur Valley,Beach,Sep–Feb,4.2,29910,4500,Popular beach destination in Jaipur,Jaipur Airport,22 km
+Kota,Blue Kota Fort,Religious,Nov–Feb,4.2,96963,3000,Popular religious destination in Kota,Kota Airport,49 km
+Nashik,New Nashik Ghat,Nature,Sep–Feb,4.8,39863,5000,Popular nature destination in Nashik,Nashik Airport,12 km
+Visakhapatnam,Old Visakhapatnam Garden,Historical,Sep–Feb,4.3,83058,3000,Popular historical destination in Visakhapatnam,Visakhapatnam Airport,40 km
+Kanpur,New Kanpur Palace,Temple,Year-round,5.0,19034,3500,Popular temple destination in Kanpur,Kanpur Airport,46 km
+Amritsar,Green Amritsar Museum,Temple,Jun–Sep,4.0,84424,2500,Popular temple destination in Amritsar,Amritsar Airport,25 km
+Visakhapatnam,Ancient Visakhapatnam Temple,Museum,Oct–Feb,4.2,34492,3500,Popular museum destination in Visakhapatnam,Visakhapatnam Airport,24 km
+Patna,Sacred Patna Caves,Historical,Year-round,4.7,46710,2000,Popular historical destination in Patna,Patna Airport,41 km
+Guwahati,Green Guwahati Fort,Wildlife Sanctuary,Oct–Mar,4.9,19343,3500,Popular wildlife sanctuary destination in Guwahati,Guwahati Airport,18 km
+Jabalpur,Royal Jabalpur Park,Monument,Year-round,4.3,22564,5000,Popular monument destination in Jabalpur,Jabalpur Airport,22 km
+Navi Mumbai,Royal Navi Mumbai Caves,Monument,Sep–Feb,4.3,41227,3000,Popular monument destination in Navi Mumbai,Navi Mumbai Airport,36 km
+Nashik,Ancient Nashik Falls,Religious,Year-round,4.3,80546,4000,Popular religious destination in Nashik,Nashik Airport,28 km
+Hubli-Dharwad,Ancient Hubli-Dharwad Ghat,Wildlife Sanctuary,Oct–Mar,4.4,73610,3000,Popular wildlife sanctuary destination in Hubli-Dharwad,Hubli-Dharwad Airport,23 km
+Kolkata,Green Kolkata Valley,Nature,Jun–Sep,4.1,7755,3500,Popular nature destination in Kolkata,Kolkata Airport,11 km
+Jaipur,Blue Jaipur Falls,Monument,Jun–Sep,4.8,75734,2500,Popular monument destination in Jaipur,Jaipur Airport,25 km
+Ahmedabad,Sacred Ahmedabad Falls,Temple,Oct–Feb,4.5,11970,3000,Popular temple destination in Ahmedabad,Ahmedabad Airport,11 km
+Bhopal,Ancient Bhopal Caves,Historical,Nov–Feb,4.8,94312,3000,Popular historical destination in Bhopal,Bhopal Airport,45 km
+Dhanbad,Green Dhanbad Caves,Historical,Jun–Sep,4.8,78511,3000,Popular historical destination in Dhanbad,Dhanbad Airport,12 km
+Vasai-Virar,Blue Vasai-Virar Ghat,Lake,Sep–Feb,4.5,93646,4500,Popular lake destination in Vasai-Virar,Vasai-Virar Airport,31 km
+Tiruchirappalli,Hidden Tiruchirappalli Falls,Religious,Oct–Mar,4.3,47912,2000,Popular religious destination in Tiruchirappalli,Tiruchirappalli Airport,17 km
+Gwalior,Hidden Gwalior Valley,Temple,Oct–Feb,4.7,70701,4000,Popular temple destination in Gwalior,Gwalior Airport,35 km
+Nashik,New Nashik Park,Lake,Oct–Mar,4.7,56431,2500,Popular lake destination in Nashik,Nashik Airport,45 km
+Gwalior,Royal Gwalior Palace,Temple,Oct–Feb,4.1,60016,3500,Popular temple destination in Gwalior,Gwalior Airport,34 km
+Hyderabad,Hidden Hyderabad Lake,Monument,Oct–Feb,4.4,66264,4000,Popular monument destination in Hyderabad,Hyderabad Airport,48 km
+Tiruchirappalli,Sacred Tiruchirappalli Temple,Historical,Jun–Sep,4.2,97590,2000,Popular historical destination in Tiruchirappalli,Tiruchirappalli Airport,19 km
+Raipur,Green Raipur Fort,Hill Station,Jun–Sep,4.8,85862,2500,Popular hill station destination in Raipur,Raipur Airport,8 km
+Dhanbad,Blue Dhanbad Temple,Museum,Nov–Feb,4.8,88879,3500,Popular museum destination in Dhanbad,Dhanbad Airport,41 km
+Moradabad,Hidden Moradabad Falls,Beach,Jun–Sep,4.1,50449,2500,Popular beach destination in Moradabad,Moradabad Airport,49 km
+Aurangabad,Old Aurangabad Museum,Lake,Oct–Feb,4.7,49306,3000,Popular lake destination in Aurangabad,Aurangabad Airport,32 km
+Warangal,Sacred Warangal Point,Historical,Oct–Feb,4.4,72242,3500,Popular historical destination in Warangal,Warangal Airport,35 km
+Dhanbad,Ancient Dhanbad Palace,Lake,Oct–Feb,4.5,63014,4000,Popular lake destination in Dhanbad,Dhanbad Airport,17 km
+Chandigarh,New Chandigarh Point,Museum,Jun–Sep,4.3,8349,3500,Popular museum destination in Chandigarh,Chandigarh Airport,49 km
+Pimpri-Chinchwad,Hidden Pimpri-Chinchwad Museum,Lake,Oct–Feb,5.0,48905,3500,Popular lake destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,23 km
+Pimpri-Chinchwad,Royal Pimpri-Chinchwad Point,Temple,Sep–Feb,4.5,79867,2500,Popular temple destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,25 km
+Jalandhar,Old Jalandhar Lake,Lake,Jun–Sep,4.7,63506,5000,Popular lake destination in Jalandhar,Jalandhar Airport,19 km
+Meerut,Hidden Meerut Valley,Historical,Nov–Feb,4.8,81473,4000,Popular historical destination in Meerut,Meerut Airport,9 km
+Jaipur,Royal Jaipur Lake,Religious,Oct–Mar,4.5,50393,3500,Popular religious destination in Jaipur,Jaipur Airport,42 km
+Gwalior,Blue Gwalior Valley,Monument,Jun–Sep,4.1,16192,2000,Popular monument destination in Gwalior,Gwalior Airport,43 km
+Ahmedabad,Golden Ahmedabad Lake,Temple,Jun–Sep,4.5,72005,3000,Popular temple destination in Ahmedabad,Ahmedabad Airport,34 km
+Faridabad,Old Faridabad Palace,Beach,Oct–Feb,4.7,26617,5000,Popular beach destination in Faridabad,Faridabad Airport,44 km
+Moradabad,New Moradabad Lake,Lake,Nov–Feb,4.6,58245,3000,Popular lake destination in Moradabad,Moradabad Airport,15 km
+Bhubaneswar,Ancient Bhubaneswar Falls,Beach,Sep–Feb,4.6,90619,4000,Popular beach destination in Bhubaneswar,Bhubaneswar Airport,13 km
+Pune,Hidden Pune Point,Wildlife Sanctuary,Jun–Sep,4.3,63120,4000,Popular wildlife sanctuary destination in Pune,Pune Airport,33 km
+Pune,Ancient Pune Fort,Lake,Jun–Sep,4.2,97576,4500,Popular lake destination in Pune,Pune Airport,9 km
+Tiruchirappalli,Golden Tiruchirappalli Temple,Monument,Jun–Sep,4.3,95130,3000,Popular monument destination in Tiruchirappalli,Tiruchirappalli Airport,35 km
+Jodhpur,Blue Jodhpur Point,Religious,Year-round,4.8,82519,3500,Popular religious destination in Jodhpur,Jodhpur Airport,43 km
+Chennai,Golden Chennai Museum,Religious,Sep–Feb,4.8,19036,5000,Popular religious destination in Chennai,Chennai Airport,29 km
+Jabalpur,Royal Jabalpur Garden,Mountain,Sep–Feb,4.8,78909,3500,Popular mountain destination in Jabalpur,Jabalpur Airport,5 km
+Mysore,Sacred Mysore Caves,Historical,Jun–Sep,4.3,98717,5000,Popular historical destination in Mysore,Mysore Airport,8 km
+Thane,Royal Thane Garden,Beach,Oct–Feb,4.4,62116,2500,Popular beach destination in Thane,Thane Airport,38 km
+Pune,Blue Pune Palace,Hill Station,Sep–Feb,4.3,21803,5000,Popular hill station destination in Pune,Pune Airport,13 km
+Surat,Hidden Surat Park,Historical,Oct–Mar,4.4,89569,4500,Popular historical destination in Surat,Surat Airport,26 km
+Hyderabad,Blue Hyderabad Temple,Nature,Oct–Mar,4.9,65321,2000,Popular nature destination in Hyderabad,Hyderabad Airport,22 km
+Visakhapatnam,Blue Visakhapatnam Museum,Wildlife Sanctuary,Nov–Feb,4.2,90322,3500,Popular wildlife sanctuary destination in Visakhapatnam,Visakhapatnam Airport,22 km
+Chennai,Blue Chennai Falls,Nature,Oct–Mar,4.3,48491,3500,Popular nature destination in Chennai,Chennai Airport,43 km
+Pimpri-Chinchwad,New Pimpri-Chinchwad Park,Historical,Nov–Feb,4.3,83649,5000,Popular historical destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,25 km
+Vijayawada,Green Vijayawada Falls,Mountain,Sep–Feb,4.9,28420,2500,Popular mountain destination in Vijayawada,Vijayawada Airport,25 km
+Aurangabad,Golden Aurangabad Point,Museum,Year-round,4.7,17267,2500,Popular museum destination in Aurangabad,Aurangabad Airport,8 km
+Ludhiana,Green Ludhiana Caves,Hill Station,Oct–Mar,4.2,34336,4500,Popular hill station destination in Ludhiana,Ludhiana Airport,31 km
+Jalandhar,Old Jalandhar Point,Museum,Jun–Sep,4.7,15003,4500,Popular museum destination in Jalandhar,Jalandhar Airport,25 km
+Lucknow,Sacred Lucknow Garden,Monument,Year-round,4.5,99730,3000,Popular monument destination in Lucknow,Lucknow Airport,37 km
+Varanasi,New Varanasi Palace,Religious,Oct–Feb,4.2,39489,2500,Popular religious destination in Varanasi,Varanasi Airport,46 km
+Madurai,Golden Madurai Ghat,Mountain,Nov–Feb,4.9,27725,2000,Popular mountain destination in Madurai,Madurai Airport,13 km
+Nashik,Green Nashik Valley,Wildlife Sanctuary,Sep–Feb,4.8,34864,3000,Popular wildlife sanctuary destination in Nashik,Nashik Airport,23 km
+Visakhapatnam,Old Visakhapatnam Museum,Mountain,Year-round,4.1,18582,2500,Popular mountain destination in Visakhapatnam,Visakhapatnam Airport,13 km
+Madurai,Golden Madurai Park,Temple,Jun–Sep,4.7,38752,4500,Popular temple destination in Madurai,Madurai Airport,36 km
+Ludhiana,Green Ludhiana Fort,Temple,Oct–Feb,4.3,98099,2000,Popular temple destination in Ludhiana,Ludhiana Airport,13 km
+Kota,Golden Kota Garden,Museum,Year-round,4.8,30064,2000,Popular museum destination in Kota,Kota Airport,45 km
+Indore,Hidden Indore Museum,Hill Station,Jun–Sep,4.1,15865,5000,Popular hill station destination in Indore,Indore Airport,36 km
+Guwahati,Royal Guwahati Fort,Beach,Sep–Feb,4.2,13314,3000,Popular beach destination in Guwahati,Guwahati Airport,15 km
+Kalyan-Dombivli,Hidden Kalyan-Dombivli Caves,Mountain,Oct–Feb,4.9,48189,3500,Popular mountain destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,40 km
+Nagpur,Old Nagpur Lake,Nature,Year-round,4.1,13141,3500,Popular nature destination in Nagpur,Nagpur Airport,49 km
+Madurai,Golden Madurai Museum,Monument,Nov–Feb,4.4,28937,2500,Popular monument destination in Madurai,Madurai Airport,40 km
+Bhopal,New Bhopal Lake,Monument,Year-round,4.9,72280,5000,Popular monument destination in Bhopal,Bhopal Airport,49 km
+Guwahati,Hidden Guwahati Palace,Nature,Oct–Mar,4.3,69390,3500,Popular nature destination in Guwahati,Guwahati Airport,9 km
+Mumbai,Old Mumbai Museum,Mountain,Year-round,4.4,62662,3500,Popular mountain destination in Mumbai,Mumbai Airport,9 km
+Vijayawada,Blue Vijayawada Caves,Temple,Sep–Feb,4.9,86749,3000,Popular temple destination in Vijayawada,Vijayawada Airport,44 km
+Bareilly,Ancient Bareilly Temple,Religious,Nov–Feb,4.9,21328,3500,Popular religious destination in Bareilly,Bareilly Airport,19 km
+Tiruppur,Old Tiruppur Garden,Lake,Oct–Feb,4.9,14068,4000,Popular lake destination in Tiruppur,Tiruppur Airport,21 km
+Vijayawada,Sacred Vijayawada Museum,Historical,Sep–Feb,4.1,13683,3000,Popular historical destination in Vijayawada,Vijayawada Airport,22 km
+Ghaziabad,Hidden Ghaziabad Point,Religious,Year-round,4.8,81029,3500,Popular religious destination in Ghaziabad,Ghaziabad Airport,50 km
+Ghaziabad,Sacred Ghaziabad Temple,Beach,Jun–Sep,4.9,86855,2500,Popular beach destination in Ghaziabad,Ghaziabad Airport,33 km
+Jalandhar,Golden Jalandhar Falls,Religious,Oct–Feb,4.9,35986,3000,Popular religious destination in Jalandhar,Jalandhar Airport,39 km
+Vadodara,Old Vadodara Garden,Monument,Oct–Mar,4.4,10058,5000,Popular monument destination in Vadodara,Vadodara Airport,11 km
+Hubli-Dharwad,Green Hubli-Dharwad Palace,Wildlife Sanctuary,Oct–Mar,4.8,96177,2500,Popular wildlife sanctuary destination in Hubli-Dharwad,Hubli-Dharwad Airport,20 km
+Rajkot,Royal Rajkot Point,Nature,Jun–Sep,4.1,55222,2500,Popular nature destination in Rajkot,Rajkot Airport,5 km
+Guwahati,New Guwahati Valley,Historical,Jun–Sep,4.1,22245,3000,Popular historical destination in Guwahati,Guwahati Airport,30 km
+Tiruchirappalli,Ancient Tiruchirappalli Garden,Lake,Oct–Feb,4.5,47206,4000,Popular lake destination in Tiruchirappalli,Tiruchirappalli Airport,48 km
+Lucknow,Golden Lucknow Lake,Monument,Oct–Mar,4.3,55921,3500,Popular monument destination in Lucknow,Lucknow Airport,35 km
+Bhubaneswar,Hidden Bhubaneswar Palace,Mountain,Sep–Feb,4.7,68330,4500,Popular mountain destination in Bhubaneswar,Bhubaneswar Airport,22 km
+Tiruppur,Sacred Tiruppur Caves,Historical,Oct–Mar,4.8,78413,2000,Popular historical destination in Tiruppur,Tiruppur Airport,13 km
+Varanasi,Royal Varanasi Museum,Nature,Year-round,4.7,41850,2000,Popular nature destination in Varanasi,Varanasi Airport,50 km
+Salem,Hidden Salem Ghat,Temple,Nov–Feb,4.3,55911,3000,Popular temple destination in Salem,Salem Airport,21 km
+Ludhiana,Old Ludhiana Fort,Nature,Oct–Mar,4.7,61183,2500,Popular nature destination in Ludhiana,Ludhiana Airport,10 km
+Pune,Sacred Pune Lake,Mountain,Sep–Feb,4.5,68969,4500,Popular mountain destination in Pune,Pune Airport,26 km
+Indore,Ancient Indore Park,Historical,Sep–Feb,4.1,31632,4500,Popular historical destination in Indore,Indore Airport,45 km
+Meerut,Green Meerut Point,Temple,Year-round,4.8,29046,3500,Popular temple destination in Meerut,Meerut Airport,34 km
+Jodhpur,Green Jodhpur Fort,Museum,Sep–Feb,4.1,47380,4500,Popular museum destination in Jodhpur,Jodhpur Airport,26 km
+Hubli-Dharwad,Royal Hubli-Dharwad Park,Nature,Year-round,5.0,78015,3000,Popular nature destination in Hubli-Dharwad,Hubli-Dharwad Airport,32 km
+Lucknow,Royal Lucknow Lake,Historical,Oct–Mar,4.2,92588,3000,Popular historical destination in Lucknow,Lucknow Airport,27 km
+Dhanbad,Hidden Dhanbad Falls,Beach,Sep–Feb,4.9,48588,4000,Popular beach destination in Dhanbad,Dhanbad Airport,7 km
+Salem,Green Salem Valley,Religious,Oct–Mar,4.6,96089,4500,Popular religious destination in Salem,Salem Airport,50 km
+Jodhpur,Royal Jodhpur Park,Museum,Oct–Feb,4.7,89567,4500,Popular museum destination in Jodhpur,Jodhpur Airport,47 km
+Aurangabad,Royal Aurangabad Lake,Temple,Nov–Feb,4.8,6102,3500,Popular temple destination in Aurangabad,Aurangabad Airport,5 km
+Meerut,Old Meerut Point,Mountain,Oct–Mar,4.3,41218,4000,Popular mountain destination in Meerut,Meerut Airport,46 km
+Vijayawada,Old Vijayawada Temple,Temple,Nov–Feb,4.4,11303,2500,Popular temple destination in Vijayawada,Vijayawada Airport,9 km
+Vijayawada,Ancient Vijayawada Ghat,Religious,Oct–Mar,4.9,51899,5000,Popular religious destination in Vijayawada,Vijayawada Airport,25 km
+Howrah,Sacred Howrah Ghat,Nature,Sep–Feb,4.9,47711,4500,Popular nature destination in Howrah,Howrah Airport,13 km
+Pune,Old Pune Palace,Temple,Nov–Feb,4.9,47067,4500,Popular temple destination in Pune,Pune Airport,48 km
+Dhanbad,New Dhanbad Fort,Museum,Jun–Sep,4.2,62831,3000,Popular museum destination in Dhanbad,Dhanbad Airport,12 km
+Chandigarh,Green Chandigarh Ghat,Historical,Year-round,4.2,32297,4500,Popular historical destination in Chandigarh,Chandigarh Airport,12 km
+Pimpri-Chinchwad,Old Pimpri-Chinchwad Valley,Mountain,Year-round,4.2,99034,2500,Popular mountain destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,10 km
+Patna,New Patna Ghat,Temple,Nov–Feb,4.7,75472,2500,Popular temple destination in Patna,Patna Airport,11 km
+Vasai-Virar,Sacred Vasai-Virar Fort,Historical,Nov–Feb,4.9,15516,3000,Popular historical destination in Vasai-Virar,Vasai-Virar Airport,8 km
+Meerut,Hidden Meerut Point,Historical,Sep–Feb,4.3,79524,3500,Popular historical destination in Meerut,Meerut Airport,22 km
+Allahabad,Green Allahabad Palace,Mountain,Oct–Mar,4.0,7873,5000,Popular mountain destination in Allahabad,Allahabad Airport,26 km
+Raipur,Royal Raipur Falls,Historical,Sep–Feb,4.4,41219,2500,Popular historical destination in Raipur,Raipur Airport,24 km
+Visakhapatnam,Royal Visakhapatnam Point,Religious,Oct–Mar,4.3,89733,2500,Popular religious destination in Visakhapatnam,Visakhapatnam Airport,48 km
+Surat,Old Surat Valley,Hill Station,Jun–Sep,4.1,82117,3500,Popular hill station destination in Surat,Surat Airport,6 km
+Solapur,Green Solapur Point,Wildlife Sanctuary,Year-round,4.4,21189,4000,Popular wildlife sanctuary destination in Solapur,Solapur Airport,42 km
+Salem,New Salem Palace,Monument,Year-round,4.9,73618,2500,Popular monument destination in Salem,Salem Airport,34 km
+Meerut,Hidden Meerut Temple,Religious,Nov–Feb,4.9,29447,5000,Popular religious destination in Meerut,Meerut Airport,17 km
+Vadodara,Royal Vadodara Point,Mountain,Nov–Feb,4.6,52438,4000,Popular mountain destination in Vadodara,Vadodara Airport,6 km
+Ghaziabad,Old Ghaziabad Valley,Nature,Year-round,4.3,57226,5000,Popular nature destination in Ghaziabad,Ghaziabad Airport,28 km
+Guwahati,Sacred Guwahati Ghat,Lake,Sep–Feb,4.3,25679,5000,Popular lake destination in Guwahati,Guwahati Airport,21 km
+Jodhpur,Green Jodhpur Ghat,Museum,Jun–Sep,4.6,59552,5000,Popular museum destination in Jodhpur,Jodhpur Airport,17 km
+Tiruppur,Blue Tiruppur Valley,Monument,Sep–Feb,4.5,8948,4000,Popular monument destination in Tiruppur,Tiruppur Airport,31 km
+Chandigarh,Hidden Chandigarh Valley,Temple,Jun–Sep,4.3,91963,4000,Popular temple destination in Chandigarh,Chandigarh Airport,34 km
+Jabalpur,Hidden Jabalpur Ghat,Lake,Oct–Feb,4.9,98817,4000,Popular lake destination in Jabalpur,Jabalpur Airport,17 km
+Surat,Hidden Surat Point,Mountain,Year-round,5.0,30831,5000,Popular mountain destination in Surat,Surat Airport,44 km
+Hubli-Dharwad,Blue Hubli-Dharwad Fort,Lake,Oct–Feb,4.6,42145,3500,Popular lake destination in Hubli-Dharwad,Hubli-Dharwad Airport,31 km
+Indore,Blue Indore Ghat,Monument,Nov–Feb,4.8,90615,3500,Popular monument destination in Indore,Indore Airport,21 km
+Raipur,Green Raipur Point,Nature,Oct–Mar,4.6,22306,2000,Popular nature destination in Raipur,Raipur Airport,43 km
+Solapur,Blue Solapur Palace,Beach,Nov–Feb,4.4,13074,2500,Popular beach destination in Solapur,Solapur Airport,29 km
+Bangalore,Hidden Bangalore Ghat,Monument,Sep–Feb,5.0,41187,3500,Popular monument destination in Bangalore,Bangalore Airport,31 km
+Moradabad,Ancient Moradabad Point,Nature,Nov–Feb,5.0,85891,3500,Popular nature destination in Moradabad,Moradabad Airport,25 km
+Aligarh,Sacred Aligarh Valley,Beach,Jun–Sep,4.1,69671,4500,Popular beach destination in Aligarh,Aligarh Airport,22 km
+Kota,Hidden Kota Ghat,Nature,Year-round,4.3,51070,4500,Popular nature destination in Kota,Kota Airport,20 km
+Ludhiana,Hidden Ludhiana Lake,Mountain,Oct–Mar,5.0,14516,4000,Popular mountain destination in Ludhiana,Ludhiana Airport,26 km
+Srinagar,Hidden Srinagar Valley,Monument,Nov–Feb,4.4,88045,3500,Popular monument destination in Srinagar,Srinagar Airport,32 km
+Indore,Ancient Indore Valley,Museum,Year-round,4.1,5279,3500,Popular museum destination in Indore,Indore Airport,39 km
+Navi Mumbai,Ancient Navi Mumbai Valley,Religious,Sep–Feb,5.0,73779,5000,Popular religious destination in Navi Mumbai,Navi Mumbai Airport,41 km
+Solapur,Blue Solapur Garden,Beach,Year-round,4.1,69433,2000,Popular beach destination in Solapur,Solapur Airport,37 km
+Navi Mumbai,Golden Navi Mumbai Garden,Beach,Sep–Feb,4.5,59667,3500,Popular beach destination in Navi Mumbai,Navi Mumbai Airport,25 km
+Jodhpur,Sacred Jodhpur Palace,Monument,Nov–Feb,4.6,15986,4500,Popular monument destination in Jodhpur,Jodhpur Airport,33 km
+Vadodara,Sacred Vadodara Lake,Mountain,Oct–Feb,4.7,38966,2500,Popular mountain destination in Vadodara,Vadodara Airport,20 km
+Gurgaon,New Gurgaon Fort,Mountain,Year-round,4.7,80003,3000,Popular mountain destination in Gurgaon,Gurgaon Airport,35 km
+Bangalore,Sacred Bangalore Lake,Wildlife Sanctuary,Nov–Feb,5.0,52039,4500,Popular wildlife sanctuary destination in Bangalore,Bangalore Airport,21 km
+Ranchi,Hidden Ranchi Caves,Lake,Nov–Feb,4.4,39113,2500,Popular lake destination in Ranchi,Ranchi Airport,27 km
+Kalyan-Dombivli,Hidden Kalyan-Dombivli Palace,Historical,Year-round,4.7,44851,3500,Popular historical destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,42 km
+Kota,Ancient Kota Caves,Nature,Nov–Feb,4.2,30949,3500,Popular nature destination in Kota,Kota Airport,16 km
+Ahmedabad,Hidden Ahmedabad Valley,Lake,Jun–Sep,4.0,9460,2500,Popular lake destination in Ahmedabad,Ahmedabad Airport,35 km
+Jodhpur,Old Jodhpur Valley,Mountain,Jun–Sep,4.5,17221,4500,Popular mountain destination in Jodhpur,Jodhpur Airport,42 km
+Bhubaneswar,Blue Bhubaneswar Lake,Hill Station,Year-round,4.2,14096,2000,Popular hill station destination in Bhubaneswar,Bhubaneswar Airport,8 km
+Ghaziabad,Royal Ghaziabad Park,Museum,Year-round,4.2,98644,3500,Popular museum destination in Ghaziabad,Ghaziabad Airport,26 km
+Mumbai,Sacred Mumbai Ghat,Beach,Nov–Feb,4.4,39599,4000,Popular beach destination in Mumbai,Mumbai Airport,45 km
+Pimpri-Chinchwad,Old Pimpri-Chinchwad Point,Temple,Sep–Feb,4.7,18645,4000,Popular temple destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,40 km
+Nagpur,Sacred Nagpur Temple,Wildlife Sanctuary,Year-round,4.3,76809,2500,Popular wildlife sanctuary destination in Nagpur,Nagpur Airport,48 km
+Varanasi,Green Varanasi Temple,Hill Station,Oct–Feb,4.4,93831,3500,Popular hill station destination in Varanasi,Varanasi Airport,25 km
+Gwalior,Golden Gwalior Falls,Mountain,Oct–Feb,4.0,98348,4000,Popular mountain destination in Gwalior,Gwalior Airport,11 km
+Jalandhar,Ancient Jalandhar Caves,Museum,Year-round,4.7,42818,3500,Popular museum destination in Jalandhar,Jalandhar Airport,21 km
+Vijayawada,New Vijayawada Caves,Museum,Sep–Feb,4.3,76950,3500,Popular museum destination in Vijayawada,Vijayawada Airport,5 km
+Jabalpur,Sacred Jabalpur Valley,Museum,Oct–Feb,4.4,33948,5000,Popular museum destination in Jabalpur,Jabalpur Airport,40 km
+Tiruppur,Green Tiruppur Point,Hill Station,Oct–Mar,4.3,64582,3500,Popular hill station destination in Tiruppur,Tiruppur Airport,34 km
+Pune,New Pune Museum,Museum,Nov–Feb,4.4,11434,4000,Popular museum destination in Pune,Pune Airport,22 km
+Lucknow,Old Lucknow Garden,Hill Station,Sep–Feb,4.1,19048,5000,Popular hill station destination in Lucknow,Lucknow Airport,40 km
+Amritsar,Sacred Amritsar Palace,Museum,Year-round,4.3,87686,2000,Popular museum destination in Amritsar,Amritsar Airport,30 km
+Hubli-Dharwad,Sacred Hubli-Dharwad Palace,Hill Station,Nov–Feb,4.9,25755,3500,Popular hill station destination in Hubli-Dharwad,Hubli-Dharwad Airport,10 km
+Mysore,Hidden Mysore Fort,Monument,Year-round,4.7,30240,5000,Popular monument destination in Mysore,Mysore Airport,42 km
+Nashik,Green Nashik Fort,Temple,Nov–Feb,4.3,79079,4500,Popular temple destination in Nashik,Nashik Airport,48 km
+Raipur,Royal Raipur Fort,Mountain,Oct–Feb,4.0,43268,4000,Popular mountain destination in Raipur,Raipur Airport,48 km
+Chandigarh,Blue Chandigarh Palace,Monument,Year-round,5.0,21782,2000,Popular monument destination in Chandigarh,Chandigarh Airport,26 km
+Raipur,Blue Raipur Falls,Mountain,Jun–Sep,5.0,50184,2500,Popular mountain destination in Raipur,Raipur Airport,8 km
+Bhubaneswar,Old Bhubaneswar Garden,Nature,Jun–Sep,4.0,38977,4000,Popular nature destination in Bhubaneswar,Bhubaneswar Airport,21 km
+Navi Mumbai,Golden Navi Mumbai Palace,Temple,Sep–Feb,4.4,94543,5000,Popular temple destination in Navi Mumbai,Navi Mumbai Airport,23 km
+Warangal,Hidden Warangal Park,Nature,Nov–Feb,4.6,56695,4500,Popular nature destination in Warangal,Warangal Airport,15 km
+Jalandhar,Royal Jalandhar Lake,Nature,Oct–Feb,4.5,50352,3500,Popular nature destination in Jalandhar,Jalandhar Airport,43 km
+Indore,Ancient Indore Museum,Religious,Sep–Feb,4.1,52821,4000,Popular religious destination in Indore,Indore Airport,46 km
+Srinagar,Golden Srinagar Museum,Historical,Sep–Feb,4.7,40309,2500,Popular historical destination in Srinagar,Srinagar Airport,23 km
+Amritsar,New Amritsar Valley,Wildlife Sanctuary,Oct–Mar,4.3,35272,5000,Popular wildlife sanctuary destination in Amritsar,Amritsar Airport,33 km
+Warangal,Old Warangal Temple,Religious,Sep–Feb,4.3,20177,3500,Popular religious destination in Warangal,Warangal Airport,19 km
+Howrah,Hidden Howrah Temple,Religious,Sep–Feb,4.5,39537,2500,Popular religious destination in Howrah,Howrah Airport,12 km
+Navi Mumbai,New Navi Mumbai Falls,Religious,Oct–Feb,4.3,81546,2000,Popular religious destination in Navi Mumbai,Navi Mumbai Airport,36 km
+Dhanbad,Royal Dhanbad Temple,Hill Station,Nov–Feb,4.3,18011,4000,Popular hill station destination in Dhanbad,Dhanbad Airport,25 km
+Jodhpur,Blue Jodhpur Valley,Museum,Sep–Feb,4.6,38019,5000,Popular museum destination in Jodhpur,Jodhpur Airport,44 km
+Jalandhar,Royal Jalandhar Valley,Lake,Oct–Feb,4.8,99633,4000,Popular lake destination in Jalandhar,Jalandhar Airport,23 km
+Moradabad,Blue Moradabad Valley,Nature,Sep–Feb,4.3,82959,3500,Popular nature destination in Moradabad,Moradabad Airport,34 km
+Dhanbad,Ancient Dhanbad Caves,Religious,Year-round,4.2,8146,2000,Popular religious destination in Dhanbad,Dhanbad Airport,21 km
+Lucknow,Ancient Lucknow Caves,Lake,Year-round,4.4,29748,3000,Popular lake destination in Lucknow,Lucknow Airport,26 km
+Nashik,Ancient Nashik Temple,Mountain,Oct–Feb,4.2,35776,2500,Popular mountain destination in Nashik,Nashik Airport,16 km
+Warangal,Golden Warangal Caves,Museum,Sep–Feb,4.5,74462,2000,Popular museum destination in Warangal,Warangal Airport,30 km
+Guwahati,Sacred Guwahati Point,Historical,Oct–Feb,4.6,6131,4000,Popular historical destination in Guwahati,Guwahati Airport,6 km
+Meerut,Old Meerut Temple,Wildlife Sanctuary,Sep–Feb,4.8,43619,3000,Popular wildlife sanctuary destination in Meerut,Meerut Airport,6 km
+Aurangabad,Blue Aurangabad Point,Monument,Sep–Feb,4.6,12335,5000,Popular monument destination in Aurangabad,Aurangabad Airport,15 km
+Pimpri-Chinchwad,Hidden Pimpri-Chinchwad Fort,Monument,Jun–Sep,4.2,32137,4500,Popular monument destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,23 km
+Amritsar,New Amritsar Temple,Monument,Oct–Feb,4.4,13117,3500,Popular monument destination in Amritsar,Amritsar Airport,26 km
+Jodhpur,Hidden Jodhpur Palace,Nature,Year-round,4.7,85016,3000,Popular nature destination in Jodhpur,Jodhpur Airport,12 km
+Rajkot,Hidden Rajkot Museum,Monument,Nov–Feb,4.4,82074,2500,Popular monument destination in Rajkot,Rajkot Airport,7 km
+Meerut,Sacred Meerut Lake,Mountain,Year-round,4.1,8550,4500,Popular mountain destination in Meerut,Meerut Airport,35 km
+Rajkot,Hidden Rajkot Falls,Historical,Oct–Feb,4.0,17883,4500,Popular historical destination in Rajkot,Rajkot Airport,30 km
+Kota,Old Kota Temple,Monument,Jun–Sep,4.0,49875,4000,Popular monument destination in Kota,Kota Airport,30 km
+Kanpur,Ancient Kanpur Temple,Mountain,Nov–Feb,4.3,42855,5000,Popular mountain destination in Kanpur,Kanpur Airport,28 km
+Ranchi,Blue Ranchi Valley,Museum,Oct–Feb,4.1,27062,4500,Popular museum destination in Ranchi,Ranchi Airport,18 km
+Kanpur,Blue Kanpur Falls,Monument,Oct–Mar,4.6,51155,2500,Popular monument destination in Kanpur,Kanpur Airport,32 km
+Jodhpur,Hidden Jodhpur Garden,Museum,Nov–Feb,4.1,50610,2500,Popular museum destination in Jodhpur,Jodhpur Airport,39 km
+Tiruppur,New Tiruppur Garden,Hill Station,Oct–Feb,4.7,53641,3000,Popular hill station destination in Tiruppur,Tiruppur Airport,39 km
+Navi Mumbai,Blue Navi Mumbai Ghat,Wildlife Sanctuary,Jun–Sep,4.4,35906,3500,Popular wildlife sanctuary destination in Navi Mumbai,Navi Mumbai Airport,22 km
+Delhi,Golden Delhi Caves,Mountain,Year-round,4.6,20698,2500,Popular mountain destination in Delhi,Delhi Airport,22 km
+Bangalore,New Bangalore Museum,Hill Station,Sep–Feb,4.3,28324,2000,Popular hill station destination in Bangalore,Bangalore Airport,27 km
+Kota,Golden Kota Ghat,Religious,Nov–Feb,4.9,19289,5000,Popular religious destination in Kota,Kota Airport,10 km
+Vadodara,Royal Vadodara Museum,Beach,Oct–Mar,4.3,32176,5000,Popular beach destination in Vadodara,Vadodara Airport,38 km
+Ranchi,New Ranchi Lake,Hill Station,Year-round,4.2,52424,5000,Popular hill station destination in Ranchi,Ranchi Airport,27 km
+Warangal,Green Warangal Museum,Hill Station,Sep–Feb,4.9,36383,2000,Popular hill station destination in Warangal,Warangal Airport,46 km
+Vijayawada,Old Vijayawada Point,Nature,Sep–Feb,4.9,21430,2000,Popular nature destination in Vijayawada,Vijayawada Airport,15 km
+Mumbai,Green Mumbai Museum,Lake,Sep–Feb,4.8,7019,4500,Popular lake destination in Mumbai,Mumbai Airport,32 km
+Allahabad,Hidden Allahabad Falls,Monument,Jun–Sep,5.0,7087,4000,Popular monument destination in Allahabad,Allahabad Airport,41 km
+Jalandhar,New Jalandhar Valley,Wildlife Sanctuary,Nov–Feb,4.2,29330,3500,Popular wildlife sanctuary destination in Jalandhar,Jalandhar Airport,6 km
+Ludhiana,Sacred Ludhiana Museum,Historical,Oct–Mar,4.3,31503,2000,Popular historical destination in Ludhiana,Ludhiana Airport,32 km
+Solapur,Green Solapur Park,Beach,Oct–Mar,4.9,25296,3000,Popular beach destination in Solapur,Solapur Airport,12 km
+Lucknow,Old Lucknow Falls,Temple,Oct–Mar,4.4,32128,3500,Popular temple destination in Lucknow,Lucknow Airport,25 km
+Patna,Hidden Patna Ghat,Temple,Nov–Feb,4.2,85862,4000,Popular temple destination in Patna,Patna Airport,30 km
+Rajkot,Hidden Rajkot Garden,Lake,Year-round,4.4,86344,4500,Popular lake destination in Rajkot,Rajkot Airport,16 km
+Varanasi,Old Varanasi Lake,Museum,Nov–Feb,4.2,28618,3000,Popular museum destination in Varanasi,Varanasi Airport,19 km
+Visakhapatnam,Green Visakhapatnam Garden,Historical,Sep–Feb,4.4,59499,4500,Popular historical destination in Visakhapatnam,Visakhapatnam Airport,25 km
+Salem,Sacred Salem Fort,Historical,Jun–Sep,4.3,24687,3500,Popular historical destination in Salem,Salem Airport,18 km
+Gurgaon,Golden Gurgaon Caves,Lake,Year-round,4.1,60235,2500,Popular lake destination in Gurgaon,Gurgaon Airport,10 km
+Amritsar,New Amritsar Garden,Lake,Oct–Feb,4.6,97868,4500,Popular lake destination in Amritsar,Amritsar Airport,29 km
+Vijayawada,Royal Vijayawada Park,Hill Station,Nov–Feb,5.0,67155,3500,Popular hill station destination in Vijayawada,Vijayawada Airport,24 km
+Ludhiana,Ancient Ludhiana Temple,Beach,Jun–Sep,4.3,13659,2500,Popular beach destination in Ludhiana,Ludhiana Airport,39 km
+Tiruchirappalli,Green Tiruchirappalli Falls,Temple,Sep–Feb,4.5,76415,3500,Popular temple destination in Tiruchirappalli,Tiruchirappalli Airport,18 km
+Agra,Blue Agra Palace,Religious,Sep–Feb,4.3,94861,3000,Popular religious destination in Agra,Agra Airport,11 km
+Vasai-Virar,New Vasai-Virar Falls,Beach,Year-round,4.5,21833,4500,Popular beach destination in Vasai-Virar,Vasai-Virar Airport,16 km
+Jabalpur,Blue Jabalpur Caves,Museum,Oct–Feb,4.1,81949,3000,Popular museum destination in Jabalpur,Jabalpur Airport,12 km
+Jaipur,Hidden Jaipur Museum,Historical,Sep–Feb,4.2,21796,5000,Popular historical destination in Jaipur,Jaipur Airport,18 km
+Warangal,Green Warangal Falls,Beach,Sep–Feb,4.4,70521,2000,Popular beach destination in Warangal,Warangal Airport,30 km
+Dhanbad,Old Dhanbad Museum,Religious,Nov–Feb,4.9,96179,3000,Popular religious destination in Dhanbad,Dhanbad Airport,48 km
+Pune,Royal Pune Park,Nature,Jun–Sep,5.0,49686,3500,Popular nature destination in Pune,Pune Airport,10 km
+Jabalpur,Sacred Jabalpur Palace,Beach,Sep–Feb,4.6,94801,2000,Popular beach destination in Jabalpur,Jabalpur Airport,46 km
+Mysore,Ancient Mysore Museum,Historical,Oct–Mar,4.9,97058,4500,Popular historical destination in Mysore,Mysore Airport,50 km
+Ranchi,Green Ranchi Temple,Historical,Year-round,4.8,98372,2500,Popular historical destination in Ranchi,Ranchi Airport,7 km
+Kalyan-Dombivli,Old Kalyan-Dombivli Ghat,Monument,Oct–Mar,4.4,94961,4500,Popular monument destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,48 km
+Mysore,Golden Mysore Park,Monument,Sep–Feb,4.7,48455,2000,Popular monument destination in Mysore,Mysore Airport,12 km
+Lucknow,Green Lucknow Palace,Beach,Oct–Mar,4.1,17052,3000,Popular beach destination in Lucknow,Lucknow Airport,38 km
+Visakhapatnam,New Visakhapatnam Fort,Wildlife Sanctuary,Jun–Sep,4.7,13351,2000,Popular wildlife sanctuary destination in Visakhapatnam,Visakhapatnam Airport,31 km
+Faridabad,Hidden Faridabad Valley,Religious,Oct–Mar,4.5,51173,5000,Popular religious destination in Faridabad,Faridabad Airport,20 km
+Thane,Green Thane Garden,Wildlife Sanctuary,Oct–Feb,4.7,94450,4000,Popular wildlife sanctuary destination in Thane,Thane Airport,32 km
+Surat,Royal Surat Falls,Lake,Year-round,4.6,9073,2500,Popular lake destination in Surat,Surat Airport,31 km
+Vadodara,Golden Vadodara Palace,Mountain,Nov–Feb,4.3,14303,2500,Popular mountain destination in Vadodara,Vadodara Airport,5 km
+Guwahati,Old Guwahati Garden,Nature,Jun–Sep,4.7,19169,3500,Popular nature destination in Guwahati,Guwahati Airport,45 km
+Kalyan-Dombivli,Green Kalyan-Dombivli Temple,Lake,Oct–Mar,4.2,16433,3500,Popular lake destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,12 km
+Navi Mumbai,Hidden Navi Mumbai Palace,Nature,Oct–Mar,4.3,28202,4000,Popular nature destination in Navi Mumbai,Navi Mumbai Airport,45 km
+Varanasi,Ancient Varanasi Park,Nature,Year-round,4.7,31271,2000,Popular nature destination in Varanasi,Varanasi Airport,9 km
+Bangalore,Royal Bangalore Palace,Historical,Jun–Sep,4.4,31680,5000,Popular historical destination in Bangalore,Bangalore Airport,37 km
+Rajkot,Sacred Rajkot Museum,Lake,Nov–Feb,4.5,74434,4500,Popular lake destination in Rajkot,Rajkot Airport,12 km
+Amritsar,Hidden Amritsar Temple,Beach,Nov–Feb,4.1,18244,4000,Popular beach destination in Amritsar,Amritsar Airport,19 km
+Hubli-Dharwad,Sacred Hubli-Dharwad Valley,Beach,Sep–Feb,4.9,13982,5000,Popular beach destination in Hubli-Dharwad,Hubli-Dharwad Airport,5 km
+Indore,Golden Indore Point,Temple,Oct–Mar,4.3,56938,2500,Popular temple destination in Indore,Indore Airport,35 km
+Indore,Hidden Indore Palace,Wildlife Sanctuary,Jun–Sep,4.9,55779,3000,Popular wildlife sanctuary destination in Indore,Indore Airport,35 km
+Dhanbad,Blue Dhanbad Fort,Beach,Sep–Feb,4.8,32655,3000,Popular beach destination in Dhanbad,Dhanbad Airport,6 km
+Guwahati,Ancient Guwahati Park,Wildlife Sanctuary,Year-round,4.6,11176,4500,Popular wildlife sanctuary destination in Guwahati,Guwahati Airport,24 km
+Ahmedabad,Green Ahmedabad Fort,Nature,Jun–Sep,4.2,86920,3000,Popular nature destination in Ahmedabad,Ahmedabad Airport,14 km
+Chandigarh,Royal Chandigarh Ghat,Religious,Nov–Feb,4.4,37580,3500,Popular religious destination in Chandigarh,Chandigarh Airport,25 km
+Kota,New Kota Lake,Temple,Oct–Mar,4.4,18808,2500,Popular temple destination in Kota,Kota Airport,19 km
+Srinagar,Ancient Srinagar Park,Nature,Oct–Feb,4.9,83207,2500,Popular nature destination in Srinagar,Srinagar Airport,21 km
+Hyderabad,Old Hyderabad Ghat,Beach,Jun–Sep,4.5,54596,5000,Popular beach destination in Hyderabad,Hyderabad Airport,17 km
+Delhi,New Delhi Museum,Wildlife Sanctuary,Jun–Sep,4.5,52200,4000,Popular wildlife sanctuary destination in Delhi,Delhi Airport,12 km
+Navi Mumbai,Royal Navi Mumbai Valley,Nature,Jun–Sep,4.0,59114,2000,Popular nature destination in Navi Mumbai,Navi Mumbai Airport,45 km
+Allahabad,Sacred Allahabad Caves,Temple,Sep–Feb,4.5,83730,5000,Popular temple destination in Allahabad,Allahabad Airport,35 km
+Tiruppur,Golden Tiruppur Museum,Hill Station,Oct–Mar,4.5,44264,4500,Popular hill station destination in Tiruppur,Tiruppur Airport,22 km
+Aligarh,Golden Aligarh Valley,Wildlife Sanctuary,Nov–Feb,4.1,16739,3500,Popular wildlife sanctuary destination in Aligarh,Aligarh Airport,14 km
+Pune,Old Pune Lake,Monument,Year-round,4.3,6769,2000,Popular monument destination in Pune,Pune Airport,37 km
+Dhanbad,Green Dhanbad Park,Hill Station,Sep–Feb,4.5,45117,3500,Popular hill station destination in Dhanbad,Dhanbad Airport,48 km
+Gurgaon,Old Gurgaon Lake,Beach,Oct–Mar,4.2,96497,4500,Popular beach destination in Gurgaon,Gurgaon Airport,46 km
+Indore,Sacred Indore Point,Wildlife Sanctuary,Oct–Feb,4.9,75751,4000,Popular wildlife sanctuary destination in Indore,Indore Airport,40 km
+Kolkata,Old Kolkata Temple,Museum,Year-round,4.2,23566,3000,Popular museum destination in Kolkata,Kolkata Airport,29 km
+Thane,Hidden Thane Garden,Mountain,Jun–Sep,4.3,88388,2000,Popular mountain destination in Thane,Thane Airport,29 km
+Navi Mumbai,Blue Navi Mumbai Garden,Historical,Jun–Sep,4.2,10297,3000,Popular historical destination in Navi Mumbai,Navi Mumbai Airport,6 km
+Delhi,New Delhi Fort,Mountain,Oct–Mar,4.8,60122,2000,Popular mountain destination in Delhi,Delhi Airport,14 km
+Visakhapatnam,Ancient Visakhapatnam Park,Historical,Oct–Feb,4.7,26993,4000,Popular historical destination in Visakhapatnam,Visakhapatnam Airport,26 km
+Lucknow,Hidden Lucknow Palace,Beach,Year-round,4.1,25248,2000,Popular beach destination in Lucknow,Lucknow Airport,30 km
+Ghaziabad,Ancient Ghaziabad Temple,Museum,Nov–Feb,4.1,56797,2500,Popular museum destination in Ghaziabad,Ghaziabad Airport,38 km
+Mysore,Hidden Mysore Palace,Hill Station,Year-round,4.3,11573,2000,Popular hill station destination in Mysore,Mysore Airport,9 km
+Allahabad,New Allahabad Falls,Religious,Oct–Feb,4.1,87633,3000,Popular religious destination in Allahabad,Allahabad Airport,29 km
+Pune,Sacred Pune Temple,Historical,Oct–Feb,4.5,65993,4000,Popular historical destination in Pune,Pune Airport,16 km
+Pimpri-Chinchwad,Blue Pimpri-Chinchwad Ghat,Religious,Oct–Feb,4.9,27958,2000,Popular religious destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,21 km
+Raipur,Sacred Raipur Point,Beach,Oct–Feb,4.0,48899,2500,Popular beach destination in Raipur,Raipur Airport,39 km
+Warangal,Royal Warangal Garden,Museum,Oct–Mar,4.3,8598,4500,Popular museum destination in Warangal,Warangal Airport,15 km
+Dhanbad,Royal Dhanbad Garden,Wildlife Sanctuary,Oct–Feb,4.9,65154,3000,Popular wildlife sanctuary destination in Dhanbad,Dhanbad Airport,38 km
+Pimpri-Chinchwad,Blue Pimpri-Chinchwad Valley,Museum,Oct–Mar,4.4,38592,2000,Popular museum destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,10 km
+Jabalpur,Ancient Jabalpur Museum,Wildlife Sanctuary,Nov–Feb,4.3,15255,2500,Popular wildlife sanctuary destination in Jabalpur,Jabalpur Airport,22 km
+Thane,New Thane Caves,Monument,Nov–Feb,4.5,47991,3000,Popular monument destination in Thane,Thane Airport,49 km
+Guwahati,Royal Guwahati Museum,Mountain,Oct–Mar,4.8,32915,2500,Popular mountain destination in Guwahati,Guwahati Airport,46 km
+Hyderabad,Royal Hyderabad Caves,Monument,Sep–Feb,4.8,74418,4500,Popular monument destination in Hyderabad,Hyderabad Airport,33 km
+Jabalpur,Blue Jabalpur Valley,Mountain,Jun–Sep,4.8,88484,3500,Popular mountain destination in Jabalpur,Jabalpur Airport,32 km
+Chennai,Ancient Chennai Ghat,Religious,Sep–Feb,4.2,75155,3000,Popular religious destination in Chennai,Chennai Airport,26 km
+Nagpur,Golden Nagpur Valley,Historical,Oct–Mar,4.3,39286,2000,Popular historical destination in Nagpur,Nagpur Airport,32 km
+Moradabad,Ancient Moradabad Valley,Religious,Oct–Mar,4.0,96103,5000,Popular religious destination in Moradabad,Moradabad Airport,33 km
+Kolkata,Sacred Kolkata Ghat,Museum,Oct–Mar,4.6,84583,2500,Popular museum destination in Kolkata,Kolkata Airport,45 km
+Hubli-Dharwad,Hidden Hubli-Dharwad Fort,Religious,Nov–Feb,4.6,45935,3500,Popular religious destination in Hubli-Dharwad,Hubli-Dharwad Airport,45 km
+Guwahati,Sacred Guwahati Palace,Wildlife Sanctuary,Nov–Feb,4.9,88763,2000,Popular wildlife sanctuary destination in Guwahati,Guwahati Airport,31 km
+Dhanbad,Golden Dhanbad Point,Museum,Jun–Sep,4.8,17267,2500,Popular museum destination in Dhanbad,Dhanbad Airport,37 km
+Jodhpur,Golden Jodhpur Park,Nature,Year-round,4.9,26299,4500,Popular nature destination in Jodhpur,Jodhpur Airport,43 km
+Kalyan-Dombivli,Sacred Kalyan-Dombivli Lake,Monument,Jun–Sep,4.7,93071,3000,Popular monument destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,29 km
+Bangalore,Hidden Bangalore Garden,Historical,Oct–Mar,4.8,56775,2000,Popular historical destination in Bangalore,Bangalore Airport,34 km
+Kanpur,Green Kanpur Falls,Lake,Year-round,4.7,93197,2500,Popular lake destination in Kanpur,Kanpur Airport,12 km
+Visakhapatnam,Green Visakhapatnam Lake,Religious,Year-round,4.3,36753,4000,Popular religious destination in Visakhapatnam,Visakhapatnam Airport,10 km
+Pimpri-Chinchwad,Golden Pimpri-Chinchwad Palace,Wildlife Sanctuary,Oct–Feb,4.6,18326,5000,Popular wildlife sanctuary destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,34 km
+Kanpur,Green Kanpur Valley,Museum,Sep–Feb,4.3,5737,4500,Popular museum destination in Kanpur,Kanpur Airport,37 km
+Tiruchirappalli,Royal Tiruchirappalli Falls,Lake,Jun–Sep,4.8,64637,2000,Popular lake destination in Tiruchirappalli,Tiruchirappalli Airport,16 km
+Delhi,Blue Delhi Museum,Beach,Oct–Mar,4.7,81453,5000,Popular beach destination in Delhi,Delhi Airport,39 km
+Vasai-Virar,Blue Vasai-Virar Museum,Religious,Nov–Feb,4.5,91735,2000,Popular religious destination in Vasai-Virar,Vasai-Virar Airport,12 km
+Meerut,New Meerut Ghat,Religious,Year-round,4.8,41086,3500,Popular religious destination in Meerut,Meerut Airport,14 km
+Jodhpur,Royal Jodhpur Ghat,Nature,Oct–Feb,4.6,97110,4000,Popular nature destination in Jodhpur,Jodhpur Airport,26 km
+Patna,Hidden Patna Park,Hill Station,Oct–Feb,4.4,48184,3500,Popular hill station destination in Patna,Patna Airport,22 km
+Solapur,Sacred Solapur Caves,Nature,Nov–Feb,4.1,58137,2500,Popular nature destination in Solapur,Solapur Airport,30 km
+Lucknow,New Lucknow Ghat,Mountain,Oct–Feb,4.7,95745,2500,Popular mountain destination in Lucknow,Lucknow Airport,47 km
+Howrah,Royal Howrah Lake,Museum,Oct–Mar,4.4,60525,4000,Popular museum destination in Howrah,Howrah Airport,38 km
+Gurgaon,Ancient Gurgaon Caves,Nature,Sep–Feb,4.9,50036,4000,Popular nature destination in Gurgaon,Gurgaon Airport,22 km
+Thane,Sacred Thane Point,Mountain,Oct–Mar,4.9,34948,5000,Popular mountain destination in Thane,Thane Airport,47 km
+Kanpur,Golden Kanpur Fort,Mountain,Sep–Feb,4.3,10512,2500,Popular mountain destination in Kanpur,Kanpur Airport,18 km
+Solapur,Ancient Solapur Garden,Beach,Sep–Feb,4.3,94990,2000,Popular beach destination in Solapur,Solapur Airport,43 km
+Bhubaneswar,Green Bhubaneswar Palace,Religious,Oct–Mar,4.6,95640,3500,Popular religious destination in Bhubaneswar,Bhubaneswar Airport,14 km
+Hubli-Dharwad,Sacred Hubli-Dharwad Fort,Nature,Year-round,4.8,34301,5000,Popular nature destination in Hubli-Dharwad,Hubli-Dharwad Airport,25 km
+Mumbai,Green Mumbai Valley,Temple,Nov–Feb,4.6,87856,4500,Popular temple destination in Mumbai,Mumbai Airport,18 km
+Agra,Royal Agra Palace,Mountain,Sep–Feb,5.0,12840,2500,Popular mountain destination in Agra,Agra Airport,15 km
+Navi Mumbai,Old Navi Mumbai Garden,Museum,Oct–Mar,4.5,96182,3500,Popular museum destination in Navi Mumbai,Navi Mumbai Airport,29 km
+Patna,Golden Patna Ghat,Temple,Oct–Mar,4.6,62404,4500,Popular temple destination in Patna,Patna Airport,47 km
+Jalandhar,Green Jalandhar Park,Lake,Oct–Feb,4.3,38690,5000,Popular lake destination in Jalandhar,Jalandhar Airport,11 km
+Meerut,New Meerut Caves,Wildlife Sanctuary,Sep–Feb,4.3,86287,3000,Popular wildlife sanctuary destination in Meerut,Meerut Airport,29 km
+Vadodara,Sacred Vadodara Point,Monument,Year-round,4.3,96088,5000,Popular monument destination in Vadodara,Vadodara Airport,34 km
+Vadodara,Old Vadodara Lake,Historical,Oct–Feb,5.0,58457,3000,Popular historical destination in Vadodara,Vadodara Airport,35 km
+Rajkot,Old Rajkot Park,Hill Station,Sep–Feb,4.3,34910,4500,Popular hill station destination in Rajkot,Rajkot Airport,23 km
+Mysore,Blue Mysore Temple,Mountain,Jun–Sep,4.1,13049,2000,Popular mountain destination in Mysore,Mysore Airport,24 km
+Gurgaon,Old Gurgaon Caves,Nature,Sep–Feb,4.9,16276,3500,Popular nature destination in Gurgaon,Gurgaon Airport,19 km
+Allahabad,Blue Allahabad Lake,Beach,Oct–Mar,4.5,95635,2000,Popular beach destination in Allahabad,Allahabad Airport,6 km
+Hyderabad,Blue Hyderabad Point,Nature,Jun–Sep,4.9,30959,4000,Popular nature destination in Hyderabad,Hyderabad Airport,19 km
+Salem,Green Salem Lake,Wildlife Sanctuary,Jun–Sep,4.5,30649,4500,Popular wildlife sanctuary destination in Salem,Salem Airport,42 km
+Bareilly,Golden Bareilly Garden,Temple,Jun–Sep,4.7,25052,3500,Popular temple destination in Bareilly,Bareilly Airport,30 km
+Nashik,Blue Nashik Lake,Temple,Oct–Feb,4.7,48188,2000,Popular temple destination in Nashik,Nashik Airport,12 km
+Hubli-Dharwad,Old Hubli-Dharwad Museum,Nature,Jun–Sep,4.6,51535,5000,Popular nature destination in Hubli-Dharwad,Hubli-Dharwad Airport,45 km
+Chennai,New Chennai Museum,Religious,Oct–Mar,4.1,37634,2000,Popular religious destination in Chennai,Chennai Airport,24 km
+Indore,Royal Indore Caves,Beach,Sep–Feb,5.0,31757,2000,Popular beach destination in Indore,Indore Airport,13 km
+Pimpri-Chinchwad,Green Pimpri-Chinchwad Temple,Museum,Year-round,4.1,46472,4500,Popular museum destination in Pimpri-Chinchwad,Pimpri-Chinchwad Airport,45 km
+Visakhapatnam,Royal Visakhapatnam Falls,Lake,Year-round,4.6,20826,4500,Popular lake destination in Visakhapatnam,Visakhapatnam Airport,27 km
+Kota,Royal Kota Ghat,Beach,Jun–Sep,4.8,74993,4500,Popular beach destination in Kota,Kota Airport,31 km
+Madurai,Golden Madurai Caves,Monument,Year-round,4.7,53548,3000,Popular monument destination in Madurai,Madurai Airport,6 km
+Agra,Sacred Agra Garden,Mountain,Nov–Feb,4.3,92639,4500,Popular mountain destination in Agra,Agra Airport,18 km
+Allahabad,Green Allahabad Museum,Mountain,Sep–Feb,4.8,22190,4500,Popular mountain destination in Allahabad,Allahabad Airport,39 km
+Varanasi,Golden Varanasi Valley,Religious,Oct–Mar,4.2,11148,5000,Popular religious destination in Varanasi,Varanasi Airport,43 km
+Ghaziabad,Sacred Ghaziabad Lake,Historical,Nov–Feb,4.7,48147,2500,Popular historical destination in Ghaziabad,Ghaziabad Airport,29 km
+Ludhiana,Ancient Ludhiana Garden,Museum,Sep–Feb,4.7,52328,3000,Popular museum destination in Ludhiana,Ludhiana Airport,11 km
+Jabalpur,Green Jabalpur Falls,Beach,Jun–Sep,4.9,30254,3000,Popular beach destination in Jabalpur,Jabalpur Airport,17 km
+Madurai,New Madurai Garden,Religious,Nov–Feb,5.0,89373,4500,Popular religious destination in Madurai,Madurai Airport,7 km
+Faridabad,Old Faridabad Lake,Lake,Sep–Feb,4.8,78507,2500,Popular lake destination in Faridabad,Faridabad Airport,23 km
+Meerut,Green Meerut Valley,Lake,Nov–Feb,4.7,52016,2000,Popular lake destination in Meerut,Meerut Airport,30 km
+Hyderabad,Golden Hyderabad Garden,Wildlife Sanctuary,Nov–Feb,4.9,56299,3500,Popular wildlife sanctuary destination in Hyderabad,Hyderabad Airport,18 km
+Delhi,Blue Delhi Palace,Nature,Nov–Feb,4.9,97167,3500,Popular nature destination in Delhi,Delhi Airport,28 km
+Agra,Hidden Agra Park,Hill Station,Year-round,4.2,19221,2000,Popular hill station destination in Agra,Agra Airport,22 km
+Faridabad,Sacred Faridabad Falls,Monument,Sep–Feb,4.0,69116,5000,Popular monument destination in Faridabad,Faridabad Airport,43 km
+Kota,Hidden Kota Palace,Temple,Year-round,4.8,36035,4000,Popular temple destination in Kota,Kota Airport,11 km
+Warangal,Sacred Warangal Museum,Beach,Nov–Feb,4.5,91801,3000,Popular beach destination in Warangal,Warangal Airport,42 km
+Guwahati,Golden Guwahati Fort,Temple,Nov–Feb,4.9,5348,3500,Popular temple destination in Guwahati,Guwahati Airport,16 km
+Srinagar,Old Srinagar Museum,Historical,Sep–Feb,4.4,20041,4500,Popular historical destination in Srinagar,Srinagar Airport,43 km
+Madurai,Royal Madurai Valley,Museum,Year-round,4.8,21807,2000,Popular museum destination in Madurai,Madurai Airport,41 km
+Hyderabad,Old Hyderabad Lake,Beach,Nov–Feb,4.4,7135,3500,Popular beach destination in Hyderabad,Hyderabad Airport,26 km
+Kalyan-Dombivli,Blue Kalyan-Dombivli Temple,Hill Station,Oct–Feb,4.0,59142,5000,Popular hill station destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,27 km
+Varanasi,Royal Varanasi Point,Mountain,Nov–Feb,4.7,14454,4500,Popular mountain destination in Varanasi,Varanasi Airport,21 km
+Ranchi,Ancient Ranchi Garden,Hill Station,Nov–Feb,4.3,6022,2500,Popular hill station destination in Ranchi,Ranchi Airport,22 km
+Kanpur,Sacred Kanpur Palace,Wildlife Sanctuary,Sep–Feb,4.7,81659,3000,Popular wildlife sanctuary destination in Kanpur,Kanpur Airport,45 km
+Madurai,Hidden Madurai Museum,Nature,Oct–Feb,4.1,95639,2500,Popular nature destination in Madurai,Madurai Airport,6 km
+Chennai,Old Chennai Valley,Monument,Jun–Sep,4.8,24037,4000,Popular monument destination in Chennai,Chennai Airport,7 km
+Kalyan-Dombivli,New Kalyan-Dombivli Temple,Beach,Jun–Sep,4.5,82534,2500,Popular beach destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,36 km
+Kota,Green Kota Garden,Nature,Jun–Sep,4.2,84238,3000,Popular nature destination in Kota,Kota Airport,9 km
+Mysore,Old Mysore Museum,Lake,Nov–Feb,4.4,32969,5000,Popular lake destination in Mysore,Mysore Airport,16 km
+Hyderabad,Blue Hyderabad Park,Nature,Oct–Feb,4.1,79607,2500,Popular nature destination in Hyderabad,Hyderabad Airport,17 km
+Rajkot,Royal Rajkot Palace,Temple,Oct–Feb,4.5,94941,2500,Popular temple destination in Rajkot,Rajkot Airport,34 km
+Kalyan-Dombivli,Sacred Kalyan-Dombivli Museum,Museum,Oct–Mar,4.1,74823,4000,Popular museum destination in Kalyan-Dombivli,Kalyan-Dombivli Airport,27 km
+Varanasi,Blue Varanasi Temple,Hill Station,Year-round,4.2,14541,3000,Popular hill station destination in Varanasi,Varanasi Airport,36 km
+Ludhiana,Green Ludhiana Point,Museum,Oct–Mar,4.6,26766,2000,Popular museum destination in Ludhiana,Ludhiana Airport,15 km
+Dhanbad,New Dhanbad Valley,Lake,Sep–Feb,4.5,26992,3500,Popular lake destination in Dhanbad,Dhanbad Airport,33 km
+Chandigarh,New Chandigarh Palace,Hill Station,Jun–Sep,5.0,45686,3500,Popular hill station destination in Chandigarh,Chandigarh Airport,22 km
+Jalandhar,Sacred Jalandhar Museum,Temple,Nov–Feb,5.0,58423,2500,Popular temple destination in Jalandhar,Jalandhar Airport,32 km
+Lucknow,Old Lucknow Caves,Lake,Sep–Feb,4.9,83842,3500,Popular lake destination in Lucknow,Lucknow Airport,39 km
+Aurangabad,Blue Aurangabad Valley,Religious,Jun–Sep,5.0,78646,2000,Popular religious destination in Aurangabad,Aurangabad Airport,19 km
+Gwalior,Ancient Gwalior Park,Wildlife Sanctuary,Jun–Sep,4.3,97719,4500,Popular wildlife sanctuary destination in Gwalior,Gwalior Airport,8 km
+Ranchi,New Ranchi Ghat,Hill Station,Nov–Feb,4.6,28363,3000,Popular hill station destination in Ranchi,Ranchi Airport,8 km
+Aligarh,Sacred Aligarh Point,Religious,Jun–Sep,4.6,57071,3000,Popular religious destination in Aligarh,Aligarh Airport,29 km
+Jabalpur,Sacred Jabalpur Museum,Wildlife Sanctuary,Oct–Feb,4.2,19526,2500,Popular wildlife sanctuary destination in Jabalpur,Jabalpur Airport,35 km
+Jabalpur,Ancient Jabalpur Valley,Wildlife Sanctuary,Sep–Feb,4.5,5747,4000,Popular wildlife sanctuary destination in Jabalpur,Jabalpur Airport,35 km
+Srinagar,Sacred Srinagar Park,Museum,Oct–Mar,4.1,28265,5000,Popular museum destination in Srinagar,Srinagar Airport,13 km
+Srinagar,Blue Srinagar Museum,Wildlife Sanctuary,Oct–Feb,4.9,26680,4500,Popular wildlife sanctuary destination in Srinagar,Srinagar Airport,12 km
+Aligarh,Blue Aligarh Park,Historical,Jun–Sep,4.9,42685,3000,Popular historical destination in Aligarh,Aligarh Airport,8 km
+Jaipur,Green Jaipur Park,Beach,Sep–Feb,5.0,95928,5000,Popular beach destination in Jaipur,Jaipur Airport,50 km
+Agra,Ancient Agra Museum,Temple,Sep–Feb,4.9,12649,3500,Popular temple destination in Agra,Agra Airport,5 km
+Navi Mumbai,Old Navi Mumbai Lake,Historical,Oct–Mar,4.7,8532,5000,Popular historical destination in Navi Mumbai,Navi Mumbai Airport,48 km
+Navi Mumbai,Sacred Navi Mumbai Point,Historical,Year-round,4.1,60238,4500,Popular historical destination in Navi Mumbai,Navi Mumbai Airport,39 km
+Allahabad,Old Allahabad Fort,Mountain,Nov–Feb,4.7,81775,3000,Popular mountain destination in Allahabad,Allahabad Airport,44 km
+Kolkata,Old Kolkata Falls,Temple,Oct–Feb,4.6,71037,3500,Popular temple destination in Kolkata,Kolkata Airport,47 km
+Madurai,Hidden Madurai Lake,Mountain,Nov–Feb,4.9,7775,2500,Popular mountain destination in Madurai,Madurai Airport,14 km
+Solapur,Hidden Solapur Palace,Religious,Sep–Feb,4.7,90877,2500,Popular religious destination in Solapur,Solapur Airport,50 km
+Surat,Ancient Surat Museum,Hill Station,Sep–Feb,4.4,37963,5000,Popular hill station destination in Surat,Surat Airport,34 km
+Nashik,Blue Nashik Park,Wildlife Sanctuary,Nov–Feb,4.3,55189,4500,Popular wildlife sanctuary destination in Nashik,Nashik Airport,39 km
+Howrah,Hidden Howrah Garden,Religious,Oct–Feb,4.3,23564,5000,Popular religious destination in Howrah,Howrah Airport,13 km
+Gurgaon,Blue Gurgaon Ghat,Historical,Sep–Feb,4.9,51274,2000,Popular historical destination in Gurgaon,Gurgaon Airport,26 km
+Raipur,Ancient Raipur Garden,Wildlife Sanctuary,Jun–Sep,4.0,7277,2500,Popular wildlife sanctuary destination in Raipur,Raipur Airport,5 km
+Bhopal,Old Bhopal Caves,Historical,Jun–Sep,4.3,32804,4500,Popular historical destination in Bhopal,Bhopal Airport,11 km
+Rajkot,Hidden Rajkot Palace,Beach,Sep–Feb,4.8,65406,3500,Popular beach destination in Rajkot,Rajkot Airport,9 km
+Tiruppur,Green Tiruppur Park,Nature,Sep–Feb,4.4,80744,2000,Popular nature destination in Tiruppur,Tiruppur Airport,30 km
+Chandigarh,Ancient Chandigarh Point,Monument,Year-round,5.0,85855,4000,Popular monument destination in Chandigarh,Chandigarh Airport,6 km
+Ranchi,Old Ranchi Ghat,Temple,Nov–Feb,4.8,69514,2500,Popular temple destination in Ranchi,Ranchi Airport,10 km
+Bhubaneswar,Blue Bhubaneswar Ghat,Beach,Oct–Feb,4.5,90911,4000,Popular beach destination in Bhubaneswar,Bhubaneswar Airport,36 km
+Kota,Golden Kota Fort,Beach,Jun–Sep,4.8,40632,2500,Popular beach destination in Kota,Kota Airport,39 km
+Vadodara,Blue Vadodara Caves,Hill Station,Oct–Feb,4.9,13326,4500,Popular hill station destination in Vadodara,Vadodara Airport,39 km
+Madurai,Ancient Madurai Garden,Beach,Oct–Mar,4.7,43093,3500,Popular beach destination in Madurai,Madurai Airport,27 km
+Ahmedabad,Hidden Ahmedabad Park,Historical,Oct–Feb,5.0,46993,2500,Popular historical destination in Ahmedabad,Ahmedabad Airport,28 km
+Navi Mumbai,Green Navi Mumbai Temple,Religious,Oct–Mar,4.5,93579,5000,Popular religious destination in Navi Mumbai,Navi Mumbai Airport,20 km
+Chandigarh,Hidden Chandigarh Garden,Monument,Sep–Feb,4.6,19948,5000,Popular monument destination in Chandigarh,Chandigarh Airport,42 km
+Bhubaneswar,Hidden Bhubaneswar Caves,Beach,Year-round,4.8,51231,3000,Popular beach destination in Bhubaneswar,Bhubaneswar Airport,43 km
+Allahabad,Golden Allahabad Valley,Nature,Oct–Mar,4.4,86450,3000,Popular nature destination in Allahabad,Allahabad Airport,5 km
+Jaipur,Golden Jaipur Ghat,Temple,Year-round,4.6,65438,3500,Popular temple destination in Jaipur,Jaipur Airport,25 km
+Jalandhar,Sacred Jalandhar Temple,Beach,Oct–Mar,4.5,76129,4500,Popular beach destination in Jalandhar,Jalandhar Airport,50 km
+Faridabad,Old Faridabad Fort,Mountain,Year-round,4.1,41821,2500,Popular mountain destination in Faridabad,Faridabad Airport,8 km
+Thane,Hidden Thane Valley,Monument,Oct–Mar,4.5,48123,3000,Popular monument destination in Thane,Thane Airport,6 km
+Vadodara,Hidden Vadodara Lake,Monument,Jun–Sep,4.8,86661,4000,Popular monument destination in Vadodara,Vadodara Airport,8 km
+Chandigarh,New Chandigarh Valley,Lake,Oct–Mar,4.4,76920,4000,Popular lake destination in Chandigarh,Chandigarh Airport,30 km
+Gurgaon,Ancient Gurgaon Palace,Wildlife Sanctuary,Nov–Feb,4.5,64979,3000,Popular wildlife sanctuary destination in Gurgaon,Gurgaon Airport,19 km
+Ludhiana,Golden Ludhiana Caves,Mountain,Oct–Feb,4.5,70516,4500,Popular mountain destination in Ludhiana,Ludhiana Airport,50 km
+Meerut,Blue Meerut Ghat,Museum,Oct–Feb,5.0,82171,3500,Popular museum destination in Meerut,Meerut Airport,22 km
+Kota,Blue Kota Ghat,Wildlife Sanctuary,Year-round,4.1,81085,2000,Popular wildlife sanctuary destination in Kota,Kota Airport,26 km
+Delhi,Sacred Delhi Falls,Museum,Oct–Mar,5.0,81830,2000,Popular museum destination in Delhi,Delhi Airport,49 km
